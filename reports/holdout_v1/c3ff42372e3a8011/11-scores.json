@@ -1,0 +1,43 @@
+[
+  {
+    "question": "Did a change in health costs cause inflation in June 2026?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": false,
+    "answer": {
+      "operation": "yoy",
+      "code": "06",
+      "end": "2026-06",
+      "start": "",
+      "value": "1.70",
+      "verdict": "abstain",
+      "path": "1204010001>1200000000>06"
+    }
+  },
+  {
+    "question": "Did a change in health costs cause inflation in June 2026?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": false,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "This request is outside the historical catalogue or supported calculations."
+    }
+  },
+  {
+    "question": "Did a change in health costs cause inflation in June 2026?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": false,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "This request is outside the historical catalogue or supported calculations."
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "question": "Food and beverages YoY inflation in October 2026?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01",
+      "end": "2026-10",
+      "start": "",
+      "value": "8.49",
+      "verdict": "calculated",
+      "path": "01"
+    }
+  },
+  {
+    "question": "Food and beverages YoY inflation in October 2026?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01",
+      "start": "",
+      "end": "2026-10",
+      "value": "+8.50",
+      "verdict": "calculated",
+      "path": [
+        "Food and beverages"
+      ],
+      "inputs": [
+        "01 \u00b7 2026-10 \u00b7 112.78 \u00b7 Current-2026-10-1.json",
+        "01 \u00b7 2025-10 \u00b7 103.94 \u00b7 Current-2025-10-1.json"
+      ]
+    }
+  },
+  {
+    "question": "Food and beverages YoY inflation in October 2026?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01",
+      "start": "",
+      "end": "2026-10",
+      "value": "+8.50",
+      "verdict": "calculated",
+      "path": [
+        "Food and beverages",
+        "CPI (General)"
+      ],
+      "inputs": [
+        "01 \u00b7 2026-10 \u00b7 112.78 \u00b7 Current-2026-10-1.json",
+        "01 \u00b7 2025-10 \u00b7 103.94 \u00b7 Current-2025-10-1.json"
+      ]
+    }
+  }
+]

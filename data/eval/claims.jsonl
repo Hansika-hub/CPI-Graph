@@ -1,0 +1,14 @@
+{"id": "d1", "tag": "driver", "question": "Did food drive the rise in headline inflation from September to October 2026?", "expected_verdict": "SUPPORTED", "expected_category": "FOOD"}
+{"id": "d2", "tag": "driver", "question": "Did fuel drive the rise in headline inflation from September to October 2026?", "expected_verdict": "PARTLY", "expected_category": "FUEL"}
+{"id": "d3", "tag": "driver_headline_fell", "question": "Did food drive the rise in headline inflation from September to October 2026?", "expected_verdict": "NOT_SUPPORTED", "expected_category": "FOOD", "mutate": ["UPDATE observation SET index_value='104' WHERE category_code='FOOD' AND ref_month='2026-10'", "UPDATE observation SET index_value='104.70' WHERE category_code='GEN' AND ref_month='2026-10'"]}
+{"id": "r1", "tag": "rate_trap", "question": "Was official food inflation 13.73% in October 2026?", "expected_verdict": "", "expected_matches": ["FOOD"]}
+{"id": "r2", "tag": "rate_trap", "question": "Was official food inflation 14.56% in October 2026?", "expected_verdict": "", "expected_matches": ["CFPI"]}
+{"id": "r3", "tag": "rate_trap", "question": "Was official food inflation 8.00% in October 2026?", "expected_verdict": "", "expected_matches": []}
+{"id": "m1", "tag": "missing_data", "question": "Did food drive the rise in headline inflation from September to October 2026?", "expected_verdict": "CANNOT_VERIFY", "mutate": ["DELETE FROM observation WHERE category_code='FOOD' AND ref_month='2025-10'"]}
+{"id": "m2", "tag": "missing_data", "question": "Did fuel drive the rise in headline inflation from September to October 2026?", "expected_verdict": "CANNOT_VERIFY", "mutate": ["DELETE FROM observation WHERE category_code='GEN' AND ref_month='2025-09'"]}
+{"id": "m3", "tag": "missing_data", "question": "Did food drive the rise in headline inflation from January to February 2027?", "expected_verdict": "CANNOT_VERIFY"}
+{"id": "w1", "tag": "bad_weight", "question": "Did food drive the rise in headline inflation from September to October 2026?", "expected_verdict": "CANNOT_VERIFY", "mutate": ["UPDATE weight SET weight='45'"]}
+{"id": "c1", "tag": "causal", "question": "Did crude oil cause the rise in October 2026?", "expected_verdict": "HYPOTHESIS_ONLY", "setup": ["crude_edge"]}
+{"id": "c2", "tag": "causal", "question": "Did crude oil cause the rise in October 2026?", "expected_verdict": "CANNOT_ASSESS"}
+{"id": "u1", "tag": "unclear", "question": "What is the weather in Chennai?", "expected_verdict": "NEEDS_INFO"}
+{"id": "u2", "tag": "unclear", "question": "Did food drive inflation?", "expected_verdict": "NEEDS_INFO"}

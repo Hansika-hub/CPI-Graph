@@ -1,0 +1,70 @@
+[
+  {
+    "question": "How many percentage points of April 2026 headline YoY inflation came from the Health division?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "contribution",
+      "code": "06",
+      "end": "2026-04",
+      "start": "",
+      "value": "0.0104",
+      "verdict": "calculated",
+      "path": "GENERAL>06"
+    }
+  },
+  {
+    "question": "How many percentage points of April 2026 headline YoY inflation came from the Health division?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "contribution",
+      "code": "06",
+      "start": "",
+      "end": "2026-04",
+      "value": "+0.1015",
+      "verdict": "calculated",
+      "path": [
+        "Health"
+      ],
+      "inputs": [
+        "06 \u00b7 2026-04 \u00b7 104.16 \u00b7 Current-2026-04-1.json",
+        "06 \u00b7 2025-04 \u00b7 102.47 \u00b7 Current-2025-04-1.json",
+        "GENERAL \u00b7 2025-04 \u00b7 101.58 \u00b7 Current-2025-04-1.json",
+        "Division weight 6.10% \u00b7 October snapshot"
+      ]
+    }
+  },
+  {
+    "question": "How many percentage points of April 2026 headline YoY inflation came from the Health division?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "contribution",
+      "code": "06",
+      "start": "",
+      "end": "2026-04",
+      "value": "+0.1015",
+      "verdict": "calculated",
+      "path": [
+        "Health",
+        "CPI (General)"
+      ],
+      "inputs": [
+        "06 \u00b7 2026-04 \u00b7 104.16 \u00b7 Current-2026-04-1.json",
+        "06 \u00b7 2025-04 \u00b7 102.47 \u00b7 Current-2025-04-1.json",
+        "GENERAL \u00b7 2025-04 \u00b7 101.58 \u00b7 Current-2025-04-1.json",
+        "Division weight 6.10% \u00b7 October snapshot"
+      ]
+    }
+  }
+]

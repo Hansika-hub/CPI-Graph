@@ -1,0 +1,43 @@
+[
+  {
+    "question": "Rice contribution to headline YoY inflation in March 2026?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "contribution",
+      "code": "01.1.1.1.1.01",
+      "end": "2026-03",
+      "start": "",
+      "value": "",
+      "verdict": "calculated",
+      "path": "GENERAL > 01 > 01.1 > 01.1.1 > 01.1.1.1 > 01.1.1.1.1.01"
+    }
+  },
+  {
+    "question": "Rice contribution to headline YoY inflation in March 2026?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Only CPI divisions have verified headline weights."
+    }
+  },
+  {
+    "question": "Rice contribution to headline YoY inflation in March 2026?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Only CPI divisions have verified headline weights."
+    }
+  }
+]

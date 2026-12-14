@@ -1,0 +1,3 @@
+{
+  "response": "{\n  \"operation\": \"yoy\",\n  \"code\": \"01\",\n  \"end\": \"2026-10\",\n  \"start\": \"\",\n  \"value\": \"8.46\",\n  \"verdict\": \"calculated\",\n  \"path\": \"01\"\n}"
+}

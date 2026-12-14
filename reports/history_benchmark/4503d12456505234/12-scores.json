@@ -1,0 +1,43 @@
+[
+  {
+    "question": "Rice YoY inflation in March 2025?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01.1.1.1.1.01",
+      "end": "2025-03",
+      "start": "",
+      "value": "-0.85",
+      "verdict": "calculated",
+      "path": "01>01.1>01.1.1>01.1.1.1>01.1.1.1.1.01"
+    }
+  },
+  {
+    "question": "Rice YoY inflation in March 2025?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Missing 01.1.1.1.1.01 index for 2024-03. Detailed CPI starts January 2025. Headline starts January 2013. WPI starts April 2023. Coverage ends October 2026."
+    }
+  },
+  {
+    "question": "Rice YoY inflation in March 2025?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Missing 01.1.1.1.1.01 index for 2024-03. Detailed CPI starts January 2025. Headline starts January 2013. WPI starts April 2023. Coverage ends October 2026."
+    }
+  }
+]

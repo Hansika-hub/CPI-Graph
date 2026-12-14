@@ -1,0 +1,68 @@
+[
+  {
+    "question": "Trace tomato through the CPI basket to the general index and give its June 2026 index level.",
+    "mode": "raw",
+    "correct": true,
+    "numeric": true,
+    "path": true,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "01.1.7.2.1.01",
+      "end": "2026-06",
+      "start": "",
+      "value": "109.74",
+      "verdict": "calculated",
+      "path": "01.1.7.2.1.01>01.1.7.2>01.1.7>01.1>01>GENERAL"
+    }
+  },
+  {
+    "question": "Trace tomato through the CPI basket to the general index and give its June 2026 index level.",
+    "mode": "tools",
+    "correct": false,
+    "numeric": true,
+    "path": false,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "01.1.7.2.1.01",
+      "start": "",
+      "end": "2026-06",
+      "value": "109.74",
+      "verdict": "calculated",
+      "path": [
+        "Tomato"
+      ],
+      "inputs": [
+        "01.1.7.2.1.01 \u00b7 2026-06 \u00b7 109.74 \u00b7 Current-2026-06-4.json"
+      ]
+    }
+  },
+  {
+    "question": "Trace tomato through the CPI basket to the general index and give its June 2026 index level.",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": true,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "01.1.7.2.1.01",
+      "start": "",
+      "end": "2026-06",
+      "value": "109.74",
+      "verdict": "calculated",
+      "path": [
+        "Tomato",
+        "Fruit-bearing vegetables, fresh or chilled",
+        "Vegetables, tubers, plantains, cooking bananas and pulses",
+        "Food",
+        "Food and beverages",
+        "CPI (General)"
+      ],
+      "inputs": [
+        "01.1.7.2.1.01 \u00b7 2026-06 \u00b7 109.74 \u00b7 Current-2026-06-4.json"
+      ]
+    }
+  }
+]

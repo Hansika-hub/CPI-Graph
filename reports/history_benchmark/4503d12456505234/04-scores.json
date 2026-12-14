@@ -1,0 +1,70 @@
+[
+  {
+    "question": "Rice YoY inflation in March 2026?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01.1.1.1.1.01",
+      "end": "2026-03",
+      "start": "",
+      "value": "-0.87",
+      "verdict": "calculated",
+      "path": "01>01.1>01.1.1>01.1.1.1>01.1.1.1.1.01"
+    }
+  },
+  {
+    "question": "Rice YoY inflation in March 2026?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01.1.1.1.1.01",
+      "start": "",
+      "end": "2026-03",
+      "value": "-0.81",
+      "verdict": "calculated",
+      "path": [
+        "Rice"
+      ],
+      "inputs": [
+        "01.1.1.1.1.01 \u00b7 2026-03 \u00b7 102.77 \u00b7 Current-2026-03-4.json",
+        "01.1.1.1.1.01 \u00b7 2025-03 \u00b7 103.61 \u00b7 Current-2025-03-4.json"
+      ]
+    }
+  },
+  {
+    "question": "Rice YoY inflation in March 2026?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01.1.1.1.1.01",
+      "start": "",
+      "end": "2026-03",
+      "value": "-0.81",
+      "verdict": "calculated",
+      "path": [
+        "Rice",
+        "Cereals",
+        "Cereals and cereal products",
+        "Food",
+        "Food and beverages",
+        "CPI (General)"
+      ],
+      "inputs": [
+        "01.1.1.1.1.01 \u00b7 2026-03 \u00b7 102.77 \u00b7 Current-2026-03-4.json",
+        "01.1.1.1.1.01 \u00b7 2025-03 \u00b7 103.61 \u00b7 Current-2025-03-4.json"
+      ]
+    }
+  }
+]

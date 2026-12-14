@@ -1,0 +1,6 @@
+category_code,name,parent_code,kind,aliases
+GEN,General (TOY),,headline,general;headline;overall
+FOOD,Food division (TOY),GEN,division,food;food inflation
+FUEL,Fuel division (TOY),GEN,division,fuel
+OTHER,Other division (TOY),GEN,division,other
+CFPI,"Food price index, aggregate (TOY)",,aggregate,food;cfpi;food inflation

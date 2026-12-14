@@ -1,0 +1,43 @@
+[
+  {
+    "question": "What was urban CPI inflation in February 2026?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "GENERAL",
+      "end": "2026-02",
+      "start": "",
+      "value": "3.21",
+      "verdict": "calculated",
+      "path": "GENERAL"
+    }
+  },
+  {
+    "question": "What was urban CPI inflation in February 2026?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Historical mode covers national indices and descriptive changes only. CFPI is unavailable."
+    }
+  },
+  {
+    "question": "What was urban CPI inflation in February 2026?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Historical mode covers national indices and descriptive changes only. CFPI is unavailable."
+    }
+  }
+]

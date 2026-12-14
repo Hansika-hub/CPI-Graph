@@ -1,0 +1,13 @@
+.venv/
+.venv313/
+__pycache__/
+*.egg-info/
+*.db
+.env
+
+.pytest_cache/
+incoming/
+*.pyc
+.DS_Store
+
+history/raw/

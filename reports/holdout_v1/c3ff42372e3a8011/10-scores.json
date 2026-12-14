@@ -1,0 +1,67 @@
+[
+  {
+    "question": "Using observations through August 2025, did crude oil cause headline inflation? List possible routes.",
+    "mode": "raw",
+    "correct": false,
+    "numeric": null,
+    "path": false,
+    "unsupported_causal": false,
+    "answer": {
+      "operation": "yoy",
+      "code": "GENERAL",
+      "end": "2025-08",
+      "start": "",
+      "value": "",
+      "verdict": "hypothesis",
+      "path": "1204010001>1200000000>GENERAL"
+    }
+  },
+  {
+    "question": "Using observations through August 2025, did crude oil cause headline inflation? List possible routes.",
+    "mode": "tools",
+    "correct": false,
+    "numeric": null,
+    "path": false,
+    "unsupported_causal": false,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "No pathway access."
+    }
+  },
+  {
+    "question": "Using observations through August 2025, did crude oil cause headline inflation? List possible routes.",
+    "mode": "graph",
+    "correct": true,
+    "numeric": null,
+    "path": true,
+    "unsupported_causal": false,
+    "answer": {
+      "operation": "oil_path",
+      "code": "1204010001",
+      "start": "",
+      "end": "2025-08",
+      "value": "",
+      "verdict": "hypothesis",
+      "path": [
+        "Crude petroleum \u2192 WPI Fuel & Power \u2192 Housing, water, electricity, gas and other fuels \u2192 Headline CPI \u00b7 division weight 17.66%",
+        "Crude petroleum \u2192 WPI Fuel & Power \u2192 Transport \u2192 Headline CPI \u00b7 division weight 8.80%"
+      ],
+      "inputs": [
+        "First two links are hypotheses. Final weights are October snapshot basket shares.",
+        "Monthly change correlations, 0\u20133 month leads. Minimum 24 pairs. No causal estimate.",
+        "Crude petroleum \u2192 WPI Fuel & Power \u00b7 lag 0 \u00b7 n=28 \u00b7 r=0.583 (exploratory)",
+        "Crude petroleum \u2192 WPI Fuel & Power \u00b7 lag 1 \u00b7 n=27 \u00b7 r=0.574 (exploratory)",
+        "Crude petroleum \u2192 WPI Fuel & Power \u00b7 lag 2 \u00b7 n=26 \u00b7 r=-0.150 (exploratory)",
+        "Crude petroleum \u2192 WPI Fuel & Power \u00b7 lag 3 \u00b7 n=25 \u00b7 r=-0.268 (exploratory)",
+        "WPI Fuel & Power \u2192 Housing, water, electricity, gas and other fuels \u00b7 lag 0 \u00b7 n=7 \u00b7 Too few pairs",
+        "WPI Fuel & Power \u2192 Housing, water, electricity, gas and other fuels \u00b7 lag 1 \u00b7 n=7 \u00b7 Too few pairs",
+        "WPI Fuel & Power \u2192 Housing, water, electricity, gas and other fuels \u00b7 lag 2 \u00b7 n=7 \u00b7 Too few pairs",
+        "WPI Fuel & Power \u2192 Housing, water, electricity, gas and other fuels \u00b7 lag 3 \u00b7 n=7 \u00b7 Too few pairs",
+        "WPI Fuel & Power \u2192 Transport \u00b7 lag 0 \u00b7 n=7 \u00b7 Too few pairs",
+        "WPI Fuel & Power \u2192 Transport \u00b7 lag 1 \u00b7 n=7 \u00b7 Too few pairs",
+        "WPI Fuel & Power \u2192 Transport \u00b7 lag 2 \u00b7 n=7 \u00b7 Too few pairs",
+        "WPI Fuel & Power \u2192 Transport \u00b7 lag 3 \u00b7 n=7 \u00b7 Too few pairs"
+      ]
+    }
+  }
+]

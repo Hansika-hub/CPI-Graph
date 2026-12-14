@@ -1,0 +1,354 @@
+{
+  "scope": "All India Combined",
+  "cpi_base": 2024,
+  "wpi_base": "2022-23",
+  "levels": {
+    "headline": 1,
+    "division": 12,
+    "group": 43,
+    "class": 92,
+    "sub_class": 162,
+    "item": 358
+  },
+  "cpi_rows": 14840,
+  "missing_indices": 0,
+  "wpi_rows": 258,
+  "diagnostics": {
+    "crude_to_fuel": [
+      {
+        "lag_months": 0,
+        "n_obs": 42,
+        "correlation": 0.5172106254876337,
+        "ci_low": 0.079467686556729,
+        "ci_high": 0.7877266917640732
+      },
+      {
+        "lag_months": 1,
+        "n_obs": 41,
+        "correlation": 0.8325760455604613,
+        "ci_low": 0.40638771099893667,
+        "ci_high": 0.9612172094054161
+      },
+      {
+        "lag_months": 2,
+        "n_obs": 40,
+        "correlation": 0.1234800348171446,
+        "ci_low": -0.3643747073023718,
+        "ci_high": 0.5581541037589264
+      },
+      {
+        "lag_months": 3,
+        "n_obs": 39,
+        "correlation": -0.13169362304881962,
+        "ci_low": -0.5686176819842681,
+        "ci_high": 0.3631864951894224
+      }
+    ],
+    "fuel_to_04": [
+      {
+        "lag_months": 0,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 1,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 2,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 3,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      }
+    ],
+    "fuel_to_07": [
+      {
+        "lag_months": 0,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 1,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 2,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 3,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      }
+    ],
+    "petrol": [
+      {
+        "lag_months": 0,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 1,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 2,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 3,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      }
+    ],
+    "diesel": [
+      {
+        "lag_months": 0,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 1,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 2,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 3,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      }
+    ],
+    "lpg_and_piped_gas": [
+      {
+        "lag_months": 0,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 1,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 2,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      },
+      {
+        "lag_months": 3,
+        "n_obs": 21,
+        "correlation": null,
+        "ci_low": null,
+        "ci_high": null
+      }
+    ]
+  },
+  "months": [
+    {
+      "month": "2025-01",
+      "headline": "101.67",
+      "rebuilt": "101.66597",
+      "index_error": "-0.00403",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-02",
+      "headline": "101.32",
+      "rebuilt": "101.318303",
+      "index_error": "-0.001697",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-03",
+      "headline": "101.39",
+      "rebuilt": "101.397613",
+      "index_error": "0.007613",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-04",
+      "headline": "101.58",
+      "rebuilt": "101.585586",
+      "index_error": "0.005586",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-05",
+      "headline": "101.90",
+      "rebuilt": "101.903872",
+      "index_error": "0.003872",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-06",
+      "headline": "102.51",
+      "rebuilt": "102.509475",
+      "index_error": "-0.000525",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-07",
+      "headline": "103.35",
+      "rebuilt": "103.346679",
+      "index_error": "-0.003321",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-08",
+      "headline": "103.74",
+      "rebuilt": "103.737018",
+      "index_error": "-0.002982",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-09",
+      "headline": "103.74",
+      "rebuilt": "103.739203",
+      "index_error": "-0.000797",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-10",
+      "headline": "103.74",
+      "rebuilt": "103.741621",
+      "index_error": "0.001621",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-11",
+      "headline": "104.01",
+      "rebuilt": "104.01441",
+      "index_error": "0.00441",
+      "residual_pp": null
+    },
+    {
+      "month": "2025-12",
+      "headline": "104.10",
+      "rebuilt": "104.094774",
+      "index_error": "-0.005226",
+      "residual_pp": null
+    },
+    {
+      "month": "2026-01",
+      "headline": "104.45",
+      "rebuilt": "104.454901",
+      "index_error": "0.004901",
+      "residual_pp": "0.008784302154027736795514900"
+    },
+    {
+      "month": "2026-02",
+      "headline": "104.57",
+      "rebuilt": "104.573174",
+      "index_error": "0.003174",
+      "residual_pp": "0.004807540465850769838136598"
+    },
+    {
+      "month": "2026-03",
+      "headline": "104.84",
+      "rebuilt": "104.840897",
+      "index_error": "0.000897",
+      "residual_pp": "-0.006623927409014695729361870"
+    },
+    {
+      "month": "2026-04",
+      "headline": "105.12",
+      "rebuilt": "105.119937",
+      "index_error": "-0.000063",
+      "residual_pp": "-0.005561134081512108682811578"
+    },
+    {
+      "month": "2026-05",
+      "headline": "105.91",
+      "rebuilt": "105.906341",
+      "index_error": "-0.003659",
+      "residual_pp": "-0.007390578999018645731108930"
+    },
+    {
+      "month": "2026-06",
+      "headline": "107.00",
+      "rebuilt": "106.995958",
+      "index_error": "-0.004042",
+      "residual_pp": "-0.003430884791727636328163106"
+    },
+    {
+      "month": "2026-07",
+      "headline": "107.95",
+      "rebuilt": "107.945873",
+      "index_error": "-0.004127",
+      "residual_pp": "-0.000779874213836477987421386"
+    },
+    {
+      "month": "2026-08",
+      "headline": "108.74",
+      "rebuilt": "108.741633",
+      "index_error": "0.001633",
+      "residual_pp": "0.004448621553884711779448621"
+    },
+    {
+      "month": "2026-09",
+      "headline": "109.49",
+      "rebuilt": "109.49289",
+      "index_error": "0.00289",
+      "residual_pp": "0.003554077501445922498554079"
+    },
+    {
+      "month": "2026-10",
+      "headline": "110.05",
+      "rebuilt": "110.053663",
+      "index_error": "0.003663",
+      "residual_pp": "0.001968382494698284171968384"
+    }
+  ]
+}

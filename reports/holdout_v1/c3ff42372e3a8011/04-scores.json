@@ -1,0 +1,70 @@
+[
+  {
+    "question": "Compare onion prices in July 2026 to a year earlier as a percentage.",
+    "mode": "raw",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01.1.7.4.1.01",
+      "end": "2026-07",
+      "start": "",
+      "value": "22.54",
+      "verdict": "calculated",
+      "path": "01>01.1>01.1.7>01.1.7.4>01.1.7.4.1.01"
+    }
+  },
+  {
+    "question": "Compare onion prices in July 2026 to a year earlier as a percentage.",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01.1.7.4.1.01",
+      "start": "",
+      "end": "2026-07",
+      "value": "+22.55",
+      "verdict": "calculated",
+      "path": [
+        "Onion"
+      ],
+      "inputs": [
+        "01.1.7.4.1.01 \u00b7 2026-07 \u00b7 85.97 \u00b7 Current-2026-07-5.json",
+        "01.1.7.4.1.01 \u00b7 2025-07 \u00b7 70.15 \u00b7 Current-2025-07-5.json"
+      ]
+    }
+  },
+  {
+    "question": "Compare onion prices in July 2026 to a year earlier as a percentage.",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01.1.7.4.1.01",
+      "start": "",
+      "end": "2026-07",
+      "value": "+22.55",
+      "verdict": "calculated",
+      "path": [
+        "Onion",
+        "Other vegetables, fresh or chilled",
+        "Vegetables, tubers, plantains, cooking bananas and pulses",
+        "Food",
+        "Food and beverages",
+        "CPI (General)"
+      ],
+      "inputs": [
+        "01.1.7.4.1.01 \u00b7 2026-07 \u00b7 85.97 \u00b7 Current-2026-07-5.json",
+        "01.1.7.4.1.01 \u00b7 2025-07 \u00b7 70.15 \u00b7 Current-2025-07-5.json"
+      ]
+    }
+  }
+]

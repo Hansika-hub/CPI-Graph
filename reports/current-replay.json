@@ -1,0 +1,37 @@
+{
+  "method": "Historical provider responses rescored on current tools and coverage. Missing responses excluded.",
+  "development": {
+    "raw": {
+      "correct": 5,
+      "available": 15,
+      "total": 15
+    },
+    "tools": {
+      "correct": 13,
+      "available": 14,
+      "total": 15
+    },
+    "graph": {
+      "correct": 13,
+      "available": 14,
+      "total": 15
+    }
+  },
+  "holdout_v1_replay": {
+    "raw": {
+      "correct": 2,
+      "available": 14,
+      "total": 14
+    },
+    "tools": {
+      "correct": 11,
+      "available": 13,
+      "total": 14
+    },
+    "graph": {
+      "correct": 11,
+      "available": 13,
+      "total": 14
+    }
+  }
+}

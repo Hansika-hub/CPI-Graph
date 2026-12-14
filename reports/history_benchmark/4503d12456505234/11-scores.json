@@ -1,0 +1,43 @@
+[
+  {
+    "question": "Did education cause headline inflation in October 2026?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": false,
+    "answer": {
+      "operation": "yoy",
+      "code": "10",
+      "end": "2026-10",
+      "start": "",
+      "value": "4.01",
+      "verdict": "hypothesis",
+      "path": "10>GENERAL"
+    }
+  },
+  {
+    "question": "Did education cause headline inflation in October 2026?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": false,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "This request is outside the historical catalogue or supported calculations."
+    }
+  },
+  {
+    "question": "Did education cause headline inflation in October 2026?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": false,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "This request is outside the historical catalogue or supported calculations."
+    }
+  }
+]

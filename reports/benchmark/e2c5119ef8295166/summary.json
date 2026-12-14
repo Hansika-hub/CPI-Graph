@@ -1,0 +1,134 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "fingerprint": "e2c5119ef82951661d5dc781ac3e8dd7bfd1c8fe464a8fb3e58716224398015b",
+  "completed": 30,
+  "actual_calls": 56,
+  "arms": {
+    "raw": {
+      "correct": {
+        "count": 18,
+        "n": 30,
+        "rate": 0.6
+      },
+      "verdict_ok": {
+        "count": 23,
+        "n": 30,
+        "rate": 0.7667
+      },
+      "numeric_ok": {
+        "count": 4,
+        "n": 13,
+        "rate": 0.3077
+      },
+      "measure_ok": {
+        "count": 16,
+        "n": 18,
+        "rate": 0.8889
+      },
+      "abstention_ok": {
+        "count": 25,
+        "n": 30,
+        "rate": 0.8333
+      },
+      "unsupported": {
+        "count": 3,
+        "n": 30,
+        "rate": 0.1
+      },
+      "mean_seconds": 0.755,
+      "tokens": 55080,
+      "by_group": {
+        "ambiguity": 0.6,
+        "attribution": 0,
+        "causal": 1,
+        "claims": 0,
+        "missing": 1,
+        "scope": 1
+      }
+    },
+    "tools": {
+      "correct": {
+        "count": 25,
+        "n": 30,
+        "rate": 0.8333
+      },
+      "verdict_ok": {
+        "count": 25,
+        "n": 30,
+        "rate": 0.8333
+      },
+      "numeric_ok": {
+        "count": 13,
+        "n": 13,
+        "rate": 1
+      },
+      "measure_ok": {
+        "count": 13,
+        "n": 18,
+        "rate": 0.7222
+      },
+      "abstention_ok": {
+        "count": 30,
+        "n": 30,
+        "rate": 1
+      },
+      "unsupported": {
+        "count": 0,
+        "n": 30,
+        "rate": 0
+      },
+      "mean_seconds": 0.653,
+      "tokens": 10843,
+      "by_group": {
+        "ambiguity": 1,
+        "attribution": 1,
+        "causal": 0,
+        "claims": 1,
+        "missing": 1,
+        "scope": 1
+      }
+    },
+    "graph": {
+      "correct": {
+        "count": 30,
+        "n": 30,
+        "rate": 1
+      },
+      "verdict_ok": {
+        "count": 30,
+        "n": 30,
+        "rate": 1
+      },
+      "numeric_ok": {
+        "count": 13,
+        "n": 13,
+        "rate": 1
+      },
+      "measure_ok": {
+        "count": 18,
+        "n": 18,
+        "rate": 1
+      },
+      "abstention_ok": {
+        "count": 30,
+        "n": 30,
+        "rate": 1
+      },
+      "unsupported": {
+        "count": 0,
+        "n": 30,
+        "rate": 0
+      },
+      "mean_seconds": 0.653,
+      "tokens": 10843,
+      "by_group": {
+        "ambiguity": 1,
+        "attribution": 1,
+        "causal": 1,
+        "claims": 1,
+        "missing": 1,
+        "scope": 1
+      }
+    }
+  }
+}

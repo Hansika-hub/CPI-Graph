@@ -1,0 +1,63 @@
+[
+  {
+    "question": "In July 2017, where did the national headline CPI index stand?",
+    "mode": "raw",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "GENERAL",
+      "end": "2017-07",
+      "start": "",
+      "value": "70.70",
+      "verdict": "calculated",
+      "path": "GENERAL"
+    }
+  },
+  {
+    "question": "In July 2017, where did the national headline CPI index stand?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "GENERAL",
+      "start": "",
+      "end": "2017-07",
+      "value": "70.70",
+      "verdict": "calculated",
+      "path": [
+        "CPI (General)"
+      ],
+      "inputs": [
+        "GENERAL \u00b7 2017-07 \u00b7 70.70 \u00b7 historical-1.json"
+      ]
+    }
+  },
+  {
+    "question": "In July 2017, where did the national headline CPI index stand?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "GENERAL",
+      "start": "",
+      "end": "2017-07",
+      "value": "70.70",
+      "verdict": "calculated",
+      "path": [
+        "CPI (General)"
+      ],
+      "inputs": [
+        "GENERAL \u00b7 2017-07 \u00b7 70.70 \u00b7 historical-1.json"
+      ]
+    }
+  }
+]

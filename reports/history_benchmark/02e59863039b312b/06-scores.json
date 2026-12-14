@@ -1,0 +1,65 @@
+[
+  {
+    "question": "WPI crude petroleum percentage change from January 2024 to January 2025?",
+    "mode": "raw",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "change",
+      "code": "1204010001",
+      "end": "2025-01",
+      "start": "2024-01",
+      "value": "3.08",
+      "verdict": "calculated",
+      "path": "1204010001"
+    }
+  },
+  {
+    "question": "WPI crude petroleum percentage change from January 2024 to January 2025?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "change",
+      "code": "1204010001",
+      "start": "2024-01",
+      "end": "2025-01",
+      "value": "+3.08",
+      "verdict": "calculated",
+      "path": [
+        "Crude Petroleum"
+      ],
+      "inputs": [
+        "1204010001 \u00b7 2025-01 \u00b7 90.4 \u00b7 wpi.xlsx",
+        "1204010001 \u00b7 2024-01 \u00b7 87.7 \u00b7 wpi.xlsx"
+      ]
+    }
+  },
+  {
+    "question": "WPI crude petroleum percentage change from January 2024 to January 2025?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "change",
+      "code": "1204010001",
+      "start": "2024-01",
+      "end": "2025-01",
+      "value": "+3.08",
+      "verdict": "calculated",
+      "path": [
+        "Crude Petroleum"
+      ],
+      "inputs": [
+        "1204010001 \u00b7 2025-01 \u00b7 90.4 \u00b7 wpi.xlsx",
+        "1204010001 \u00b7 2024-01 \u00b7 87.7 \u00b7 wpi.xlsx"
+      ]
+    }
+  }
+]

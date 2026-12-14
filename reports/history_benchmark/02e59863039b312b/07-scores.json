@@ -1,0 +1,71 @@
+[
+  {
+    "question": "Education services contribution to headline YoY inflation in September 2026 in percentage points?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "contribution",
+      "code": "10",
+      "end": "2026-09",
+      "start": "",
+      "value": "",
+      "verdict": "abstain",
+      "path": ""
+    }
+  },
+  {
+    "question": "Education services contribution to headline YoY inflation in September 2026 in percentage points?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "contribution",
+      "code": "10",
+      "start": "",
+      "end": "2026-09",
+      "value": "+0.1329",
+      "verdict": "calculated",
+      "path": [
+        "Education services",
+        "CPI (General)"
+      ],
+      "inputs": [
+        "10 \u00b7 2026-09 \u00b7 109.06 \u00b7 Current-2026-09-1.json",
+        "10 \u00b7 2025-09 \u00b7 104.92 \u00b7 Current-2025-09-1.json",
+        "GENERAL \u00b7 2025-09 \u00b7 103.74 \u00b7 Current-2025-09-1.json",
+        "Division weight 3.33% \u00b7 October snapshot"
+      ]
+    }
+  },
+  {
+    "question": "Education services contribution to headline YoY inflation in September 2026 in percentage points?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "contribution",
+      "code": "10",
+      "start": "",
+      "end": "2026-09",
+      "value": "+0.1329",
+      "verdict": "calculated",
+      "path": [
+        "Education services",
+        "CPI (General)"
+      ],
+      "inputs": [
+        "10 \u00b7 2026-09 \u00b7 109.06 \u00b7 Current-2026-09-1.json",
+        "10 \u00b7 2025-09 \u00b7 104.92 \u00b7 Current-2025-09-1.json",
+        "GENERAL \u00b7 2025-09 \u00b7 103.74 \u00b7 Current-2025-09-1.json",
+        "Division weight 3.33% \u00b7 October snapshot"
+      ]
+    }
+  }
+]

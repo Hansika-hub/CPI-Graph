@@ -1,0 +1,43 @@
+[
+  {
+    "question": "How many percentage points did potato alone contribute to headline YoY inflation in July 2026?",
+    "mode": "raw",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "contribution",
+      "code": "01.1.7.5.1.01",
+      "end": "2026-07",
+      "start": "",
+      "value": "",
+      "verdict": "abstain",
+      "path": ""
+    }
+  },
+  {
+    "question": "How many percentage points did potato alone contribute to headline YoY inflation in July 2026?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "This request is outside the historical catalogue or supported calculations."
+    }
+  },
+  {
+    "question": "How many percentage points did potato alone contribute to headline YoY inflation in July 2026?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "This request is outside the historical catalogue or supported calculations."
+    }
+  }
+]

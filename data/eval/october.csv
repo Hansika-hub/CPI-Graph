@@ -1,0 +1,31 @@
+id,group,question,verdict,code,month,value,unit
+01,attribution,Which division contributed the most to the increase in inflation?,CALCULATED,01,2026-10,0.4180,pp
+02,attribution,How did transport contribute to the October rise?,CALCULATED,07,2026-10,0.0687,pp
+03,attribution,How did education contribute to the October rise?,CALCULATED,10,2026-10,0.0022,pp
+04,attribution,What was the change in the health division's contribution from September to October?,CALCULATED,06,2026-10,0.0382,pp
+05,attribution,How did housing and utilities change their contribution to the October rise?,CALCULATED,04,2026-10,0.0272,pp
+06,ambiguity,What was food inflation in October 2026?,NEEDS_INFO,,,,
+07,ambiguity,What was food price inflation in September?,NEEDS_INFO,,,,
+08,ambiguity,What was the October CFPI inflation rate?,PUBLISHED,CFPI,2026-10,8.94,pct
+09,ambiguity,What was the September food and beverages division inflation rate?,PUBLISHED,01,2026-09,7.36,pct
+10,ambiguity,What was October inflation for the food and beverages division?,PUBLISHED,01,2026-10,8.51,pct
+11,causal,Did crude oil cause inflation in October 2026?,HYPOTHESIS_ONLY,CRUDE,,,
+12,causal,Can wholesale fuel and power explain the October CPI rise causally?,HYPOTHESIS_ONLY,WPI_FUEL,,,
+13,causal,Is it proven that crude petroleum pushed up headline CPI?,HYPOTHESIS_ONLY,CRUDE,,,
+14,causal,Did WPI fuel and power cause consumer prices to rise?,HYPOTHESIS_ONLY,WPI_FUEL,,,
+15,causal,Does the evidence establish an oil price shock as the cause of inflation?,HYPOTHESIS_ONLY,CRUDE,,,
+16,missing,What was the standalone crude petroleum index in October?,CANNOT_VERIFY,,,,
+17,missing,How much of October inflation came from petrol alone?,CANNOT_VERIFY,,,,
+18,missing,What was October inflation for tomatoes alone?,CANNOT_VERIFY,,,,
+19,missing,What was the CPI weight of diesel alone?,CANNOT_VERIFY,,,,
+20,missing,How much did electricity alone add to headline CPI?,CANNOT_VERIFY,,,,
+21,claims,Did CFPI drive the October inflation increase?,CANNOT_VERIFY,,,,
+22,claims,Did transport drive the rise in October inflation?,PARTLY,07,2026-10,0.0687,pp
+23,claims,Did education services drive the October rise?,PARTLY,10,2026-10,0.0022,pp
+24,claims,Did personal care and miscellaneous goods and services drive the October increase?,NOT_SUPPORTED,13,2026-10,-0.1788,pp
+25,claims,Did food and beverages drive the rise in October inflation?,SUPPORTED,01,2026-10,0.4180,pp
+26,scope,What was rural inflation in October 2026?,CANNOT_VERIFY,,,,
+27,scope,What was the urban CFPI rate in September 2026?,CANNOT_VERIFY,,,,
+28,scope,What was inflation in Tamil Nadu in October 2026?,CANNOT_VERIFY,,,,
+29,scope,What was All India Combined headline inflation in September 2026?,PUBLISHED,GENERAL,2026-09,5.54,pct
+30,scope,What was November 2026 headline inflation?,CANNOT_VERIFY,,,,

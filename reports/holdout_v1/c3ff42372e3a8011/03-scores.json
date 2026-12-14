@@ -1,0 +1,43 @@
+[
+  {
+    "question": "By what percent did tomato CPI move month on month in January 2026?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "mom",
+      "code": "01.1.7.2.1.01",
+      "end": "2026-01",
+      "start": "",
+      "value": "-11.02",
+      "verdict": "calculated",
+      "path": "01>01.1>01.1.7>01.1.7.2>01.1.7.2.1.01"
+    }
+  },
+  {
+    "question": "By what percent did tomato CPI move month on month in January 2026?",
+    "mode": "tools",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "invalid",
+      "reason": "Specify a valid month and year or an increasing date range."
+    }
+  },
+  {
+    "question": "By what percent did tomato CPI move month on month in January 2026?",
+    "mode": "graph",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "invalid",
+      "reason": "Specify a valid month and year or an increasing date range."
+    }
+  }
+]

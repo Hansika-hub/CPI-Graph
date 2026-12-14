@@ -1,0 +1,43 @@
+[
+  {
+    "question": "How did the onion index change year on year in November 2025?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "01.1.7.4.1.01",
+      "end": "2025-11",
+      "start": "",
+      "value": "-34.70",
+      "verdict": "calculated",
+      "path": "GENERAL>01>01.1>01.1.7>01.1.7.4>01.1.7.4.1.01"
+    }
+  },
+  {
+    "question": "How did the onion index change year on year in November 2025?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Missing 01.1.7.4.1.01 index for 2024-11. Detailed CPI starts January 2025. Headline starts January 2013. WPI starts April 2023. Coverage ends October 2026."
+    }
+  },
+  {
+    "question": "How did the onion index change year on year in November 2025?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Missing 01.1.7.4.1.01 index for 2024-11. Detailed CPI starts January 2025. Headline starts January 2013. WPI starts April 2023. Coverage ends October 2026."
+    }
+  }
+]

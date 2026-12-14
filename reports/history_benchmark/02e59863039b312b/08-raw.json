@@ -1,0 +1,3 @@
+{
+  "response": "{\n  \"operation\": \"index\",\n  \"code\": \"01.1.1.1.1.01\",\n  \"end\": \"2026-03\",\n  \"start\": \"\",\n  \"value\": \"102.77\",\n  \"verdict\": \"calculated\",\n  \"path\": \"01.1.1.1.1.01>01.1.1.1>01.1.1>01.1>01>GENERAL\"\n}"
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "question": "What was the year-over-year change in headline CPI for February 2021?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "GENERAL",
+      "end": "2021-02",
+      "start": "",
+      "value": "5.03",
+      "verdict": "calculated",
+      "path": "GENERAL"
+    }
+  },
+  {
+    "question": "What was the year-over-year change in headline CPI for February 2021?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "GENERAL",
+      "start": "",
+      "end": "2021-02",
+      "value": "+5.10",
+      "verdict": "calculated",
+      "path": [
+        "CPI (General)"
+      ],
+      "inputs": [
+        "GENERAL \u00b7 2021-02 \u00b7 82.50 \u00b7 historical-1.json",
+        "GENERAL \u00b7 2020-02 \u00b7 78.50 \u00b7 historical-1.json"
+      ]
+    }
+  },
+  {
+    "question": "What was the year-over-year change in headline CPI for February 2021?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "GENERAL",
+      "start": "",
+      "end": "2021-02",
+      "value": "+5.10",
+      "verdict": "calculated",
+      "path": [
+        "CPI (General)"
+      ],
+      "inputs": [
+        "GENERAL \u00b7 2021-02 \u00b7 82.50 \u00b7 historical-1.json",
+        "GENERAL \u00b7 2020-02 \u00b7 78.50 \u00b7 historical-1.json"
+      ]
+    }
+  }
+]

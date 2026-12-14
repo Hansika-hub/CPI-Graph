@@ -1,0 +1,4691 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="weight_pct" attr.type="string"/>
+<key id="d2" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d1" for="node" attr.name="name" attr.type="string"/>
+<key id="d0" for="node" attr.name="level" attr.type="string"/>
+<graph edgedefault="directed"><node id="GENERAL">
+  <data key="d0">headline</data>
+  <data key="d1">CPI (General)</data>
+</node>
+<node id="01">
+  <data key="d0">division</data>
+  <data key="d1">Food and beverages</data>
+</node>
+<node id="02">
+  <data key="d0">division</data>
+  <data key="d1">Paan, tobacco and intoxicants</data>
+</node>
+<node id="03">
+  <data key="d0">division</data>
+  <data key="d1">Clothing and footwear</data>
+</node>
+<node id="04">
+  <data key="d0">division</data>
+  <data key="d1">Housing, water, electricity, gas and other fuels</data>
+</node>
+<node id="05">
+  <data key="d0">division</data>
+  <data key="d1">Furnishings, household equipment and routine household maintenance</data>
+</node>
+<node id="06">
+  <data key="d0">division</data>
+  <data key="d1">Health</data>
+</node>
+<node id="07">
+  <data key="d0">division</data>
+  <data key="d1">Transport</data>
+</node>
+<node id="08">
+  <data key="d0">division</data>
+  <data key="d1">Information and communication</data>
+</node>
+<node id="09">
+  <data key="d0">division</data>
+  <data key="d1">Recreation, sport and culture</data>
+</node>
+<node id="10">
+  <data key="d0">division</data>
+  <data key="d1">Education services</data>
+</node>
+<node id="11">
+  <data key="d0">division</data>
+  <data key="d1">Restaurants and accommodation services</data>
+</node>
+<node id="13">
+  <data key="d0">division</data>
+  <data key="d1">Personal care, social protection and miscellaneous goods and services</data>
+</node>
+<node id="01.1">
+  <data key="d0">group</data>
+  <data key="d1">Food</data>
+</node>
+<node id="01.2">
+  <data key="d0">group</data>
+  <data key="d1">Beverages</data>
+</node>
+<node id="01.3">
+  <data key="d0">group</data>
+  <data key="d1">Services for processing primary goods for food</data>
+</node>
+<node id="02.1">
+  <data key="d0">group</data>
+  <data key="d1">Alcoholic beverages</data>
+</node>
+<node id="02.3">
+  <data key="d0">group</data>
+  <data key="d1">Paan and tobacco</data>
+</node>
+<node id="03.1">
+  <data key="d0">group</data>
+  <data key="d1">Clothing</data>
+</node>
+<node id="03.2">
+  <data key="d0">group</data>
+  <data key="d1">Footwear</data>
+</node>
+<node id="04.1">
+  <data key="d0">group</data>
+  <data key="d1">Actual rental payments made for housing</data>
+</node>
+<node id="04.3">
+  <data key="d0">group</data>
+  <data key="d1">Maintenance, repair and security of the dwelling</data>
+</node>
+<node id="04.4">
+  <data key="d0">group</data>
+  <data key="d1">Water supply and miscellaneous services relating to the dwelling</data>
+</node>
+<node id="04.5">
+  <data key="d0">group</data>
+  <data key="d1">Electricity, gas and other fuels</data>
+</node>
+<node id="05.1">
+  <data key="d0">group</data>
+  <data key="d1">Furniture, furnishings, and loose carpets</data>
+</node>
+<node id="05.2">
+  <data key="d0">group</data>
+  <data key="d1">Household textiles</data>
+</node>
+<node id="05.3">
+  <data key="d0">group</data>
+  <data key="d1">Household appliances</data>
+</node>
+<node id="05.4">
+  <data key="d0">group</data>
+  <data key="d1">Glassware, tableware and household utensils</data>
+</node>
+<node id="05.5">
+  <data key="d0">group</data>
+  <data key="d1">Tools and equipment for house and garden</data>
+</node>
+<node id="05.6">
+  <data key="d0">group</data>
+  <data key="d1">Goods and services for routine household maintenance</data>
+</node>
+<node id="06.1">
+  <data key="d0">group</data>
+  <data key="d1">Medicines and health products</data>
+</node>
+<node id="06.2">
+  <data key="d0">group</data>
+  <data key="d1">Outpatient care services</data>
+</node>
+<node id="06.3">
+  <data key="d0">group</data>
+  <data key="d1">Inpatient care services</data>
+</node>
+<node id="06.4">
+  <data key="d0">group</data>
+  <data key="d1">Other health services</data>
+</node>
+<node id="07.1">
+  <data key="d0">group</data>
+  <data key="d1">Purchase of vehicles</data>
+</node>
+<node id="07.2">
+  <data key="d0">group</data>
+  <data key="d1">Operation of personal transport equipment</data>
+</node>
+<node id="07.3">
+  <data key="d0">group</data>
+  <data key="d1">Passenger transport services</data>
+</node>
+<node id="07.4">
+  <data key="d0">group</data>
+  <data key="d1">Transport services for goods</data>
+</node>
+<node id="08.1">
+  <data key="d0">group</data>
+  <data key="d1">Information and communication equipment</data>
+</node>
+<node id="08.3">
+  <data key="d0">group</data>
+  <data key="d1">Information and communication services</data>
+</node>
+<node id="09.1">
+  <data key="d0">group</data>
+  <data key="d1">Recreational durables</data>
+</node>
+<node id="09.2">
+  <data key="d0">group</data>
+  <data key="d1">Other recreational goods</data>
+</node>
+<node id="09.3">
+  <data key="d0">group</data>
+  <data key="d1">Garden products and pets</data>
+</node>
+<node id="09.4">
+  <data key="d0">group</data>
+  <data key="d1">Recreational services</data>
+</node>
+<node id="09.5">
+  <data key="d0">group</data>
+  <data key="d1">Cultural goods</data>
+</node>
+<node id="09.6">
+  <data key="d0">group</data>
+  <data key="d1">Cultural services</data>
+</node>
+<node id="09.7">
+  <data key="d0">group</data>
+  <data key="d1">Newspapers, books and stationery</data>
+</node>
+<node id="10.1">
+  <data key="d0">group</data>
+  <data key="d1">Early childhood and primary education</data>
+</node>
+<node id="10.2">
+  <data key="d0">group</data>
+  <data key="d1">Secondary education</data>
+</node>
+<node id="10.4">
+  <data key="d0">group</data>
+  <data key="d1">Higher education</data>
+</node>
+<node id="10.5">
+  <data key="d0">group</data>
+  <data key="d1">Education not defined by level</data>
+</node>
+<node id="11.1">
+  <data key="d0">group</data>
+  <data key="d1">Food and beverage serving services</data>
+</node>
+<node id="11.2">
+  <data key="d0">group</data>
+  <data key="d1">Accommodation services</data>
+</node>
+<node id="13.1">
+  <data key="d0">group</data>
+  <data key="d1">Personal care</data>
+</node>
+<node id="13.2">
+  <data key="d0">group</data>
+  <data key="d1">Other personal effects</data>
+</node>
+<node id="13.9">
+  <data key="d0">group</data>
+  <data key="d1">Other services</data>
+</node>
+<node id="01.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Cereals and cereal products</data>
+</node>
+<node id="01.1.2">
+  <data key="d0">class</data>
+  <data key="d1">Meat, fresh, chilled or frozen</data>
+</node>
+<node id="01.1.3">
+  <data key="d0">class</data>
+  <data key="d1">Fish and other seafood</data>
+</node>
+<node id="01.1.4">
+  <data key="d0">class</data>
+  <data key="d1">Milk, other dairy products and eggs</data>
+</node>
+<node id="01.1.5">
+  <data key="d0">class</data>
+  <data key="d1">Oils and fats</data>
+</node>
+<node id="01.1.6">
+  <data key="d0">class</data>
+  <data key="d1">Fruits and nuts</data>
+</node>
+<node id="01.1.7">
+  <data key="d0">class</data>
+  <data key="d1">Vegetables, tubers, plantains, cooking bananas and pulses</data>
+</node>
+<node id="01.1.8">
+  <data key="d0">class</data>
+  <data key="d1">Sugar, confectionery and desserts</data>
+</node>
+<node id="01.1.9">
+  <data key="d0">class</data>
+  <data key="d1">Ready-made food and other food products</data>
+</node>
+<node id="01.2.1">
+  <data key="d0">class</data>
+  <data key="d1">Fruit and vegetable juices</data>
+</node>
+<node id="01.2.2">
+  <data key="d0">class</data>
+  <data key="d1">Coffee and coffee substitutes</data>
+</node>
+<node id="01.2.3">
+  <data key="d0">class</data>
+  <data key="d1">Tea, maté and other plant-derived products for infusion</data>
+</node>
+<node id="01.2.9">
+  <data key="d0">class</data>
+  <data key="d1">Other beverages</data>
+</node>
+<node id="01.2.4">
+  <data key="d0">class</data>
+  <data key="d1">Cocoa drinks</data>
+</node>
+<node id="01.2.5">
+  <data key="d0">class</data>
+  <data key="d1">Water</data>
+</node>
+<node id="01.2.6">
+  <data key="d0">class</data>
+  <data key="d1">Soft drinks</data>
+</node>
+<node id="01.3.0">
+  <data key="d0">class</data>
+  <data key="d1">Services for processing primary goods for food</data>
+</node>
+<node id="02.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Spirits and liquors</data>
+</node>
+<node id="02.1.2">
+  <data key="d0">class</data>
+  <data key="d1">Wine</data>
+</node>
+<node id="02.1.3">
+  <data key="d0">class</data>
+  <data key="d1">Beer</data>
+</node>
+<node id="02.1.9">
+  <data key="d0">class</data>
+  <data key="d1">Other alcoholic beverages</data>
+</node>
+<node id="02.3.0">
+  <data key="d0">class</data>
+  <data key="d1">Paan and other tobacco products</data>
+</node>
+<node id="03.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Clothing materials</data>
+</node>
+<node id="03.1.2">
+  <data key="d0">class</data>
+  <data key="d1">Garments</data>
+</node>
+<node id="03.1.3">
+  <data key="d0">class</data>
+  <data key="d1">Other articles of clothing and clothing accessories</data>
+</node>
+<node id="03.1.4">
+  <data key="d0">class</data>
+  <data key="d1">Cleaning, ironing, dry cleaning, dyeing, repair, tailoring and hire of clothing</data>
+</node>
+<node id="03.2.1">
+  <data key="d0">class</data>
+  <data key="d1">Shoes and other footwear</data>
+</node>
+<node id="04.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Actual rental payments made by tenants for main residence</data>
+</node>
+<node id="04.3.1">
+  <data key="d0">class</data>
+  <data key="d1">Security equipment and materials for dwelling maintenance and repair</data>
+</node>
+<node id="04.3.2">
+  <data key="d0">class</data>
+  <data key="d1">Services for the maintenance, repair and security of the dwelling</data>
+</node>
+<node id="04.4.1">
+  <data key="d0">class</data>
+  <data key="d1">Water supply</data>
+</node>
+<node id="04.4.4">
+  <data key="d0">class</data>
+  <data key="d1">Other services related to the dwelling</data>
+</node>
+<node id="04.5.1">
+  <data key="d0">class</data>
+  <data key="d1">Electricity</data>
+</node>
+<node id="04.5.2">
+  <data key="d0">class</data>
+  <data key="d1">Gas</data>
+</node>
+<node id="04.5.3">
+  <data key="d0">class</data>
+  <data key="d1">Liquid fuels</data>
+</node>
+<node id="04.5.4">
+  <data key="d0">class</data>
+  <data key="d1">Solid fuels</data>
+</node>
+<node id="05.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Furniture, furnishings and loose carpets</data>
+</node>
+<node id="05.2.1">
+  <data key="d0">class</data>
+  <data key="d1">Household textiles</data>
+</node>
+<node id="05.3.1">
+  <data key="d0">class</data>
+  <data key="d1">Major electric and other household appliances</data>
+</node>
+<node id="05.3.2">
+  <data key="d0">class</data>
+  <data key="d1">Small household appliances</data>
+</node>
+<node id="05.4.0">
+  <data key="d0">class</data>
+  <data key="d1">Glassware, tableware and household utensils</data>
+</node>
+<node id="05.5.2">
+  <data key="d0">class</data>
+  <data key="d1">Non-motorized tools and miscellaneous accessories</data>
+</node>
+<node id="05.6.1">
+  <data key="d0">class</data>
+  <data key="d1">Non-durable household goods</data>
+</node>
+<node id="05.6.2">
+  <data key="d0">class</data>
+  <data key="d1">Domestic services and household services</data>
+</node>
+<node id="06.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Medicines</data>
+</node>
+<node id="06.1.2">
+  <data key="d0">class</data>
+  <data key="d1">Medical products</data>
+</node>
+<node id="06.1.3">
+  <data key="d0">class</data>
+  <data key="d1">Assistive products</data>
+</node>
+<node id="06.2.3">
+  <data key="d0">class</data>
+  <data key="d1">Other outpatient care services</data>
+</node>
+<node id="06.3.1">
+  <data key="d0">class</data>
+  <data key="d1">Inpatient curative and rehabilitative services</data>
+</node>
+<node id="06.4.1">
+  <data key="d0">class</data>
+  <data key="d1">Diagnostic imaging services and medical laboratory services</data>
+</node>
+<node id="07.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Motor cars</data>
+</node>
+<node id="07.1.2">
+  <data key="d0">class</data>
+  <data key="d1">Motorcycles</data>
+</node>
+<node id="07.1.3">
+  <data key="d0">class</data>
+  <data key="d1">Bicycles</data>
+</node>
+<node id="07.2.1">
+  <data key="d0">class</data>
+  <data key="d1">Parts and accessories for personal transport equipment</data>
+</node>
+<node id="07.2.2">
+  <data key="d0">class</data>
+  <data key="d1">Fuels and lubricants for personal transport equipment</data>
+</node>
+<node id="07.3.1">
+  <data key="d0">class</data>
+  <data key="d1">Passenger transport by railway</data>
+</node>
+<node id="07.3.2">
+  <data key="d0">class</data>
+  <data key="d1">Passenger transport by road</data>
+</node>
+<node id="07.3.3">
+  <data key="d0">class</data>
+  <data key="d1">Passenger transport by air</data>
+</node>
+<node id="07.3.4">
+  <data key="d0">class</data>
+  <data key="d1">Passenger transport by sea and inland waterway</data>
+</node>
+<node id="07.4.1">
+  <data key="d0">class</data>
+  <data key="d1">Postal and courier services</data>
+</node>
+<node id="08.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Telephone instrument (landline)</data>
+</node>
+<node id="08.1.2">
+  <data key="d0">class</data>
+  <data key="d1">Mobile handset</data>
+</node>
+<node id="08.1.3">
+  <data key="d0">class</data>
+  <data key="d1">Information processing equipment</data>
+</node>
+<node id="08.1.4">
+  <data key="d0">class</data>
+  <data key="d1">Audio-visual devices</data>
+</node>
+<node id="08.1.5">
+  <data key="d0">class</data>
+  <data key="d1">Unrecorded recording media</data>
+</node>
+<node id="08.3.3">
+  <data key="d0">class</data>
+  <data key="d1">Internet access provision services and online storage services</data>
+</node>
+<node id="08.3.4">
+  <data key="d0">class</data>
+  <data key="d1">Telephone charges: mobile and landline</data>
+</node>
+<node id="08.3.9">
+  <data key="d0">class</data>
+  <data key="d1">Other information and communication services</data>
+</node>
+<node id="09.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Photographic and cinematographic equipment and optical instruments</data>
+</node>
+<node id="09.2.1">
+  <data key="d0">class</data>
+  <data key="d1">Games, toys and hobby-related articles</data>
+</node>
+<node id="09.2.2">
+  <data key="d0">class</data>
+  <data key="d1">Sporting, camping and open-air recreation equipment</data>
+</node>
+<node id="09.3.1">
+  <data key="d0">class</data>
+  <data key="d1">Garden products, plants and flowers</data>
+</node>
+<node id="09.3.2">
+  <data key="d0">class</data>
+  <data key="d1">Pets and pet products</data>
+</node>
+<node id="09.4.6">
+  <data key="d0">class</data>
+  <data key="d1">Recreational and sporting services</data>
+</node>
+<node id="09.5.1">
+  <data key="d0">class</data>
+  <data key="d1">Musical instruments</data>
+</node>
+<node id="09.6.1">
+  <data key="d0">class</data>
+  <data key="d1">Services provided by cinemas, theatres and concert venues</data>
+</node>
+<node id="09.6.3">
+  <data key="d0">class</data>
+  <data key="d1">Photographic services</data>
+</node>
+<node id="09.7.1">
+  <data key="d0">class</data>
+  <data key="d1">Books</data>
+</node>
+<node id="09.7.2">
+  <data key="d0">class</data>
+  <data key="d1">Newspapers and periodicals</data>
+</node>
+<node id="09.7.4">
+  <data key="d0">class</data>
+  <data key="d1">Stationery and drawing materials</data>
+</node>
+<node id="10.1.0">
+  <data key="d0">class</data>
+  <data key="d1">Early childhood and primary education</data>
+</node>
+<node id="10.2.0">
+  <data key="d0">class</data>
+  <data key="d1">Secondary education</data>
+</node>
+<node id="10.4.0">
+  <data key="d0">class</data>
+  <data key="d1">Higher education</data>
+</node>
+<node id="10.5.0">
+  <data key="d0">class</data>
+  <data key="d1">Education not defined by level</data>
+</node>
+<node id="11.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Restaurants, cafés and the like</data>
+</node>
+<node id="11.2.0">
+  <data key="d0">class</data>
+  <data key="d1">Accommodation services</data>
+</node>
+<node id="13.1.1">
+  <data key="d0">class</data>
+  <data key="d1">Appliances for personal care</data>
+</node>
+<node id="13.1.2">
+  <data key="d0">class</data>
+  <data key="d1">Other appliances, articles and products for personal care</data>
+</node>
+<node id="13.1.3">
+  <data key="d0">class</data>
+  <data key="d1">Hairdressing salons and personal grooming establishments</data>
+</node>
+<node id="13.2.1">
+  <data key="d0">class</data>
+  <data key="d1">Jewellery and watches</data>
+</node>
+<node id="13.2.9">
+  <data key="d0">class</data>
+  <data key="d1">Other personal effects n.e.c.</data>
+</node>
+<node id="13.9.0">
+  <data key="d0">class</data>
+  <data key="d1">Other services</data>
+</node>
+<node id="01.1.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Cereals</data>
+</node>
+<node id="01.1.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Flour of cereals</data>
+</node>
+<node id="01.1.1.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Bread and bakery products</data>
+</node>
+<node id="01.1.1.4">
+  <data key="d0">sub_class</data>
+  <data key="d1">Breakfast cereals</data>
+</node>
+<node id="01.1.1.5">
+  <data key="d0">sub_class</data>
+  <data key="d1">Macaroni, noodles, couscous and similar pasta products</data>
+</node>
+<node id="01.1.1.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other milled cereal and grain products</data>
+</node>
+<node id="01.1.2.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Meat, fresh, chilled or frozen</data>
+</node>
+<node id="01.1.3.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Fish and prawn</data>
+</node>
+<node id="01.1.4.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Milk: liquid</data>
+</node>
+<node id="01.1.4.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Milk: condensed/ powder</data>
+</node>
+<node id="01.1.4.5">
+  <data key="d0">sub_class</data>
+  <data key="d1">Cheese</data>
+</node>
+<node id="01.1.4.6">
+  <data key="d0">sub_class</data>
+  <data key="d1">Curd, Yoghurt and similar products</data>
+</node>
+<node id="01.1.4.7">
+  <data key="d0">sub_class</data>
+  <data key="d1">Milk-based dessert and beverages</data>
+</node>
+<node id="01.1.4.8">
+  <data key="d0">sub_class</data>
+  <data key="d1">Eggs</data>
+</node>
+<node id="01.1.4.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other dairy products</data>
+</node>
+<node id="01.1.5.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Vegetable oils</data>
+</node>
+<node id="01.1.5.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Butter and other oils and fats derived from milk</data>
+</node>
+<node id="01.1.5.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Margarine and similar preparations</data>
+</node>
+<node id="01.1.6.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Dates, figs and tropical fruits, fresh</data>
+</node>
+<node id="01.1.6.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Citrus fruits, fresh</data>
+</node>
+<node id="01.1.6.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Stone fruits and pome fruits, fresh</data>
+</node>
+<node id="01.1.6.4">
+  <data key="d0">sub_class</data>
+  <data key="d1">Berries, fresh</data>
+</node>
+<node id="01.1.6.5">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other fruits, fresh</data>
+</node>
+<node id="01.1.6.7">
+  <data key="d0">sub_class</data>
+  <data key="d1">Fruits, dried and dehydrated</data>
+</node>
+<node id="01.1.6.8">
+  <data key="d0">sub_class</data>
+  <data key="d1">Nuts, in shell or shelled</data>
+</node>
+<node id="01.1.7.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Leafy or stem vegetables, fresh or chilled</data>
+</node>
+<node id="01.1.7.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Fruit-bearing vegetables, fresh or chilled</data>
+</node>
+<node id="01.1.7.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Green leguminous vegetables, fresh or chilled</data>
+</node>
+<node id="01.1.7.4">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other vegetables, fresh or chilled</data>
+</node>
+<node id="01.1.7.5">
+  <data key="d0">sub_class</data>
+  <data key="d1">Tubers, plantains and cooking bananas, fresh or chilled</data>
+</node>
+<node id="01.1.7.6">
+  <data key="d0">sub_class</data>
+  <data key="d1">Pulses</data>
+</node>
+<node id="01.1.7.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations</data>
+</node>
+<node id="01.1.8.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Cane sugar and beet sugar</data>
+</node>
+<node id="01.1.8.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Jams, marmalades, fruit jellies, purées and pastes, and honey</data>
+</node>
+<node id="01.1.8.5">
+  <data key="d0">sub_class</data>
+  <data key="d1">Chocolate, cocoa and cocoa-based food products</data>
+</node>
+<node id="01.1.8.6">
+  <data key="d0">sub_class</data>
+  <data key="d1">Ice, ice cream and sorbets</data>
+</node>
+<node id="01.1.8.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other sugar confectionery and desserts</data>
+</node>
+<node id="01.1.9.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Ready-made food</data>
+</node>
+<node id="01.1.9.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Baby food</data>
+</node>
+<node id="01.1.9.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Salt, condiments and sauces</data>
+</node>
+<node id="01.1.9.4">
+  <data key="d0">sub_class</data>
+  <data key="d1">Spices, culinary herbs and seeds</data>
+</node>
+<node id="01.1.9.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other food products n.e.c.</data>
+</node>
+<node id="01.2.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Fruit and vegetable juices</data>
+</node>
+<node id="01.2.2.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Coffee: powder</data>
+</node>
+<node id="01.2.3.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Tea: leaf</data>
+</node>
+<node id="01.2.9.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other beverages</data>
+</node>
+<node id="01.2.4.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Cocoa drinks</data>
+</node>
+<node id="01.2.5.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Packaged water</data>
+</node>
+<node id="01.2.6.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Soda drinks</data>
+</node>
+<node id="01.3.0.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Services for processing primary goods for food</data>
+</node>
+<node id="02.1.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Spirits and liquors</data>
+</node>
+<node id="02.1.2.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Wine from other sources</data>
+</node>
+<node id="02.1.3.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Beer</data>
+</node>
+<node id="02.1.9.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other alcoholic beverages</data>
+</node>
+<node id="02.3.0.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Cigarettes</data>
+</node>
+<node id="02.3.0.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Cigars</data>
+</node>
+<node id="02.3.0.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Paan and other tobacco products</data>
+</node>
+<node id="03.1.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Clothing materials</data>
+</node>
+<node id="03.1.2.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Garments for men or boys</data>
+</node>
+<node id="03.1.2.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Garments for women or girls</data>
+</node>
+<node id="03.1.2.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Garments for infants (under 2 years of age)</data>
+</node>
+<node id="03.1.2.4">
+  <data key="d0">sub_class</data>
+  <data key="d1">School uniforms</data>
+</node>
+<node id="03.1.3.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other articles of clothing</data>
+</node>
+<node id="03.1.4.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Cleaning, ironing, dry cleaning and dyeing of clothing</data>
+</node>
+<node id="03.1.4.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Repair, tailoring and hire of clothing</data>
+</node>
+<node id="03.2.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Footwear for men</data>
+</node>
+<node id="03.2.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Footwear for women</data>
+</node>
+<node id="03.2.1.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Footwear for infants and children</data>
+</node>
+<node id="04.1.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Actual rental payments made by tenants for main residence</data>
+</node>
+<node id="04.3.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Materials for the maintenance and repair of the dwelling</data>
+</node>
+<node id="04.3.2.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Services for the maintenance, repair and security of the dwelling</data>
+</node>
+<node id="04.4.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Water charges</data>
+</node>
+<node id="04.4.4.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other services related to the dwelling n.e.c.</data>
+</node>
+<node id="04.5.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Electricity</data>
+</node>
+<node id="04.5.2.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">LPG Cylinders and Piped natural gas</data>
+</node>
+<node id="04.5.3.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Liquid fuels</data>
+</node>
+<node id="04.5.4.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Coal</data>
+</node>
+<node id="04.5.4.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Firewood and chips</data>
+</node>
+<node id="04.5.4.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Charcoal</data>
+</node>
+<node id="04.5.4.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other solid fuels</data>
+</node>
+<node id="05.1.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Household furniture</data>
+</node>
+<node id="05.1.1.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Lighting equipment</data>
+</node>
+<node id="05.1.1.4">
+  <data key="d0">sub_class</data>
+  <data key="d1">Furnishings, loose carpets and rugs</data>
+</node>
+<node id="05.2.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Furnishing fabrics and curtains</data>
+</node>
+<node id="05.2.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Bed linen and bedding</data>
+</node>
+<node id="05.3.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Major kitchen appliances</data>
+</node>
+<node id="05.3.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Major laundry appliances</data>
+</node>
+<node id="05.3.1.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Heaters and air conditioners</data>
+</node>
+<node id="05.3.1.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other major household appliances</data>
+</node>
+<node id="05.3.2.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Small appliances for the cooking and processing of food</data>
+</node>
+<node id="05.3.2.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other small household appliances</data>
+</node>
+<node id="05.4.0.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Glassware, crystal ware, ceramic ware and china ware</data>
+</node>
+<node id="05.4.0.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Kitchen utensils and articles</data>
+</node>
+<node id="05.5.2.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Miscellaneous accessories</data>
+</node>
+<node id="05.6.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Household cleaning and maintenance products</data>
+</node>
+<node id="05.6.1.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other non-durable household goods</data>
+</node>
+<node id="05.6.2.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Domestic services provided by paid staff</data>
+</node>
+<node id="05.6.2.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other consumer services excluding conveyance</data>
+</node>
+<node id="06.1.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Medicines and vaccines</data>
+</node>
+<node id="06.1.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Health supplements</data>
+</node>
+<node id="06.1.2.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Medical diagnostic products</data>
+</node>
+<node id="06.1.2.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Family planning devices</data>
+</node>
+<node id="06.1.2.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Treatment devices for personal use</data>
+</node>
+<node id="06.1.3.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Assistive products for vision</data>
+</node>
+<node id="06.1.3.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Assistive products for hearing and communication</data>
+</node>
+<node id="06.1.3.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Assistive products for mobility and daily living</data>
+</node>
+<node id="06.2.3.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Outpatient curative and rehabilitative services</data>
+</node>
+<node id="06.3.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Inpatient curative and rehabilitative services</data>
+</node>
+<node id="06.4.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Diagnostic imaging services and medical laboratory services</data>
+</node>
+<node id="07.1.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Motor car and jeep</data>
+</node>
+<node id="07.1.2.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Motor cycle and scooter</data>
+</node>
+<node id="07.1.3.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Bicycle</data>
+</node>
+<node id="07.2.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Tyres and tubes</data>
+</node>
+<node id="07.2.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Parts for personal transport equipment</data>
+</node>
+<node id="07.2.1.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Accessories for personal transport equipment</data>
+</node>
+<node id="07.2.2.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Diesel</data>
+</node>
+<node id="07.2.2.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Petrol</data>
+</node>
+<node id="07.2.2.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other fuels for personal transport equipment</data>
+</node>
+<node id="07.3.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Passenger transport by train</data>
+</node>
+<node id="07.3.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Passenger transport by rapid transit and tram</data>
+</node>
+<node id="07.3.2.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Passenger transport by bus and coach</data>
+</node>
+<node id="07.3.2.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Passenger transport by taxi and hired vehicle with driver</data>
+</node>
+<node id="07.3.2.3">
+  <data key="d0">sub_class</data>
+  <data key="d1">Passenger transport for students to and from school</data>
+</node>
+<node id="07.3.2.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other passenger transport by road</data>
+</node>
+<node id="07.3.3.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Passenger transport by air, domestic</data>
+</node>
+<node id="07.3.4.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Passenger transport by sea and inland waterway</data>
+</node>
+<node id="07.4.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Courier and parcel delivery services</data>
+</node>
+<node id="08.1.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Telephone instrument (landline)</data>
+</node>
+<node id="08.1.2.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Mobile handset</data>
+</node>
+<node id="08.1.3.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Computers, laptops and tablets including Software</data>
+</node>
+<node id="08.1.4.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Audio-visual devices</data>
+</node>
+<node id="08.1.5.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Unrecorded recording media</data>
+</node>
+<node id="08.3.3.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Internet expenses</data>
+</node>
+<node id="08.3.4.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Telephone charges: mobile and landline</data>
+</node>
+<node id="08.3.9.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Subscriptions to streaming services</data>
+</node>
+<node id="09.1.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Camera and photographic equipment</data>
+</node>
+<node id="09.2.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other goods for recreation</data>
+</node>
+<node id="09.2.2.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Sporting equipment</data>
+</node>
+<node id="09.3.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Plants, seeds and flowers</data>
+</node>
+<node id="09.3.2.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Pets</data>
+</node>
+<node id="09.4.6.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Recreational and leisure services</data>
+</node>
+<node id="09.4.6.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Services associated with the practice of sports</data>
+</node>
+<node id="09.5.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Musical instruments</data>
+</node>
+<node id="09.6.1.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Cinema, theatre</data>
+</node>
+<node id="09.6.3.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Photography</data>
+</node>
+<node id="09.7.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Educational books and textbooks</data>
+</node>
+<node id="09.7.2.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Newspapers and periodicals</data>
+</node>
+<node id="09.7.4.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Stationery and drawing materials</data>
+</node>
+<node id="10.1.0.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Primary education</data>
+</node>
+<node id="10.2.0.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Secondary education</data>
+</node>
+<node id="10.4.0.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Higher education</data>
+</node>
+<node id="10.5.0.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Private tutor/ coaching centre and other educational expenses</data>
+</node>
+<node id="11.1.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Restaurants, cafés and the like – with full service</data>
+</node>
+<node id="11.1.1.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Restaurants, cafés and the like – with limited service</data>
+</node>
+<node id="11.2.0.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Hotels, motels, inns and similar accommodation services</data>
+</node>
+<node id="13.1.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Purchase of appliances for personal care</data>
+</node>
+<node id="13.1.2.0">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other appliances, articles and products for personal care</data>
+</node>
+<node id="13.1.3.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Personal grooming treatments</data>
+</node>
+<node id="13.2.1.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Purchase of jewellery and watches</data>
+</node>
+<node id="13.2.9.1">
+  <data key="d0">sub_class</data>
+  <data key="d1">Travel goods, baby articles and other personal effects n.e.c.</data>
+</node>
+<node id="13.9.0.2">
+  <data key="d0">sub_class</data>
+  <data key="d1">Religious services</data>
+</node>
+<node id="13.9.0.9">
+  <data key="d0">sub_class</data>
+  <data key="d1">Other services n.e.c.</data>
+</node>
+<node id="01.1.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Rice</data>
+</node>
+<node id="01.1.1.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Wheat</data>
+</node>
+<node id="01.1.1.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Jowar and its products</data>
+</node>
+<node id="01.1.1.1.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Ragi and its products</data>
+</node>
+<node id="01.1.1.1.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Bajra and its products</data>
+</node>
+<node id="01.1.1.1.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Maize and its products</data>
+</node>
+<node id="01.1.1.1.1.07">
+  <data key="d0">item</data>
+  <data key="d1">Small millets and its products</data>
+</node>
+<node id="01.1.1.1.1.08">
+  <data key="d0">item</data>
+  <data key="d1">Barley and its products</data>
+</node>
+<node id="01.1.1.1.1.09">
+  <data key="d0">item</data>
+  <data key="d1">Other cereals and products</data>
+</node>
+<node id="01.1.1.1.1.10">
+  <data key="d0">item</data>
+  <data key="d1">Other wheat products</data>
+</node>
+<node id="01.1.1.1.1.11">
+  <data key="d0">item</data>
+  <data key="d1">Rice PDS</data>
+</node>
+<node id="01.1.1.1.1.12">
+  <data key="d0">item</data>
+  <data key="d1">Wheat PDS</data>
+</node>
+<node id="01.1.1.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Wheat atta</data>
+</node>
+<node id="01.1.1.2.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Maida</data>
+</node>
+<node id="01.1.1.2.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Wheat atta PDS</data>
+</node>
+<node id="01.1.1.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Biscuits</data>
+</node>
+<node id="01.1.1.3.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Chips , nachos, puffs, wafers, etc.</data>
+</node>
+<node id="01.1.1.3.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Cake, pastry</data>
+</node>
+<node id="01.1.1.3.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Bread (bakery)</data>
+</node>
+<node id="01.1.1.4.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Breakfast cereals</data>
+</node>
+<node id="01.1.1.4.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Muri</data>
+</node>
+<node id="01.1.1.4.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Other rice products</data>
+</node>
+<node id="01.1.1.5.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Noodles</data>
+</node>
+<node id="01.1.1.5.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Vermicelli (sewai)</data>
+</node>
+<node id="01.1.1.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Suji, rawa</data>
+</node>
+<node id="01.1.1.9.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Chidwa</data>
+</node>
+<node id="01.1.2.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Chicken</data>
+</node>
+<node id="01.1.2.2.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Goat meat/ mutton</data>
+</node>
+<node id="01.1.2.2.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Beef/ buffalo meat</data>
+</node>
+<node id="01.1.2.2.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Pork</data>
+</node>
+<node id="01.1.2.2.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Others: birds, crab,oyster, etc.</data>
+</node>
+<node id="01.1.3.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Fish and prawn</data>
+</node>
+<node id="01.1.4.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Milk: liquid</data>
+</node>
+<node id="01.1.4.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Milk: condensed/ powder</data>
+</node>
+<node id="01.1.4.5.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Paneer</data>
+</node>
+<node id="01.1.4.5.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Cheese</data>
+</node>
+<node id="01.1.4.6.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Curd, yogurt</data>
+</node>
+<node id="01.1.4.6.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Butter milk</data>
+</node>
+<node id="01.1.4.6.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Lassi</data>
+</node>
+<node id="01.1.4.7.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Tea: cups</data>
+</node>
+<node id="01.1.4.7.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Prepared sweets- milk based</data>
+</node>
+<node id="01.1.4.7.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Coffee: cups</data>
+</node>
+<node id="01.1.4.8.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Eggs</data>
+</node>
+<node id="01.1.4.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Other milk products</data>
+</node>
+<node id="01.1.5.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Refined oil</data>
+</node>
+<node id="01.1.5.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Mustard oil</data>
+</node>
+<node id="01.1.5.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Groundnut oil</data>
+</node>
+<node id="01.1.5.1.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Coconut oil</data>
+</node>
+<node id="01.1.5.1.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Edible oil</data>
+</node>
+<node id="01.1.5.1.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Edible oil PDS</data>
+</node>
+<node id="01.1.5.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Ghee</data>
+</node>
+<node id="01.1.5.2.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Butter</data>
+</node>
+<node id="01.1.5.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Vanaspati and margarine</data>
+</node>
+<node id="01.1.6.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Banana</data>
+</node>
+<node id="01.1.6.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Mango</data>
+</node>
+<node id="01.1.6.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Green coconut</data>
+</node>
+<node id="01.1.6.1.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Coconut</data>
+</node>
+<node id="01.1.6.1.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Papaya</data>
+</node>
+<node id="01.1.6.1.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Guava</data>
+</node>
+<node id="01.1.6.1.1.07">
+  <data key="d0">item</data>
+  <data key="d1">Pineapple</data>
+</node>
+<node id="01.1.6.1.1.08">
+  <data key="d0">item</data>
+  <data key="d1">Fig: anjeer</data>
+</node>
+<node id="01.1.6.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Orange and sweet lime (mausami)</data>
+</node>
+<node id="01.1.6.2.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Lemon</data>
+</node>
+<node id="01.1.6.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Apple</data>
+</node>
+<node id="01.1.6.3.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Litchi</data>
+</node>
+<node id="01.1.6.3.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Pears/ nashpati</data>
+</node>
+<node id="01.1.6.3.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Apricot</data>
+</node>
+<node id="01.1.6.4.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Berries</data>
+</node>
+<node id="01.1.6.5.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Grapes</data>
+</node>
+<node id="01.1.6.5.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Watermelon</data>
+</node>
+<node id="01.1.6.5.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Kharbooza</data>
+</node>
+<node id="01.1.6.5.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Singara</data>
+</node>
+<node id="01.1.6.5.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Other fresh fruits</data>
+</node>
+<node id="01.1.6.7.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Dates</data>
+</node>
+<node id="01.1.6.7.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Raisin (kishmish) and monacca</data>
+</node>
+<node id="01.1.6.7.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Coconut: copra</data>
+</node>
+<node id="01.1.6.7.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Other dry fruits</data>
+</node>
+<node id="01.1.6.8.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Groundnut</data>
+</node>
+<node id="01.1.6.8.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Cashew nut</data>
+</node>
+<node id="01.1.6.8.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Other nuts</data>
+</node>
+<node id="01.1.7.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Cauliflower</data>
+</node>
+<node id="01.1.7.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Cabbage</data>
+</node>
+<node id="01.1.7.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Palak and other leafy vegetables</data>
+</node>
+<node id="01.1.7.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Tomato</data>
+</node>
+<node id="01.1.7.2.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Lady's finger</data>
+</node>
+<node id="01.1.7.2.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Brinjal</data>
+</node>
+<node id="01.1.7.2.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Green chillies</data>
+</node>
+<node id="01.1.7.2.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Gourd, pumpkin</data>
+</node>
+<node id="01.1.7.2.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Parwal/patal and Kundru</data>
+</node>
+<node id="01.1.7.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Beans and Barbati</data>
+</node>
+<node id="01.1.7.3.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Peas</data>
+</node>
+<node id="01.1.7.4.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Onion</data>
+</node>
+<node id="01.1.7.4.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Garlic</data>
+</node>
+<node id="01.1.7.4.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Carrot</data>
+</node>
+<node id="01.1.7.4.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Radish</data>
+</node>
+<node id="01.1.7.4.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Jackfruit</data>
+</node>
+<node id="01.1.7.4.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Other vegetables</data>
+</node>
+<node id="01.1.7.5.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Potato</data>
+</node>
+<node id="01.1.7.6.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Arhar, tur</data>
+</node>
+<node id="01.1.7.6.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Moong</data>
+</node>
+<node id="01.1.7.6.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Urd</data>
+</node>
+<node id="01.1.7.6.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Masur</data>
+</node>
+<node id="01.1.7.6.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Gram: split</data>
+</node>
+<node id="01.1.7.6.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Gram: whole</data>
+</node>
+<node id="01.1.7.6.1.07">
+  <data key="d0">item</data>
+  <data key="d1">Peas, chickpeas</data>
+</node>
+<node id="01.1.7.6.1.08">
+  <data key="d0">item</data>
+  <data key="d1">Other pulses</data>
+</node>
+<node id="01.1.7.6.1.09">
+  <data key="d0">item</data>
+  <data key="d1">Pulses PDS</data>
+</node>
+<node id="01.1.7.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Besan and Gram products</data>
+</node>
+<node id="01.1.7.9.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Pickles</data>
+</node>
+<node id="01.1.7.9.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Other pulse products</data>
+</node>
+<node id="01.1.8.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Sugar</data>
+</node>
+<node id="01.1.8.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Jaggery (gur)</data>
+</node>
+<node id="01.1.8.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Sugar PDS</data>
+</node>
+<node id="01.1.8.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Jam/ jelly</data>
+</node>
+<node id="01.1.8.3.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Honey</data>
+</node>
+<node id="01.1.8.5.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Chocolates, etc.</data>
+</node>
+<node id="01.1.8.6.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Ice-cream</data>
+</node>
+<node id="01.1.8.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Prepared sweets - non milk based</data>
+</node>
+<node id="01.1.8.9.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Candy, misri</data>
+</node>
+<node id="01.1.9.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Other served processed food</data>
+</node>
+<node id="01.1.9.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Other packaged processed food</data>
+</node>
+<node id="01.1.9.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Baby food</data>
+</node>
+<node id="01.1.9.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Salt</data>
+</node>
+<node id="01.1.9.3.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Sauce and Mayonnaise</data>
+</node>
+<node id="01.1.9.3.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Salt PDS</data>
+</node>
+<node id="01.1.9.4.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Dry chillies</data>
+</node>
+<node id="01.1.9.4.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Cumin (jeera)</data>
+</node>
+<node id="01.1.9.4.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Coriander (dhania)</data>
+</node>
+<node id="01.1.9.4.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Ginger</data>
+</node>
+<node id="01.1.9.4.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Turmeric</data>
+</node>
+<node id="01.1.9.4.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Curry powder</data>
+</node>
+<node id="01.1.9.4.1.07">
+  <data key="d0">item</data>
+  <data key="d1">Black pepper</data>
+</node>
+<node id="01.1.9.4.1.08">
+  <data key="d0">item</data>
+  <data key="d1">Tamarind</data>
+</node>
+<node id="01.1.9.4.1.09">
+  <data key="d0">item</data>
+  <data key="d1">Oilseeds</data>
+</node>
+<node id="01.1.9.4.1.10">
+  <data key="d0">item</data>
+  <data key="d1">Poppy seeds</data>
+</node>
+<node id="01.1.9.4.1.11">
+  <data key="d0">item</data>
+  <data key="d1">Other spices</data>
+</node>
+<node id="01.1.9.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Papad, bhujia, namkeen, mixture and chanachur</data>
+</node>
+<node id="01.1.9.9.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Health supplements (probiotic tablet and drinks)</data>
+</node>
+<node id="01.2.1.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Fruit juice</data>
+</node>
+<node id="01.2.2.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Coffee: powder</data>
+</node>
+<node id="01.2.3.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Tea: leaf</data>
+</node>
+<node id="01.2.9.0.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Health drinks</data>
+</node>
+<node id="01.2.9.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Health supplements (protein powder)</data>
+</node>
+<node id="01.2.9.0.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Other cold beverages</data>
+</node>
+<node id="01.2.4.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Beverages: cocoa and chocolate drink</data>
+</node>
+<node id="01.2.5.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Packaged water</data>
+</node>
+<node id="01.2.6.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Soda drinks</data>
+</node>
+<node id="01.3.0.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Grinding/ husking charges</data>
+</node>
+<node id="02.1.1.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Foreign/refined liquor or wine</data>
+</node>
+<node id="02.1.1.0.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Country liquor</data>
+</node>
+<node id="02.1.2.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Toddy</data>
+</node>
+<node id="02.1.3.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Beer</data>
+</node>
+<node id="02.1.9.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Other intoxicants</data>
+</node>
+<node id="02.3.0.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Cigarettes</data>
+</node>
+<node id="02.3.0.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Cheroot</data>
+</node>
+<node id="02.3.0.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Gutka, zarda, kimam, surti</data>
+</node>
+<node id="02.3.0.9.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Paan: finished</data>
+</node>
+<node id="02.3.0.9.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Bidi</data>
+</node>
+<node id="02.3.0.9.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Ingredients for paan</data>
+</node>
+<node id="02.3.0.9.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Leaf tobacco</data>
+</node>
+<node id="02.3.0.9.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Paan: leaf</data>
+</node>
+<node id="02.3.0.9.1.07">
+  <data key="d0">item</data>
+  <data key="d1">Hookah tobacco</data>
+</node>
+<node id="02.3.0.9.1.08">
+  <data key="d0">item</data>
+  <data key="d1">Snuff</data>
+</node>
+<node id="02.3.0.9.1.09">
+  <data key="d0">item</data>
+  <data key="d1">Other tobacco products</data>
+</node>
+<node id="03.1.1.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Clothing materials</data>
+</node>
+<node id="03.1.2.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Shirts, T-shirts, Kurta (gents)</data>
+</node>
+<node id="03.1.2.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Trousers, jeans, track pant, shorts (gents)</data>
+</node>
+<node id="03.1.2.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Coat, jacket, blazer, sweater, sweatshirts and windcheater (gents)</data>
+</node>
+<node id="03.1.2.1.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Dhoti/ Lungi</data>
+</node>
+<node id="03.1.2.1.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Other garments for men or boys</data>
+</node>
+<node id="03.1.2.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Saree</data>
+</node>
+<node id="03.1.2.2.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Tops, shrugs, kurti (ladies)</data>
+</node>
+<node id="03.1.2.2.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Trousers, jeans, slawars, Skirts (ladies)</data>
+</node>
+<node id="03.1.2.2.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Coat, jacket, blazer, sweater, sweatshirts and windcheater  (ladies)</data>
+</node>
+<node id="03.1.2.2.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Other garments for women or girls</data>
+</node>
+<node id="03.1.2.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Garments for infants</data>
+</node>
+<node id="03.1.2.4.1.01">
+  <data key="d0">item</data>
+  <data key="d1">School uniforms</data>
+</node>
+<node id="03.1.3.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Gamchha, towel and handkerchief</data>
+</node>
+<node id="03.1.3.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Shawl and chaddar</data>
+</node>
+<node id="03.1.3.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Other articles of clothing (including knitting wool)</data>
+</node>
+<node id="03.1.4.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Washerman, laundry, ironing, dry cleaning and dyeing</data>
+</node>
+<node id="03.1.4.2.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Tailor</data>
+</node>
+<node id="03.2.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Footwear for men</data>
+</node>
+<node id="03.2.1.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Footwear for women</data>
+</node>
+<node id="03.2.1.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Footwear for infants and children</data>
+</node>
+<node id="04.1.1.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">House Rent</data>
+</node>
+<node id="04.3.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Plugs, switches and other electrical fittings</data>
+</node>
+<node id="04.3.2.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Residential building and land (minor repairs)</data>
+</node>
+<node id="04.3.2.0.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Repair charges for non-durables (electricity charges, plumbing charges etc.)</data>
+</node>
+<node id="04.3.2.0.2.03">
+  <data key="d0">item</data>
+  <data key="d1">Watchmen/security guard</data>
+</node>
+<node id="04.3.2.0.2.04">
+  <data key="d0">item</data>
+  <data key="d1">Other consumer rent</data>
+</node>
+<node id="04.4.1.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Water charges</data>
+</node>
+<node id="04.4.4.9.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Sweeper</data>
+</node>
+<node id="04.5.1.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Electricity charges</data>
+</node>
+<node id="04.5.2.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">LPG cylinder and piped natural gas</data>
+</node>
+<node id="04.5.3.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Kerosene</data>
+</node>
+<node id="04.5.3.0.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Kerosene PDS</data>
+</node>
+<node id="04.5.4.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Coal</data>
+</node>
+<node id="04.5.4.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Firewood and chips</data>
+</node>
+<node id="04.5.4.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Charcoal</data>
+</node>
+<node id="04.5.4.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Dung cake</data>
+</node>
+<node id="04.5.4.9.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Fuel (biogas and gobar gas)</data>
+</node>
+<node id="05.1.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Chair, stool, bench and table</data>
+</node>
+<node id="05.1.1.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Almirah and dressing table</data>
+</node>
+<node id="05.1.1.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Bedstead</data>
+</node>
+<node id="05.1.1.1.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Other furniture and fixtures</data>
+</node>
+<node id="05.1.1.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Lantern, lamp, electric lampshade and emergency light</data>
+</node>
+<node id="05.1.1.3.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Other electric bulb, tubelight and decorative lights</data>
+</node>
+<node id="05.1.1.4.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Carpet, daree and other floor mattings</data>
+</node>
+<node id="05.1.1.4.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Paintings, drawings and engravings</data>
+</node>
+<node id="05.2.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Cloth for upholstery, curtains, tablecloth etc.</data>
+</node>
+<node id="05.2.1.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Bed sheet and bed cover</data>
+</node>
+<node id="05.2.1.2.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Rug and blanket</data>
+</node>
+<node id="05.2.1.2.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Pillow and cushion</data>
+</node>
+<node id="05.2.1.2.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Quilt and mattress</data>
+</node>
+<node id="05.2.1.2.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Mosquito net</data>
+</node>
+<node id="05.2.1.2.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Bedding</data>
+</node>
+<node id="05.3.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Refrigerator/freezers</data>
+</node>
+<node id="05.3.1.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">stove, gas burner and induction</data>
+</node>
+<node id="05.3.1.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Washing machine</data>
+</node>
+<node id="05.3.1.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Air conditioner</data>
+</node>
+<node id="05.3.1.3.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Air cooler</data>
+</node>
+<node id="05.3.1.3.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Geysers and sterilizers</data>
+</node>
+<node id="05.3.1.3.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Electric air heaters and blowers</data>
+</node>
+<node id="05.3.1.3.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Ventilation system such as exhaust, chimney, etc.</data>
+</node>
+<node id="05.3.1.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Water purifier</data>
+</node>
+<node id="05.3.1.9.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Inverter, generators and stabilizers</data>
+</node>
+<node id="05.3.1.9.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Sewing machine</data>
+</node>
+<node id="05.3.1.9.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Air purifier</data>
+</node>
+<node id="05.3.1.9.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Other machines for household work</data>
+</node>
+<node id="05.3.1.9.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Other durables</data>
+</node>
+<node id="05.3.2.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Mixer/grinder, juicer and food processor</data>
+</node>
+<node id="05.3.2.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Other cooking/ household appliances</data>
+</node>
+<node id="05.3.2.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Electric fan</data>
+</node>
+<node id="05.3.2.9.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Bathroom and sanitary equipment</data>
+</node>
+<node id="05.3.2.9.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Electric iron, heater, toaster, micro-oven, electric kettle, vacuum cleaner and other electric heating appliances</data>
+</node>
+<node id="05.4.0.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Glassware</data>
+</node>
+<node id="05.4.0.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Bucket and other plastic goods</data>
+</node>
+<node id="05.4.0.3.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Stainless steel utensils</data>
+</node>
+<node id="05.4.0.3.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Water bottle/feeding bottle</data>
+</node>
+<node id="05.4.0.3.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Casseroles, thermos, flask and thermoware</data>
+</node>
+<node id="05.4.0.3.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Other metal utensils (non-stick cookware, etc.)</data>
+</node>
+<node id="05.4.0.3.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Other crockery and utensils</data>
+</node>
+<node id="05.4.0.3.1.07">
+  <data key="d0">item</data>
+  <data key="d1">Pressure cooker/ pressure pan</data>
+</node>
+<node id="05.5.2.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">LED bulb, CFL bulbs</data>
+</node>
+<node id="05.5.2.2.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Electric batteries</data>
+</node>
+<node id="05.5.2.2.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Other minor durable-type goods</data>
+</node>
+<node id="05.6.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Washing soap/soda/powder/liquid detergent</data>
+</node>
+<node id="05.6.1.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Floor cleaner, toilet cleaner</data>
+</node>
+<node id="05.6.1.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Other washing requisites</data>
+</node>
+<node id="05.6.1.9.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Incense (agarbatti) and room freshener</data>
+</node>
+<node id="05.6.1.9.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Mosquito repellent, insecticide, anti-rodent, etc.</data>
+</node>
+<node id="05.6.1.9.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Earthenware, paperware, thermocol plates, etc.</data>
+</node>
+<node id="05.6.1.9.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Matchbox</data>
+</node>
+<node id="05.6.1.9.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Candle</data>
+</node>
+<node id="05.6.1.9.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Other petty articles</data>
+</node>
+<node id="05.6.2.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Domestic helper/cook</data>
+</node>
+<node id="05.6.2.1.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Driver</data>
+</node>
+<node id="05.6.2.1.2.03">
+  <data key="d0">item</data>
+  <data key="d1">Attendant, babysitter</data>
+</node>
+<node id="05.6.2.9.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Other consumer services excluding conveyance</data>
+</node>
+<node id="06.1.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Medicine</data>
+</node>
+<node id="06.1.1.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Health supplements (chawanprash)</data>
+</node>
+<node id="06.1.2.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Other medical equipment</data>
+</node>
+<node id="06.1.2.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Family planning devices</data>
+</node>
+<node id="06.1.2.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Nebulizer</data>
+</node>
+<node id="06.1.3.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Spectacles/goggles, contact lenses</data>
+</node>
+<node id="06.1.3.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Hearing aids and orthopaedic equipment</data>
+</node>
+<node id="06.1.3.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Massager</data>
+</node>
+<node id="06.1.3.3.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Wheelchair</data>
+</node>
+<node id="06.2.3.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Doctor's/surgeon's fee</data>
+</node>
+<node id="06.2.3.1.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Other medical expenses</data>
+</node>
+<node id="06.3.1.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Hospital and nursing home charges</data>
+</node>
+<node id="06.4.1.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">X-ray, ECG and pathological test</data>
+</node>
+<node id="07.1.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Motor car and jeep</data>
+</node>
+<node id="07.1.2.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Motor cycle and scooter</data>
+</node>
+<node id="07.1.3.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Bicycle</data>
+</node>
+<node id="07.2.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Tyres and tubes</data>
+</node>
+<node id="07.2.1.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Other transport equipment</data>
+</node>
+<node id="07.2.1.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Helmet</data>
+</node>
+<node id="07.2.2.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Diesel</data>
+</node>
+<node id="07.2.2.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Petrol</data>
+</node>
+<node id="07.2.2.3.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Other natural gas (CNG)</data>
+</node>
+<node id="07.3.1.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Rail fare</data>
+</node>
+<node id="07.3.1.2.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Bus/tram fare: occasional</data>
+</node>
+<node id="07.3.2.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Bus/tram fare for commuting to work: daily</data>
+</node>
+<node id="07.3.2.1.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Bus fare for commuting to work: periodic</data>
+</node>
+<node id="07.3.2.2.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Taxi fare</data>
+</node>
+<node id="07.3.2.2.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Car/bus hired for ceremonial occasion, picnic, etc</data>
+</node>
+<node id="07.3.2.3.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Bus fare for school, college: periodic</data>
+</node>
+<node id="07.3.2.3.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Bus /tram fare for school, college: daily</data>
+</node>
+<node id="07.3.2.9.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Auto-rickshaw/e-rickshaw fare</data>
+</node>
+<node id="07.3.2.9.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Rickshaw fare</data>
+</node>
+<node id="07.3.2.9.2.03">
+  <data key="d0">item</data>
+  <data key="d1">Other conveyance expenses</data>
+</node>
+<node id="07.3.3.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Airfare</data>
+</node>
+<node id="07.3.4.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Steamer, boat fare</data>
+</node>
+<node id="07.4.1.2.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Postage, couriers and money order</data>
+</node>
+<node id="08.1.1.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Telephone instrument (landline)</data>
+</node>
+<node id="08.1.2.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Mobile handset</data>
+</node>
+<node id="08.1.3.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">PC/ Laptop/ tablet and other peripherals incl. software</data>
+</node>
+<node id="08.1.4.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Television</data>
+</node>
+<node id="08.1.4.0.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Headphone, earphone, ear pod, airpod and bluetooth devices</data>
+</node>
+<node id="08.1.5.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Pen-drive and external hard disk</data>
+</node>
+<node id="08.3.3.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Internet expenses</data>
+</node>
+<node id="08.3.4.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Telephone charges: mobile</data>
+</node>
+<node id="08.3.4.0.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Telephone charges: landline</data>
+</node>
+<node id="08.3.9.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Cable TV/DTH/set top box</data>
+</node>
+<node id="08.3.9.2.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Online media service provider/streaming services</data>
+</node>
+<node id="09.1.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Camera and photographic equipment</data>
+</node>
+<node id="09.2.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Other goods for recreation</data>
+</node>
+<node id="09.2.2.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Sports goods</data>
+</node>
+<node id="09.2.2.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Exercise equipment</data>
+</node>
+<node id="09.2.2.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Other sports goods</data>
+</node>
+<node id="09.3.1.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Flower (fresh)</data>
+</node>
+<node id="09.3.2.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Pet animals</data>
+</node>
+<node id="09.4.6.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Other entertainment (mela, fair, picnic, etc.)</data>
+</node>
+<node id="09.4.6.2.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Club, gym, swimming fees and other subscriptions</data>
+</node>
+<node id="09.5.1.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Musical instruments</data>
+</node>
+<node id="09.6.1.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Cinema, theatre</data>
+</node>
+<node id="09.6.3.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Photography</data>
+</node>
+<node id="09.7.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Books/ journals</data>
+</node>
+<node id="09.7.2.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Newspapers and periodicals</data>
+</node>
+<node id="09.7.4.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Stationery</data>
+</node>
+<node id="10.1.0.2.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Tuition fees (Primary/Upper Primary class)</data>
+</node>
+<node id="10.2.0.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Tuition fees (Secondary/Upper Secondary class)</data>
+</node>
+<node id="10.4.0.0.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Tuition fees (Higher education)</data>
+</node>
+<node id="10.5.0.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Private tutor/ coaching centre</data>
+</node>
+<node id="10.5.0.1.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Other educational expenses</data>
+</node>
+<node id="11.1.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Cooked meals</data>
+</node>
+<node id="11.1.1.2.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Cooked snacks</data>
+</node>
+<node id="11.2.0.1.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Hotel lodging charges</data>
+</node>
+<node id="13.1.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Other personal goods</data>
+</node>
+<node id="13.1.2.0.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Toilet soap, body-wash, hand-wash, shower gel and face-wash</data>
+</node>
+<node id="13.1.2.0.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Perfume, body spray, deodorant and roll-ons</data>
+</node>
+<node id="13.1.2.0.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Powder, cream, body lotion and moisturizers</data>
+</node>
+<node id="13.1.2.0.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Toothpaste, mouthwash and toothbrush</data>
+</node>
+<node id="13.1.2.0.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Hair oil and hair colour</data>
+</node>
+<node id="13.1.2.0.1.06">
+  <data key="d0">item</data>
+  <data key="d1">Shampoo, conditioner, hair serum/gel and hair cream</data>
+</node>
+<node id="13.1.2.0.1.07">
+  <data key="d0">item</data>
+  <data key="d1">Sanitary napkins</data>
+</node>
+<node id="13.1.2.0.1.08">
+  <data key="d0">item</data>
+  <data key="d1">Baby products</data>
+</node>
+<node id="13.1.2.0.1.09">
+  <data key="d0">item</data>
+  <data key="d1">Shaving blades, shaving stick and razor</data>
+</node>
+<node id="13.1.2.0.1.10">
+  <data key="d0">item</data>
+  <data key="d1">Shaving cream, shaving foam, aftershave lotion and aftershave balm</data>
+</node>
+<node id="13.1.2.0.1.11">
+  <data key="d0">item</data>
+  <data key="d1">Sanitizer</data>
+</node>
+<node id="13.1.2.0.1.12">
+  <data key="d0">item</data>
+  <data key="d1">Weighing machine</data>
+</node>
+<node id="13.1.2.0.1.13">
+  <data key="d0">item</data>
+  <data key="d1">Other beauty products</data>
+</node>
+<node id="13.1.2.0.1.14">
+  <data key="d0">item</data>
+  <data key="d1">Other toilet articles</data>
+</node>
+<node id="13.1.2.0.1.15">
+  <data key="d0">item</data>
+  <data key="d1">Other hair products</data>
+</node>
+<node id="13.1.3.2.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Barber, beautician and spas</data>
+</node>
+<node id="13.2.1.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Gold /diamond /platinum jewellery</data>
+</node>
+<node id="13.2.1.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Silver jewellery</data>
+</node>
+<node id="13.2.1.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Clock, watch, smartwatch and fitness tracker</data>
+</node>
+<node id="13.2.1.1.1.04">
+  <data key="d0">item</data>
+  <data key="d1">Jewels, pearls, precious stones</data>
+</node>
+<node id="13.2.1.1.1.05">
+  <data key="d0">item</data>
+  <data key="d1">Other jewellery and ornaments</data>
+</node>
+<node id="13.2.9.1.1.01">
+  <data key="d0">item</data>
+  <data key="d1">Back-pack, handbags, vanity bags, purse and clutch</data>
+</node>
+<node id="13.2.9.1.1.02">
+  <data key="d0">item</data>
+  <data key="d1">Suitcase, trolley bag, duffle bag and trunk</data>
+</node>
+<node id="13.2.9.1.1.03">
+  <data key="d0">item</data>
+  <data key="d1">Umbrella and Raincoat</data>
+</node>
+<node id="13.9.0.2.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Priest</data>
+</node>
+<node id="13.9.0.9.2.01">
+  <data key="d0">item</data>
+  <data key="d1">Photocopying charges</data>
+</node>
+<node id="13.9.0.9.2.02">
+  <data key="d0">item</data>
+  <data key="d1">Legal expenses</data>
+</node>
+<edge source="01" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">36.75</data>
+</edge>
+<edge source="02" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">2.99</data>
+</edge>
+<edge source="03" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">6.38</data>
+</edge>
+<edge source="04" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">17.66</data>
+</edge>
+<edge source="05" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">4.47</data>
+</edge>
+<edge source="06" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">6.10</data>
+</edge>
+<edge source="07" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">8.80</data>
+</edge>
+<edge source="08" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">3.61</data>
+</edge>
+<edge source="09" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">1.52</data>
+</edge>
+<edge source="10" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">3.33</data>
+</edge>
+<edge source="11" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">3.35</data>
+</edge>
+<edge source="13" target="GENERAL">
+  <data key="d2">part_of</data>
+  <data key="d3">5.04</data>
+</edge>
+<edge source="01.1" target="01">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2" target="01">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.3" target="01">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1" target="02">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3" target="02">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1" target="03">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.2" target="03">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.1" target="04">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3" target="04">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.4" target="04">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5" target="04">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1" target="05">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2" target="05">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3" target="05">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4" target="05">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.5" target="05">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6" target="05">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1" target="06">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.2" target="06">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.3" target="06">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.4" target="06">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1" target="07">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2" target="07">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3" target="07">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.4" target="07">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1" target="08">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3" target="08">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.1" target="09">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.2" target="09">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.3" target="09">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.4" target="09">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.5" target="09">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.6" target="09">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7" target="09">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.1" target="10">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.2" target="10">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.4" target="10">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.5" target="10">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.1" target="11">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.2" target="11">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1" target="13">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2" target="13">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.9" target="13">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1" target="01.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.2" target="01.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.3" target="01.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4" target="01.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5" target="01.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6" target="01.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7" target="01.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8" target="01.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9" target="01.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.1" target="01.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.2" target="01.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.3" target="01.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.9" target="01.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.4" target="01.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.5" target="01.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.6" target="01.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.3.0" target="01.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.1" target="02.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.2" target="02.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.3" target="02.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.9" target="02.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0" target="02.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.1" target="03.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2" target="03.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.3" target="03.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.4" target="03.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.2.1" target="03.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.1.1" target="04.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3.1" target="04.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3.2" target="04.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.4.1" target="04.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.4.4" target="04.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.1" target="04.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.2" target="04.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.3" target="04.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4" target="04.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1" target="05.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1" target="05.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1" target="05.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.2" target="05.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0" target="05.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.5.2" target="05.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1" target="05.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.2" target="05.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.1" target="06.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.2" target="06.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.3" target="06.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.2.3" target="06.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.3.1" target="06.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.4.1" target="06.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1.1" target="07.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1.2" target="07.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1.3" target="07.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.1" target="07.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.2" target="07.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.1" target="07.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2" target="07.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.3" target="07.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.4" target="07.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.4.1" target="07.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.1" target="08.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.2" target="08.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.3" target="08.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.4" target="08.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.5" target="08.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.3" target="08.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.4" target="08.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.9" target="08.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.1.1" target="09.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.2.1" target="09.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.2.2" target="09.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.3.1" target="09.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.3.2" target="09.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.4.6" target="09.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.5.1" target="09.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.6.1" target="09.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.6.3" target="09.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7.1" target="09.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7.2" target="09.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7.4" target="09.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.1.0" target="10.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.2.0" target="10.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.4.0" target="10.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.5.0" target="10.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.1.1" target="11.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.2.0" target="11.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.1" target="13.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2" target="13.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.3" target="13.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.1" target="13.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.9" target="13.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.9.0" target="13.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1" target="01.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.2" target="01.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.3" target="01.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.4" target="01.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.5" target="01.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.9" target="01.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.2.2" target="01.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.3.1" target="01.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.1" target="01.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.3" target="01.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.5" target="01.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.6" target="01.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.7" target="01.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.8" target="01.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.9" target="01.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.1" target="01.1.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.2" target="01.1.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.3" target="01.1.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.1" target="01.1.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.2" target="01.1.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.3" target="01.1.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.4" target="01.1.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.5" target="01.1.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.7" target="01.1.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.8" target="01.1.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.1" target="01.1.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.2" target="01.1.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.3" target="01.1.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.4" target="01.1.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.5" target="01.1.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6" target="01.1.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.9" target="01.1.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.1" target="01.1.8">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.3" target="01.1.8">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.5" target="01.1.8">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.6" target="01.1.8">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.9" target="01.1.8">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.1" target="01.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.2" target="01.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.3" target="01.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4" target="01.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.9" target="01.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.1.0" target="01.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.2.0" target="01.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.3.0" target="01.2.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.9.0" target="01.2.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.4.0" target="01.2.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.5.0" target="01.2.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.6.0" target="01.2.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.3.0.0" target="01.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.1.0" target="02.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.2.2" target="02.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.3.0" target="02.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.9.0" target="02.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.1" target="02.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.2" target="02.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9" target="02.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.1.0" target="03.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.1" target="03.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.2" target="03.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.3" target="03.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.4" target="03.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.3.1" target="03.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.4.1" target="03.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.4.2" target="03.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.2.1.1" target="03.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.2.1.2" target="03.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.2.1.3" target="03.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.1.1.0" target="04.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3.1.1" target="04.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3.2.0" target="04.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.4.1.1" target="04.4.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.4.4.9" target="04.4.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.1.0" target="04.5.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.2.2" target="04.5.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.3.0" target="04.5.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4.1" target="04.5.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4.2" target="04.5.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4.3" target="04.5.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4.9" target="04.5.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.1" target="05.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.3" target="05.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.4" target="05.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1.1" target="05.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1.2" target="05.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.1" target="05.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.2" target="05.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.3" target="05.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.9" target="05.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.2.1" target="05.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.2.9" target="05.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.1" target="05.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.3" target="05.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.5.2.2" target="05.5.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.1" target="05.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.9" target="05.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.2.1" target="05.6.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.2.9" target="05.6.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.1.1" target="06.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.1.2" target="06.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.2.1" target="06.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.2.2" target="06.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.2.3" target="06.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.3.1" target="06.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.3.2" target="06.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.3.3" target="06.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.2.3.1" target="06.2.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.3.1.0" target="06.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.4.1.0" target="06.4.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1.1.1" target="07.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1.2.0" target="07.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1.3.0" target="07.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.1.1" target="07.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.1.2" target="07.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.1.3" target="07.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.2.1" target="07.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.2.2" target="07.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.2.3" target="07.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.1.1" target="07.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.1.2" target="07.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.1" target="07.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.2" target="07.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.3" target="07.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.9" target="07.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.3.1" target="07.3.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.4.0" target="07.3.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.4.1.2" target="07.4.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.1.0" target="08.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.2.0" target="08.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.3.1" target="08.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.4.0" target="08.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.5.0" target="08.1.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.3.0" target="08.3.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.4.0" target="08.3.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.9.2" target="08.3.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.1.1.1" target="09.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.2.1.1" target="09.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.2.2.1" target="09.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.3.1.2" target="09.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.3.2.1" target="09.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.4.6.1" target="09.4.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.4.6.2" target="09.4.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.5.1.0" target="09.5.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.6.1.0" target="09.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.6.3.0" target="09.6.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7.1.1" target="09.7.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7.2.1" target="09.7.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7.4.0" target="09.7.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.1.0.2" target="10.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.2.0.0" target="10.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.4.0.0" target="10.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.5.0.1" target="10.5.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.1.1.1" target="11.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.1.1.2" target="11.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.2.0.1" target="11.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.1.1" target="13.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0" target="13.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.3.2" target="13.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.1.1" target="13.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.9.1" target="13.2.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.9.0.2" target="13.9.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.9.0.9" target="13.9.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.01" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.02" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.03" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.04" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.05" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.06" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.07" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.08" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.09" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.10" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.11" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.1.1.12" target="01.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.2.1.01" target="01.1.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.2.1.02" target="01.1.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.2.1.03" target="01.1.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.3.1.01" target="01.1.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.3.1.02" target="01.1.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.3.1.03" target="01.1.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.3.1.04" target="01.1.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.4.1.01" target="01.1.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.4.1.02" target="01.1.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.4.1.03" target="01.1.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.5.1.01" target="01.1.1.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.5.1.02" target="01.1.1.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.9.1.01" target="01.1.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.1.9.1.02" target="01.1.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.2.2.1.01" target="01.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.2.2.1.02" target="01.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.2.2.1.03" target="01.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.2.2.1.04" target="01.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.2.2.1.05" target="01.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.3.1.1.01" target="01.1.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.1.1.01" target="01.1.4.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.3.1.01" target="01.1.4.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.5.1.01" target="01.1.4.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.5.1.02" target="01.1.4.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.6.1.01" target="01.1.4.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.6.1.02" target="01.1.4.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.6.1.03" target="01.1.4.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.7.1.01" target="01.1.4.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.7.1.02" target="01.1.4.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.7.1.03" target="01.1.4.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.8.1.01" target="01.1.4.8">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.4.9.1.01" target="01.1.4.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.1.1.01" target="01.1.5.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.1.1.02" target="01.1.5.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.1.1.03" target="01.1.5.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.1.1.04" target="01.1.5.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.1.1.05" target="01.1.5.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.1.1.06" target="01.1.5.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.2.1.01" target="01.1.5.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.2.1.02" target="01.1.5.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.5.3.1.01" target="01.1.5.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.1.1.01" target="01.1.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.1.1.02" target="01.1.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.1.1.03" target="01.1.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.1.1.04" target="01.1.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.1.1.05" target="01.1.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.1.1.06" target="01.1.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.1.1.07" target="01.1.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.1.1.08" target="01.1.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.2.1.01" target="01.1.6.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.2.1.02" target="01.1.6.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.3.1.01" target="01.1.6.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.3.1.02" target="01.1.6.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.3.1.03" target="01.1.6.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.3.1.04" target="01.1.6.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.4.1.01" target="01.1.6.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.5.1.01" target="01.1.6.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.5.1.02" target="01.1.6.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.5.1.03" target="01.1.6.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.5.1.04" target="01.1.6.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.5.1.05" target="01.1.6.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.7.1.01" target="01.1.6.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.7.1.02" target="01.1.6.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.7.1.03" target="01.1.6.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.7.1.04" target="01.1.6.7">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.8.1.01" target="01.1.6.8">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.8.1.02" target="01.1.6.8">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.6.8.1.03" target="01.1.6.8">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.1.1.01" target="01.1.7.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.1.1.02" target="01.1.7.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.1.1.03" target="01.1.7.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.2.1.01" target="01.1.7.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.2.1.02" target="01.1.7.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.2.1.03" target="01.1.7.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.2.1.04" target="01.1.7.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.2.1.05" target="01.1.7.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.2.1.06" target="01.1.7.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.3.1.01" target="01.1.7.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.3.1.02" target="01.1.7.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.4.1.01" target="01.1.7.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.4.1.02" target="01.1.7.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.4.1.03" target="01.1.7.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.4.1.04" target="01.1.7.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.4.1.05" target="01.1.7.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.4.1.06" target="01.1.7.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.5.1.01" target="01.1.7.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6.1.01" target="01.1.7.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6.1.02" target="01.1.7.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6.1.03" target="01.1.7.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6.1.04" target="01.1.7.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6.1.05" target="01.1.7.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6.1.06" target="01.1.7.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6.1.07" target="01.1.7.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6.1.08" target="01.1.7.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.6.1.09" target="01.1.7.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.9.1.01" target="01.1.7.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.9.1.02" target="01.1.7.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.7.9.1.03" target="01.1.7.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.1.1.01" target="01.1.8.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.1.1.02" target="01.1.8.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.1.1.03" target="01.1.8.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.3.1.01" target="01.1.8.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.3.1.02" target="01.1.8.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.5.1.01" target="01.1.8.5">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.6.1.01" target="01.1.8.6">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.9.1.01" target="01.1.8.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.8.9.1.02" target="01.1.8.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.1.1.01" target="01.1.9.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.1.1.02" target="01.1.9.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.2.1.01" target="01.1.9.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.3.1.01" target="01.1.9.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.3.1.02" target="01.1.9.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.3.1.03" target="01.1.9.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.01" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.02" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.03" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.04" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.05" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.06" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.07" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.08" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.09" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.10" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.4.1.11" target="01.1.9.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.9.1.01" target="01.1.9.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.1.9.9.1.02" target="01.1.9.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.1.0.1.01" target="01.2.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.2.0.1.01" target="01.2.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.3.0.1.01" target="01.2.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.9.0.1.02" target="01.2.9.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.9.0.1.01" target="01.2.9.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.9.0.1.03" target="01.2.9.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.4.0.1.01" target="01.2.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.5.0.1.01" target="01.2.5.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.2.6.0.1.01" target="01.2.6.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="01.3.0.0.2.01" target="01.3.0.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.1.0.1.01" target="02.1.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.1.0.1.02" target="02.1.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.2.2.1.01" target="02.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.3.0.1.01" target="02.1.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.1.9.0.1.01" target="02.1.9.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.1.1.01" target="02.3.0.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.2.1.01" target="02.3.0.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9.1.01" target="02.3.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9.1.02" target="02.3.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9.1.03" target="02.3.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9.1.04" target="02.3.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9.1.05" target="02.3.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9.1.06" target="02.3.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9.1.07" target="02.3.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9.1.08" target="02.3.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="02.3.0.9.1.09" target="02.3.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.1.0.1.01" target="03.1.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.1.1.01" target="03.1.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.1.1.02" target="03.1.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.1.1.03" target="03.1.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.1.1.04" target="03.1.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.1.1.05" target="03.1.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.2.1.01" target="03.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.2.1.02" target="03.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.2.1.03" target="03.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.2.1.04" target="03.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.2.1.05" target="03.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.3.1.01" target="03.1.2.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.2.4.1.01" target="03.1.2.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.3.1.1.01" target="03.1.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.3.1.1.02" target="03.1.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.3.1.1.03" target="03.1.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.4.1.2.01" target="03.1.4.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.1.4.2.2.01" target="03.1.4.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.2.1.1.1.01" target="03.2.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.2.1.2.1.01" target="03.2.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="03.2.1.3.1.01" target="03.2.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.1.1.0.2.01" target="04.1.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3.1.1.1.01" target="04.3.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3.2.0.2.01" target="04.3.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3.2.0.2.02" target="04.3.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3.2.0.2.03" target="04.3.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.3.2.0.2.04" target="04.3.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.4.1.1.2.01" target="04.4.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.4.4.9.2.01" target="04.4.4.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.1.0.2.01" target="04.5.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.2.2.1.01" target="04.5.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.3.0.1.01" target="04.5.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.3.0.1.02" target="04.5.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4.1.1.01" target="04.5.4.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4.2.1.01" target="04.5.4.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4.3.1.01" target="04.5.4.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4.9.1.01" target="04.5.4.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="04.5.4.9.1.02" target="04.5.4.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.1.1.01" target="05.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.1.1.02" target="05.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.1.1.03" target="05.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.1.1.04" target="05.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.3.1.01" target="05.1.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.3.1.02" target="05.1.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.4.1.01" target="05.1.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.1.1.4.1.02" target="05.1.1.4">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1.1.1.01" target="05.2.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1.2.1.01" target="05.2.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1.2.1.02" target="05.2.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1.2.1.03" target="05.2.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1.2.1.04" target="05.2.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1.2.1.05" target="05.2.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.2.1.2.1.06" target="05.2.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.1.1.01" target="05.3.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.1.1.02" target="05.3.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.2.1.01" target="05.3.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.3.1.01" target="05.3.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.3.1.02" target="05.3.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.3.1.03" target="05.3.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.3.1.04" target="05.3.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.3.1.05" target="05.3.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.9.1.01" target="05.3.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.9.1.02" target="05.3.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.9.1.03" target="05.3.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.9.1.04" target="05.3.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.9.1.05" target="05.3.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.1.9.1.06" target="05.3.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.2.1.1.01" target="05.3.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.2.1.1.02" target="05.3.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.2.9.1.01" target="05.3.2.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.2.9.1.02" target="05.3.2.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.3.2.9.1.03" target="05.3.2.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.1.1.01" target="05.4.0.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.3.1.01" target="05.4.0.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.3.1.02" target="05.4.0.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.3.1.03" target="05.4.0.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.3.1.04" target="05.4.0.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.3.1.05" target="05.4.0.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.3.1.06" target="05.4.0.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.4.0.3.1.07" target="05.4.0.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.5.2.2.1.01" target="05.5.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.5.2.2.1.02" target="05.5.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.5.2.2.1.03" target="05.5.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.1.1.01" target="05.6.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.1.1.02" target="05.6.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.1.1.03" target="05.6.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.9.1.01" target="05.6.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.9.1.02" target="05.6.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.9.1.03" target="05.6.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.9.1.04" target="05.6.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.9.1.05" target="05.6.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.1.9.1.06" target="05.6.1.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.2.1.2.01" target="05.6.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.2.1.2.02" target="05.6.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.2.1.2.03" target="05.6.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="05.6.2.9.2.01" target="05.6.2.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.1.1.1.01" target="06.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.1.2.1.01" target="06.1.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.2.1.1.01" target="06.1.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.2.2.1.01" target="06.1.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.2.3.1.01" target="06.1.2.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.3.1.1.01" target="06.1.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.3.2.1.01" target="06.1.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.3.3.1.01" target="06.1.3.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.1.3.3.1.02" target="06.1.3.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.2.3.1.2.01" target="06.2.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.2.3.1.2.02" target="06.2.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.3.1.0.2.01" target="06.3.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="06.4.1.0.2.01" target="06.4.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1.1.1.1.01" target="07.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1.2.0.1.01" target="07.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.1.3.0.1.01" target="07.1.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.1.1.1.01" target="07.2.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.1.2.1.01" target="07.2.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.1.3.1.01" target="07.2.1.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.2.1.1.01" target="07.2.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.2.2.1.01" target="07.2.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.2.2.3.1.01" target="07.2.2.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.1.1.2.01" target="07.3.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.1.2.2.01" target="07.3.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.1.2.01" target="07.3.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.1.2.02" target="07.3.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.2.2.01" target="07.3.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.2.2.02" target="07.3.2.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.3.2.01" target="07.3.2.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.3.2.02" target="07.3.2.3">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.9.2.01" target="07.3.2.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.9.2.02" target="07.3.2.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.2.9.2.03" target="07.3.2.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.3.1.2.01" target="07.3.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.3.4.0.2.01" target="07.3.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="07.4.1.2.2.01" target="07.4.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.1.0.1.01" target="08.1.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.2.0.1.01" target="08.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.3.1.1.01" target="08.1.3.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.4.0.1.01" target="08.1.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.4.0.1.02" target="08.1.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.1.5.0.1.01" target="08.1.5.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.3.0.2.01" target="08.3.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.4.0.2.01" target="08.3.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.4.0.2.02" target="08.3.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.9.2.1.01" target="08.3.9.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="08.3.9.2.2.02" target="08.3.9.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.1.1.1.1.01" target="09.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.2.1.1.1.01" target="09.2.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.2.2.1.1.01" target="09.2.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.2.2.1.1.02" target="09.2.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.2.2.1.1.03" target="09.2.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.3.1.2.1.01" target="09.3.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.3.2.1.1.01" target="09.3.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.4.6.1.2.01" target="09.4.6.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.4.6.2.2.01" target="09.4.6.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.5.1.0.1.01" target="09.5.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.6.1.0.2.01" target="09.6.1.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.6.3.0.1.01" target="09.6.3.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7.1.1.1.01" target="09.7.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7.2.1.1.01" target="09.7.2.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="09.7.4.0.1.01" target="09.7.4.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.1.0.2.2.01" target="10.1.0.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.2.0.0.2.01" target="10.2.0.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.4.0.0.2.01" target="10.4.0.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.5.0.1.2.01" target="10.5.0.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="10.5.0.1.2.02" target="10.5.0.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.1.1.1.1.01" target="11.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.1.1.2.1.01" target="11.1.1.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="11.2.0.1.2.01" target="11.2.0.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.1.1.1.01" target="13.1.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.01" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.02" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.03" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.04" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.05" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.06" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.07" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.08" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.09" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.10" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.11" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.12" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.13" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.14" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.2.0.1.15" target="13.1.2.0">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.1.3.2.2.01" target="13.1.3.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.1.1.1.01" target="13.2.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.1.1.1.02" target="13.2.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.1.1.1.03" target="13.2.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.1.1.1.04" target="13.2.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.1.1.1.05" target="13.2.1.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.9.1.1.01" target="13.2.9.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.9.1.1.02" target="13.2.9.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.2.9.1.1.03" target="13.2.9.1">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.9.0.2.2.01" target="13.9.0.2">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.9.0.9.2.01" target="13.9.0.9">
+  <data key="d2">part_of</data>
+</edge>
+<edge source="13.9.0.9.2.02" target="13.9.0.9">
+  <data key="d2">part_of</data>
+</edge>
+</graph></graphml>

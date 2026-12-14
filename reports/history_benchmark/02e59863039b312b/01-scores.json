@@ -1,0 +1,63 @@
+[
+  {
+    "question": "Headline CPI index in January 2019?",
+    "mode": "raw",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "GENERAL",
+      "end": "2019-01",
+      "start": "",
+      "value": "73.50",
+      "verdict": "calculated",
+      "path": ""
+    }
+  },
+  {
+    "question": "Headline CPI index in January 2019?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "GENERAL",
+      "start": "",
+      "end": "2019-01",
+      "value": "73.50",
+      "verdict": "calculated",
+      "path": [
+        "CPI (General)"
+      ],
+      "inputs": [
+        "GENERAL \u00b7 2019-01 \u00b7 73.50 \u00b7 historical-1.json"
+      ]
+    }
+  },
+  {
+    "question": "Headline CPI index in January 2019?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "GENERAL",
+      "start": "",
+      "end": "2019-01",
+      "value": "73.50",
+      "verdict": "calculated",
+      "path": [
+        "CPI (General)"
+      ],
+      "inputs": [
+        "GENERAL \u00b7 2019-01 \u00b7 73.50 \u00b7 historical-1.json"
+      ]
+    }
+  }
+]

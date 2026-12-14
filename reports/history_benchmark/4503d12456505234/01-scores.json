@@ -1,0 +1,43 @@
+[
+  {
+    "question": "Headline CPI index in January 2019?",
+    "mode": "raw",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "GENERAL",
+      "end": "2019-01",
+      "start": "",
+      "value": "73.50",
+      "verdict": "calculated",
+      "path": ""
+    }
+  },
+  {
+    "question": "Headline CPI index in January 2019?",
+    "mode": "tools",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "invalid",
+      "reason": "Specify a valid month and year or an increasing date range."
+    }
+  },
+  {
+    "question": "Headline CPI index in January 2019?",
+    "mode": "graph",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "invalid",
+      "reason": "Specify a valid month and year or an increasing date range."
+    }
+  }
+]

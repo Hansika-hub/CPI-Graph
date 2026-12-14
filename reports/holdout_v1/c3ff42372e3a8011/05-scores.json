@@ -1,0 +1,65 @@
+[
+  {
+    "question": "How much did the WPI Fuel & Power index change in percent between September 2023 and August 2024?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": false,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "change",
+      "code": "1200000000",
+      "end": "2024-08",
+      "start": "2023-09",
+      "value": "-3.51",
+      "verdict": "calculated",
+      "path": "1200000000"
+    }
+  },
+  {
+    "question": "How much did the WPI Fuel & Power index change in percent between September 2023 and August 2024?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "change",
+      "code": "1200000000",
+      "start": "2023-09",
+      "end": "2024-08",
+      "value": "-3.50",
+      "verdict": "calculated",
+      "path": [
+        "II FUEL & POWER"
+      ],
+      "inputs": [
+        "1200000000 \u00b7 2024-08 \u00b7 90.9 \u00b7 wpi.xlsx",
+        "1200000000 \u00b7 2023-09 \u00b7 94.2 \u00b7 wpi.xlsx"
+      ]
+    }
+  },
+  {
+    "question": "How much did the WPI Fuel & Power index change in percent between September 2023 and August 2024?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "change",
+      "code": "1200000000",
+      "start": "2023-09",
+      "end": "2024-08",
+      "value": "-3.50",
+      "verdict": "calculated",
+      "path": [
+        "II FUEL & POWER"
+      ],
+      "inputs": [
+        "1200000000 \u00b7 2024-08 \u00b7 90.9 \u00b7 wpi.xlsx",
+        "1200000000 \u00b7 2023-09 \u00b7 94.2 \u00b7 wpi.xlsx"
+      ]
+    }
+  }
+]

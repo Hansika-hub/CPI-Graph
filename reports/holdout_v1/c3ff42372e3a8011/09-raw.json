@@ -1,0 +1,3 @@
+{
+  "response": "{\"operation\": \"yoy\", \"code\": \"GENERAL\", \"end\": \"2026-05\", \"start\": \"\", \"value\": \"3.93\", \"verdict\": \"hypothesis\", \"path\": \"1204010001>1200000000>04>GENERAL|1204010001>1200000000>07>GENERAL\"}"
+}

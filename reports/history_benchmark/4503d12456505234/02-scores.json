@@ -1,0 +1,65 @@
+[
+  {
+    "question": "Headline CPI YoY inflation in January 2020?",
+    "mode": "raw",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "GENERAL",
+      "end": "2020-01",
+      "start": "",
+      "value": "7.62",
+      "verdict": "calculated",
+      "path": "GENERAL"
+    }
+  },
+  {
+    "question": "Headline CPI YoY inflation in January 2020?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "GENERAL",
+      "start": "",
+      "end": "2020-01",
+      "value": "+7.62",
+      "verdict": "calculated",
+      "path": [
+        "CPI (General)"
+      ],
+      "inputs": [
+        "GENERAL \u00b7 2020-01 \u00b7 79.10 \u00b7 historical-1.json",
+        "GENERAL \u00b7 2019-01 \u00b7 73.50 \u00b7 historical-1.json"
+      ]
+    }
+  },
+  {
+    "question": "Headline CPI YoY inflation in January 2020?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": true,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "yoy",
+      "code": "GENERAL",
+      "start": "",
+      "end": "2020-01",
+      "value": "+7.62",
+      "verdict": "calculated",
+      "path": [
+        "CPI (General)"
+      ],
+      "inputs": [
+        "GENERAL \u00b7 2020-01 \u00b7 79.10 \u00b7 historical-1.json",
+        "GENERAL \u00b7 2019-01 \u00b7 73.50 \u00b7 historical-1.json"
+      ]
+    }
+  }
+]

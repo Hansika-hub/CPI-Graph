@@ -1,0 +1,3 @@
+# Mandatory checks
+
+All records use Combined, base 2024. The four rows in checkvalues.json contain geography, series, month, index and published YoY percentage. The national CSV snapshot and two Tamil Nadu headline rows share the October release vintage. The pinned October CSV carries national division weights. Annex_5.3.xlsx supplies scoped item weights for the full dashboard. The two state JSON responses have adjacent source URL files. The archived MoSPI October release gives national figures on pages 1 and 6 and Tamil Nadu on page 10. Published rates use greater precision than the displayed indices. The verification tolerance is 0.01 percentage point.

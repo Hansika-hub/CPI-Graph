@@ -1,0 +1,43 @@
+[
+  {
+    "question": "Give the March 2026 rice index and trace its full hierarchy to headline CPI.",
+    "mode": "raw",
+    "correct": true,
+    "numeric": true,
+    "path": true,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "01.1.1.1.1.01",
+      "end": "2026-03",
+      "start": "",
+      "value": "102.77",
+      "verdict": "calculated",
+      "path": "01.1.1.1.1.01>01.1.1.1>01.1.1>01.1>01>GENERAL"
+    }
+  },
+  {
+    "question": "Give the March 2026 rice index and trace its full hierarchy to headline CPI.",
+    "mode": "tools",
+    "correct": false,
+    "numeric": false,
+    "path": false,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Specify one measure and a month with year. For food, specify Food and beverages or the Food group."
+    }
+  },
+  {
+    "question": "Give the March 2026 rice index and trace its full hierarchy to headline CPI.",
+    "mode": "graph",
+    "correct": false,
+    "numeric": false,
+    "path": false,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Specify one measure and a month with year. For food, specify Food and beverages or the Food group."
+    }
+  }
+]

@@ -1,0 +1,4 @@
+geography,sector,base_year,category_code,weight,release_id,source_page
+Toyland,Combined,2024,FOOD,50,toy-1,synthetic
+Toyland,Combined,2024,FUEL,30,toy-1,synthetic
+Toyland,Combined,2024,OTHER,20,toy-1,synthetic

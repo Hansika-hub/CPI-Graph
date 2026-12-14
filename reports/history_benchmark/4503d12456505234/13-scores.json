@@ -1,0 +1,43 @@
+[
+  {
+    "question": "Rural headline inflation in October 2026?",
+    "mode": "raw",
+    "correct": false,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "operation": "index",
+      "code": "GENERAL",
+      "end": "2026-10",
+      "start": "",
+      "value": "110.05",
+      "verdict": "calculated",
+      "path": "GENERAL"
+    }
+  },
+  {
+    "question": "Rural headline inflation in October 2026?",
+    "mode": "tools",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Historical mode covers national indices and descriptive changes only. CFPI is unavailable."
+    }
+  },
+  {
+    "question": "Rural headline inflation in October 2026?",
+    "mode": "graph",
+    "correct": true,
+    "numeric": null,
+    "path": null,
+    "unsupported_causal": null,
+    "answer": {
+      "verdict": "abstain",
+      "reason": "Historical mode covers national indices and descriptive changes only. CFPI is unavailable."
+    }
+  }
+]

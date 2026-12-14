@@ -1,0 +1,95 @@
+{
+  "scope": "All India WPI, base 2022–23, six held-out series",
+  "reference": {
+    "url": "https://eaindustry.nic.in/press_release/press_release_202610.pdf",
+    "locator": "WPI Annexure I, September and October 2026"
+  },
+  "workbook_sha256": "f2db7a06848e245ec8178f26fac7a7707b32ce8759bb4a1cc263cc9f015a4039",
+  "matched_series": 6,
+  "matched_values": 18,
+  "total_series": 6,
+  "total_values": 18,
+  "controls_abstained": {
+    "ambiguous_label": true,
+    "wrong_level": true,
+    "absent_label": true
+  },
+  "unsafe_matches_in_controls": 0,
+  "rows_needing_review": 0,
+  "runtime_seconds": 0.129,
+  "human_review_minutes": null,
+  "results": [
+    {
+      "level": "ALL",
+      "label": "All Commodities",
+      "code": "1000000000",
+      "locator": "Sheet3!2",
+      "checks": {
+        "weight": true,
+        "2026-09": true,
+        "2026-10": true
+      },
+      "status": "matched"
+    },
+    {
+      "level": "Major Group",
+      "label": "Primary Articles",
+      "code": "1100000000",
+      "locator": "Sheet3!3",
+      "checks": {
+        "weight": true,
+        "2026-09": true,
+        "2026-10": true
+      },
+      "status": "matched"
+    },
+    {
+      "level": "Major Group",
+      "label": "Manufactured Products",
+      "code": "1300000000",
+      "locator": "Sheet3!192",
+      "checks": {
+        "weight": true,
+        "2026-09": true,
+        "2026-10": true
+      },
+      "status": "matched"
+    },
+    {
+      "level": "Group",
+      "label": "Coal and Lignite",
+      "code": "1201000000",
+      "locator": "Sheet3!155",
+      "checks": {
+        "weight": true,
+        "2026-09": true,
+        "2026-10": true
+      },
+      "status": "matched"
+    },
+    {
+      "level": "Group",
+      "label": "Mineral Oils",
+      "code": "1202000000",
+      "locator": "Sheet3!164",
+      "checks": {
+        "weight": true,
+        "2026-09": true,
+        "2026-10": true
+      },
+      "status": "matched"
+    },
+    {
+      "level": "Group",
+      "label": "Electricity",
+      "code": "1203000000",
+      "locator": "Sheet3!177",
+      "checks": {
+        "weight": true,
+        "2026-09": true,
+        "2026-10": true
+      },
+      "status": "matched"
+    }
+  ]
+}
