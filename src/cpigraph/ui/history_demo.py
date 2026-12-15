@@ -8,13 +8,6 @@ import streamlit as st
 from cpigraph.workspace import SCENARIOS, SAFE, TOMATO, compare_planner, comparison, run
 
 HERE = Path(__file__).parent
-workspace = st.components.v2.component(
-    "cpigraph_workspace",
-    html='<div id="workspace"></div>',
-    css=(HERE / "workspace.css").read_text(encoding="utf-8"),
-    js=(HERE / "workspace.js").read_text(encoding="utf-8"),
-)
-
 
 def _submitted():
     submission = st.session_state["execution_workspace"].submit
@@ -41,6 +34,13 @@ def render(key, publication, checks, second_model):
         result = run(request.get("question"), request.get("mode"), key, publication=publication)
         state = dict(result=result, publication=digest, id=str(request.get("id"))[:64])
         st.session_state["workspace_response"] = state
+    # Each Streamlit runtime needs its own component registration.
+    workspace = st.components.v2.component(
+        "cpigraph_workspace",
+        html='<div id="workspace"></div>',
+        css=(HERE / "workspace.css").read_text(encoding="utf-8"),
+        js=(HERE / "workspace.js").read_text(encoding="utf-8"),
+    )
     workspace(
         data=dict(**state, configured=bool(key), secondModel=second_model, scenarios=SCENARIOS, safe=SAFE, tomato=TOMATO,
                   checks=checks, scores=comparison()),
