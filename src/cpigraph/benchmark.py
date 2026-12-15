@@ -31,7 +31,7 @@ Only September and October 2026 are target months. 2025 is for YoY denominators 
 """
 
 def rows(path):
-    with path.open(newline='') as f:
+    with path.open(encoding='utf-8', newline='') as f:
         return list(csv.DictReader(f))
 
 
@@ -170,8 +170,8 @@ def run(client,folder,limit=30,progress=print):
     try:
         g=fuel.overlay(official.build(SNAP,conn))
         labels,data=context(conn)
-        digest=hashlib.sha256((client.model+data+KEY.read_text()+''.join(
-            p.read_text() for p in sorted(Path(__file__).parent.glob('*.py')))).encode()).hexdigest()
+        digest=hashlib.sha256((client.model+data+KEY.read_text(encoding="utf-8")+''.join(
+            p.read_text(encoding="utf-8") for p in sorted(Path(__file__).parent.glob('*.py')))).encode()).hexdigest()
         root=folder/digest[:16]
         root.mkdir(parents=True,exist_ok=True)
         records=[]
@@ -180,11 +180,11 @@ def run(client,folder,limit=30,progress=print):
             if not path.exists():
                 result=trial(case,conn,g,labels,data,client)
                 tmp=path.with_suffix('.tmp')
-                tmp.write_text(json.dumps(result,indent=2))
+                tmp.write_text(json.dumps(result,indent=2), encoding='utf-8')
                 tmp.replace(path)
-            records.append(json.loads(path.read_text()))
+            records.append(json.loads(path.read_text(encoding="utf-8")))
             report=dict(model=client.model,fingerprint=digest,**summary(records))
-            (root/'summary.json').write_text(json.dumps(report,indent=2))
+            (root/'summary.json').write_text(json.dumps(report,indent=2), encoding='utf-8')
             progress(f"{len(records)}/30 · {root}")
         return report
     finally:

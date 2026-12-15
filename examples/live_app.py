@@ -84,15 +84,15 @@ if mode=="Gemini":
             official.build(benchmark.SNAP,snapshot)
             _,data=benchmark.context(snapshot)
         snapshot.close()
-        fingerprint=sha256((MODEL+data+benchmark.KEY.read_text()+''.join(
-            p.read_text() for p in sorted(source.glob("*.py")))).encode()).hexdigest()
+        fingerprint=sha256((MODEL+data+benchmark.KEY.read_text(encoding="utf-8")+''.join(
+            p.read_text(encoding="utf-8") for p in sorted(source.glob("*.py")))).encode()).hexdigest()
         root=folder/fingerprint[:16]
         records=[]
         for case in benchmark.rows(benchmark.KEY):
             path=root/(case["id"]+".json")
             if not path.exists():
                 break
-            records.append(json.loads(path.read_text()))
+            records.append(json.loads(path.read_text(encoding="utf-8")))
         if records:
             return dict(model=MODEL,fingerprint=fingerprint,**benchmark.summary(records))
 
