@@ -6,7 +6,8 @@ import argparse
 
 ROOT=Path(__file__).resolve().parents[1]
 FILES="""README.md review.py .streamlit/config.toml .env.example .github/workflows/ci.yml scripts/check_archive.py docs/ONTOLOGY_ROADMAP.md Makefile pyproject.toml .gitignore
-scripts/package_review.py history/history.sqlite history/sources.zip history/basket.graphml
+scripts/package_review.py scripts/expand_geography.py history/history.sqlite history/sources.zip history/basket.graphml
+history/expanded-history.sqlite history/expanded-sources.zip history/expansion_manifest.json
 history/audit.json history/semantic-publication.json reports/current-replay.json reports/wpi-semantic-pilot.json""".split()
 PATTERNS=["src/cpigraph/ui/*.js","src/cpigraph/ui/*.css","src/cpigraph/**/*.py","tests/*.py","examples/*.py","data/real/*","data/scopes/*",
           "data/eval/*","data/fixtures/**/*","snapshots/october/*","reports/frozen_v1/*",
