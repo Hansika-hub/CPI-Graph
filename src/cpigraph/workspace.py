@@ -2,6 +2,7 @@
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutureTimeout
 from contextlib import closing
 from decimal import Decimal, InvalidOperation
+from pathlib import Path
 import json
 import os
 import re
@@ -123,7 +124,7 @@ class Planner:
         out = self.out
         started = perf_counter()
         try:
-            if out["mode"] == "live":
+            if out["mode"] in {"live", "nl2sql"}:
                 if not self.key:
                     raise GeminiError("No API key configured.")
                 client = GeminiClient(self.key, model=out["model"], timeout=MODEL_SECONDS)
@@ -216,24 +217,33 @@ def run(question, mode="replay", key="", *, database=DB, publication=None, model
                   limits=dict(rows=MAX_ROWS, reads=MAX_READS, sql=DB_SECONDS, model=MODEL_SECONDS))
     budget = None
     try:
-        if not 0 < len(question) <= 600 or mode not in {"live", "replay"}:
+        if not 0 < len(question) <= 600 or mode not in {"live", "replay", "nl2sql"}:
             raise ValueError("Enter a question of 1–600 characters and choose a run mode.")
-        plan, label = local_plan(question)
+        # Optional local operator selection for NL2SQL only. The typed modes
+        # continue using their original database and publication.
+        if mode == "nl2sql" and database == DB and os.getenv("CPIGRAPH_NL2SQL_DB"):
+            database = Path(os.environ["CPIGRAPH_NL2SQL_DB"]).expanduser().resolve(strict=True)
+        plan, label = (None, None) if mode == "nl2sql" else local_plan(question)
         result["planMs"] = elapsed(started)
         with closing(sqlite3.connect(database.as_uri()+"?mode=ro", uri=True,
                                      timeout=DB_SECONDS)) as con:
-            if publication is None:
+            if publication is None and mode != "nl2sql":
                 publication = load(database)
             budget = Budget(con)
             if label == "Basket template" and not con.execute(
                     "SELECT 1 FROM category WHERE level='item' AND code=?", (plan["code"],)).fetchone():
                 raise ValueError("Choose an official CPI item code.")
-            if plan and plan["operation"] == "history":
+            if mode == "nl2sql":
+                from cpigraph.nl2sql import answer as sql_answer
+                client = Planner(result, None, None, key, budget)
+                result.update(sql_answer(con, question, client, MAX_ROWS))
+            elif plan and plan["operation"] == "history":
                 _history(con, result, plan)
             else:
                 client = Planner(result, plan, label, key, budget)
                 _answer(con, result, client, publication)
-            result["rows"] = len(result.get("links") or result.get("divisions") or result["series"] or [1])
+            if mode != "nl2sql":
+                result["rows"] = len(result.get("links") or result.get("divisions") or result["series"] or [1])
             if result["rows"] > MAX_ROWS:
                 raise BudgetExceeded("Output exceeded the row limit.")
             if budget.interrupt():
@@ -245,7 +255,7 @@ def run(question, mode="replay", key="", *, database=DB, publication=None, model
         else:
             result.update(status="error", answer=str(exc) if isinstance(exc, ValueError)
                           else "The data or plan could not be verified. Check the archived inputs.")
-        for k in ("links", "divisions", "series", "items", "paths", "refs", "value", "published", "result"):
+        for k in ("links", "divisions", "series", "items", "paths", "refs", "value", "published", "result", "query_columns", "query_rows", "query_tables", "completeness"):
             result.pop(k, None)
         result.update(series=[], paths=[], refs=[], rows=0)
     if budget:
@@ -263,7 +273,7 @@ def compare_planner(primary, model, key, publication):
     if (not primary.get("called") or not key or model == primary["model"]
             or not re.fullmatch(r"gemini-[A-Za-z0-9.-]{1,88}", model)):
         raise ValueError("Configure a distinct Gemini model and complete a live run first.")
-    other = run(primary["question"], mode="live", key=key, publication=publication, model=model)
+    other = run(primary["question"], mode=primary["mode"], key=key, publication=publication, model=model)
     # Never treat a replay fallback as a successful model plan.
     matched = (primary["status"] == other["status"] == "ok"
                and not (primary["fallback"] or other["fallback"]))
