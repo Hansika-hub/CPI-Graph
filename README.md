@@ -1,153 +1,169 @@
-# CPI Graph · India’s inflation explained
+# CPI Graph — Explaining India’s consumer price inflation
 
-A semantic layer for MoSPI CPI that traces products through the consumer basket, calculates contributions to inflation and checks economic hypotheses against WPI and release evidence.
+![Python 3.13 recommended](https://img.shields.io/badge/Python-3.13_recommended-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![SQLite](https://img.shields.io/badge/Data-SQLite-003B57?logo=sqlite&logoColor=white)
+![NetworkX](https://img.shields.io/badge/Graph-NetworkX-41454A)
 
-**October 2026 example** · Food and beverages accounted for 77.4% of the reconstructed rise in national headline inflation. The query workspace shows the calculation, traces a product through the published hierarchy and tests the limits of the oil-price evidence.
+**CPI Graph** is an interactive workspace for exploring India’s Consumer Price Index (CPI). Ask a question in plain English, follow the calculation back to the Ministry of Statistics and Programme Implementation (MoSPI) data, and inspect the categories behind a change in inflation.
 
-[Semantic engine](src/cpigraph/) · [Dashboard](src/cpigraph/ui/) · [Data pipeline](src/cpigraph/pipeline/) · [Evaluation](src/cpigraph/evaluation/) · [Tests](tests/) · [Roadmap](docs/ONTOLOGY_ROADMAP.md)
+[Quick start](#quick-start) · [Walkthrough](#guided-walkthrough) · [Architecture](#architecture) · [Data coverage](#data-coverage) · [Testing](#testing-and-evaluation)
 
-## Reviewer quick start
+## Inside the workspace
 
-Requires Python 3.10+ with `venv`. From the project directory, run one command.
+![CPI Graph showing October 2026 headline inflation of 6.09%, the January–October trend and the execution trace](docs/images/query-workspace.png)
 
-**Windows · PowerShell**
 
-```powershell
-py review.py
-```
+**What drove the October increase?** The archived All India Combined release puts provisional inflation at 6.09%, up from 5.54% in September. Food and beverages accounted for **77.4% of the reconstructed rise**. The distinction matters when reproducing the calculation.
 
-**macOS / Linux**
+| Calculation | Result |
+| --- | ---: |
+| Change between the two published inflation rates | +0.55 percentage points |
+| Change reconstructed from rounded index values | +0.5398 percentage points |
+| Food and beverages contribution to that change | +0.4180 percentage points |
+| Share of the reconstructed change | 0.4180 ÷ 0.5398 ≈ 77.4% |
+
+The two totals differ because the published rates and the underlying indices are rounded separately. The **Integrity checks** view exposes the contributions and the remaining difference.
+
+## Quick start
+
+Use **Python 3.13** and Git. The first installation needs internet access. The bundled archive and guided replay work offline after setup.
 
 ```sh
-python3 review.py
+git clone https://github.com/Hansika-hub/CPI-Graph.git
+cd CPI-Graph
 ```
 
-The launcher creates or reuses `.venv`, installs dependencies, verifies four official CPI cases, runs the critical regression tests and starts the dashboard at [http://127.0.0.1:8502](http://127.0.0.1:8502). Initial dependency installation requires internet access. Archived CPI and WPI exploration works offline after setup. Gemini is optional. Use **Gemini settings** in the top bar or set the environment variable `GEMINI_API_KEY`.
+| Platform | Run from the repository root |
+| --- | --- |
+| macOS or Linux | `python3.13 review.py` |
+| Windows | `py -3.13 review.py` |
 
-Pass `--port 8521` if the default port is occupied. For subsequent offline runs, pass `--skip-install`. Pass `--check-only` to verify without launching, or add `--full-tests` to run the complete regression suite. Stop the server with Ctrl+C. Make remains available for development with `make review`.
+The [launcher](review.py) creates or reuses `.venv`, installs dependencies, checks four release cases and runs the critical regression tests. Open **[localhost:8502](http://127.0.0.1:8502/)** when the dashboard starts. Press Ctrl+C to stop it.
 
-The instructions below use `.venv/bin/python` for macOS/Linux. On Windows, use `.\.venv\Scripts\python.exe`, for example `.\.venv\Scripts\python.exe -m pytest -q`.
+- **Already installed?** Add `--skip-install` to the launch command.
+- **Port busy?** Add `--port 8521` and open [localhost:8521](http://127.0.0.1:8521/).
+- **Missing `.venv/bin/python`?** Run the launcher from the directory containing `review.py` before using `make ui`.
 
-The CI workflow tests Python 3.10 and 3.13 on Windows, macOS and Linux through the same launcher. Windows and Linux runtime support remains pending successful CI runs. Local validation was performed on macOS.
+## Guided walkthrough
 
-## One workspace for questions and walkthroughs
+Select **Deterministic replay** and choose a scenario under **Guided walkthrough**. No API key is required.
 
-Open the [dashboard](http://127.0.0.1:8502/). The walkthrough starts on the October snapshot and runs directly in the question bar. Select a scenario to run it. Collapse **Guided walkthrough** to focus on a custom question. The former demo URL opens this same workspace.
+| Scenario | What to inspect |
+| --- | --- |
+| Headline CPI | Open **Answer** for the October rate, **Data** for the observations and **Query** for the database read. |
+| Inflation drivers | Compare the food contribution with the net change. Look for divisions that offset the increase. |
+| Oil transmission | Follow a possible route from oil prices to consumer prices. Inspect the available monthly pairs before interpreting the relationship. |
+| Row limit | See how the workspace handles a request that exceeds the output budget. |
 
-| Scenario | What to inspect | Why it matters |
+For an item-level example, open **Consumer basket** and follow tomato through its parent categories. Adding an item’s contribution to its parent’s contribution would count the item twice.
+
+## Asking your own questions
+
+| Mode | How it works | Default archive |
 | --- | --- | --- |
-| Headline CPI | **View evidence** shows the two indices and the published rate. | The calculation from rounded inputs gives 6.08%. The provisional release reports 6.09%. |
-| Inflation drivers | Inspect all 12 divisions in **Data**, then select **Trace a basket item** and change the product. | Food and beverages accounts for 77.4% of the reconstructed net increase. Parent links prevent double counting. |
-| Oil transmission | Switch between transport and housing. Open **Query** to see the graph traversal and SQL reads. | At the October cutoff, the fuel-to-transport link has 21 same-month pairs. Reporting a correlation requires 24. No causal share is estimated. |
-| Row limit | A 500-row request stops before retrieval. Retry with 12 months. | The trace shows the output limit, database reads and execution time. |
+| Deterministic replay | Uses saved plans and local templates, then reads the archive again. | Original |
+| Live run | Gemini selects a structured operation. Python checks the arguments, binds SQL parameters and calculates the answer. Known questions can fall back to local plans. | Original |
+| Dynamic SQL | Gemini generates a read-only SQLite query using the available schema and coverage. The workspace validates the query and returns rows with a trace. | Expanded |
 
-Click the trace steps to inspect planning, mapping, route selection and synthesis. **Compare** uses the saved held-out scores. Relational tools and graph access both scored 11/13 when supplied with the same plans and edges. The workspace routes by operation. SQLite supplies observations, Python follows reviewed parent links, and NetworkX traverses economic hypotheses. The comparison is a replay of one model family. It does not establish that a particular model or database is superior.
+Configure **Gemini settings** in the dashboard or set `GEMINI_API_KEY` in your environment for model-assisted queries. The provider receives the question and relevant catalogue or schema information. Keep credentials out of version control. Check the trace to see whether a provider call ran.
 
-**Deterministic replay** calls no provider. The oil and tomato scenarios reuse recorded Gemini plans. Headline and contribution scenarios use curated plans. Local templates also accept questions such as “CPI index in September 2026” and “Show the last 12 monthly headline CPI observations.” Each run reads the archive again. The dashboard maps to MoSPI category codes. It does not need a live SDMX service.
+### Try a geographic comparison
 
-**Live run** sends the question and catalogue to the configured Gemini model for structured planning. Approved Python tools bind SQL parameters, perform arithmetic and format the answer. Known questions can fall back to local plans on missing keys, a timeout or an invalid model response. Unrecognized requests without a valid plan return an explanation. The row-limit scenario is a local policy check in both modes. The query viewer distinguishes executed SQLite reads from illustrative Cypher and SPARQL translations.
+In **Dynamic SQL**, ask:
 
-**Dynamic SQL (NL2SQL)** asks Gemini to generate a read-only SQLite query against the actual catalogued schema and geographic coverage. The server validates and executes the SQL and returns database rows with a query trace. Results require semantic review; successful execution alone does not establish correctness. Select **Dynamic SQL** and configure a Gemini key. It defaults to the expanded archive below. Deterministic replay and Live run retain the original archive and typed tools.
+> Which top 5 States or Union Territories recorded the highest Combined CPI (General) inflation rate in September 2026?
 
-### Expanded CPI coverage (Dynamic SQL)
+The recorded example returned the following ranking.
 
-The additive archive `history/expanded-history.sqlite` contains 37,784 CPI observations (16,840 original plus 20,944 new), including September 2026 Combined headline inflation for all 36 states/UTs, August 2026 Rural food coverage for 35 states/UTs, and Tamil Nadu Combined headline indices from January through October 2026. Additional selected national Urban and southern-state months are included. Coverage varies by category, sector and month; this is not a complete historical state-level cube.
+| Rank | State or union territory | Year-on-year inflation |
+| ---: | --- | ---: |
+| 1 | Puducherry | 6.86% |
+| 2 | Tamil Nadu | 6.81% |
+| 3 | Odisha | 6.71% |
+| 4 | Madhya Pradesh | 6.68% |
+| 5 | Telangana | 6.64% |
 
-The original `history/history.sqlite`, classification, weights, and semantic publication remain unchanged. The expanded data use the official MoSPI API, base 2024 Current series. Chandigarh Rural returned no rows; state code 1 is the national aggregate, which is not counted as a state. Two conflicting downloaded values retain the original snapshot values. The publication vintage of new rows is unspecified.
+To verify the result, check that the query selects September 2026, Combined, General and the year-on-year rate. Exclude the All India aggregate before sorting. A query can execute successfully while ranking the wrong measure.
 
-- `history/expansion_manifest.json` records coverage, requests, conflicts and database hashes.
-- `history/expanded-sources.zip` contains the cached API JSON pages and request URLs, including no-data/discovery pages. The expanded database source table records hashes for ingested responses; original source files remain in `history/sources.zip`.
-- `scripts/expand_geography.py` collects and validates the data in a separate archive. Rebuild from the bundled cache without fetching new values by extracting the ZIP into a separate writable directory and running:
+## Architecture
+
+```mermaid
+flowchart TD
+    UI["Streamlit query workspace"] --> R["Replay or local template"]
+    UI --> L["Gemini structured plan"]
+    UI --> D["Gemini SQL generation"]
+    R --> S["Resolve measure, category, period and scope"]
+    L --> S
+    S --> T["Python calculation tools"]
+    S --> G["Hierarchy or economic graph"]
+    T --> A["Original SQLite archive"]
+    D --> V["Validate read-only SQL and limits"]
+    V --> B["Expanded SQLite archive"]
+    A --> E["Answer, evidence and execution trace"]
+    B --> E
+    G --> E
+```
+
+### How the semantic layer works
+
+1. **Construct the ontology.** The [constructor](src/cpigraph/ontology.py) profiles SQLite tables and checks candidate joins against key uniqueness and value coverage. For CPI, the [hierarchy builder](src/cpigraph/ontology_hierarchy.py) uses classification codes to propose parents and checks for cycles and a single General root. The national hierarchy has 668 categories and 667 parent links.
+2. **Attach evidence.** [Domain sources](src/cpigraph/domain_sources.py) connect proposed meanings to source material. A reviewer can inspect and accept or reject proposals. The [publication](src/cpigraph/history_publication.py) ties accepted definitions to a specific data snapshot so a changed archive can be checked again.
+3. **Define the calculation.** [KPI proposals](src/cpigraph/kpi_proposals.py) connect a measure definition to a calculator. For year-on-year inflation, the [engine](src/cpigraph/engine.py) compares the same category, geography and sector twelve months apart using `100 × (current index / year-ago index − 1)`. A monthly change uses the previous month instead.
+4. **Explain the change.** The [decomposition](src/cpigraph/decomposition.py) uses scope-specific weights and the prior-year headline index to express contributions in percentage points. The [economic evidence](src/cpigraph/economic_evidence.py) path keeps hypotheses about transmission separate from the basket hierarchy.
+5. **Expose the execution.** The [workspace](src/cpigraph/workspace.py) records planning, semantic resolution, routing and answer generation. The [SQL validator](src/cpigraph/nl2sql.py) restricts generated queries to permitted reads. Inspect generated SQL for scope, joins and arithmetic before relying on a result.
+
+### Technology stack
+
+| Component | Technology and role |
+| --- | --- |
+| Interface | Streamlit, JavaScript and CSS for the workspace, charts and trace |
+| Calculation | Python and decimal arithmetic for rates, weights and contributions |
+| Storage | SQLite for observations, source records and semantic metadata |
+| Graph analysis | NetworkX for graph traversal and structural checks |
+| Language model | Optional Gemini integration for planning and SQL generation |
+| Verification | Python regression tests, archived release cases and GitHub Actions |
+
+## Data coverage
+
+The bundled CPI series uses **2024 as the base year**. Coverage depends on the month, geography, sector and category.
+
+| Archive | CPI observations | Typical use |
+| --- | ---: | --- |
+| `history/history.sqlite` | 16,840 | National history, selected state and sector slices, guided examples |
+| `history/expanded-history.sqlite` | 37,784 | Geographic rankings and selected cross-sector and monthly comparisons |
+
+The expanded archive includes September 2026 Combined headline rates for **36 states and union territories**, August 2026 Rural food observations for **35**, and Tamil Nadu Combined headline indices for **January–October 2026**. Chandigarh returned no Rural rows for that August. Missing observations must not be treated as zero.
+
+See the [coverage manifest](history/expansion_manifest.json) for request outcomes, preserved values and archive hashes.
+
+## Testing and evaluation
+
+Run checks without starting the dashboard. On Windows, replace `python3.13` with `py -3.13`.
 
 ```sh
-python scripts/expand_geography.py --repo . --output-dir /path/to/fresh-output --raw-dir /path/to/extracted-cache
+python3.13 review.py --check-only
+python3.13 review.py --check-only --full-tests
 ```
 
-Omit `--raw-dir` to collect fresh API pages (network required). A rebuild may have a different binary hash; the published manifest identifies the bundled snapshot. Set `CPIGRAPH_NL2SQL_DB` to an alternate SQLite archive to override the dynamic SQL default. Explicit database arguments to the Python entry point take precedence.
+The four release checks test specific published figures. The regression suite covers application behaviour. A separate [saved comparison](reports/current-replay.json) scored **11/13 for each route** when relational tools and graph access received the same plans and edges. This comparison measures those routes under shared inputs. It does not estimate accuracy on unseen natural-language questions.
 
-The workspace allows up to 100 output rows, 5,000 fetched database rows including metadata and a 2-second local execution budget. The planner has a separate 12-second wait limit. A timed-out provider call may still incur charges. Token counts come from provider metadata. To show an estimated USD cost, set both `CPIGRAPH_INPUT_USD_PER_MILLION` and `CPIGRAPH_OUTPUT_USD_PER_MILLION` to your rates. The estimate uses prompt tokens and all remaining tokens as output. With no prices configured, live cost is marked unpriced.
+## Limitations
 
-For an optional head-to-head comparison, enter a second model ID under **Gemini settings** or set `CPIGRAPH_COMPARISON_MODEL`. After a live question, select **Compare** and **Run second model** to send that question and catalogue once more using the same key. The two runs show model IDs, planning latency, token use, fallback status and whether the validated plans match. A matching plan is not proof of accuracy. Optional second-model rate variables use the `CPIGRAPH_COMPARE_` prefix. No second-model call happens during replay.
+- **Runtime compatibility.** Use Python 3.13 for the demo. The latest reported Python 3.10 checks failed on all three platforms. The 3.13 checks passed on Linux and Windows. The macOS 3.13 run was cancelled.
+- **Economic interpretation.** A graph path represents a possible transmission mechanism. In the oil example, 21 paired observations fall short of the 24 required for the downstream check.
+- **Definitions.** A request for core inflation needs explicit exclusions and a weighting convention. Different choices can produce different answers.
+- **Historical scope.** The bundled snapshot ends in October 2026. Later releases require ingestion and validation.
 
-Open **Data explorer** for the source download, release audit, model evaluations, scoped baskets and ontology review. Expand **Integrity checks** for reconciliation, **Ontology review** for hierarchy and KPI evidence, or **Oil pathways** for the evidence available at each cutoff.
+## Project structure
 
-## Review the October change
+| Path | Contents |
+| --- | --- |
+| [src/cpigraph/](src/cpigraph/) | Semantic rules, query planning, calculations and graph operations |
+| [src/cpigraph/ui/](src/cpigraph/ui/) | Dashboard and ontology review interfaces |
+| [src/cpigraph/pipeline/](src/cpigraph/pipeline/) | Collection, ingestion and archive builds |
+| [src/cpigraph/evaluation/](src/cpigraph/evaluation/) | Replays, planner comparisons and evidence evaluation |
+| [history/](history/) | Databases, source bundles and snapshot publications |
+| [tests/](tests/) | Regression and integration checks |
+| [scripts/](scripts/) | Geographic expansion and review packaging |
 
-Under **Integrity checks**, select October 2026. The change in national Combined headline YoY is +0.5398 percentage points using published rounded indices. Food and beverages contributes +0.4180 pp, or 77.4% of the net change and 58.3% of gross positive changes. Division 13 contributes −0.1788 pp, split into −0.0413 pp of current momentum and −0.1375 pp of base effect. The bridge first updates the year-ago division index and headline denominator, then the current division index. Its unallocated headline residual is +0.0016 pp.
-
-Under **Consumer basket**, choose **Tamil Nadu · Combined**, **General**, October 2026. Food contributes +0.5218 pp to a +0.4771 pp change. Negative contributions offset part of that increase. Select a category to inspect its own YoY contribution. Detailed national Combined indices start in January 2025. The additional five geography/sector combinations contain the first official API page for September and October 2025 and 2026, including headline and division rows. A missing item or month produces an explicit coverage message.
-
-## Graph, measures and sources
-
-The national classification contains 668 categories. Its 667 parent links are derived from official codes. The October snapshot graph also carries CFPI as a separate, non-additive aggregate. SQLite stores typed measure rules, scoped weights, observation keys, source files and hashes. The deterministic tools resolve index, YoY, MoM, weight and contribution against the requested scope. The October release preserves final/provisional labels. Where the API omits vintage status the database records that explicitly. The optional Gemini planner selects a tool. Python validates arguments, performs the calculation and renders the answer.
-
-The primary accounting view reproduces the published division-weight precision. The detailed and state views sum full-precision item shares in [MoSPI Annexure 5.3, sheet 5.3d](https://www.mospi.gov.in/uploads/documents/documents/1769670019171-Annex_5.3.xlsx). Each sector's weights are normalized within its own geography and sector. The build checks national division shares against sheet 5.3a and reconstructs the national headline independently from all 358 item indices. Contributions are always computed against the prior-year headline for the same scope. Parent and child contributions overlap. Compare disjoint categories when summing.
-
-Under **Ontology review → Draft a KPI rule from MoSPI evidence**, the dashboard recognizes the approved CPI inflation FAQ definition and drafts a 12-month percentage change rule. It shows the source, matched formula, and curated scope constraints separately. The matched calculator must pass the four archived release checks before the reviewer can approve the draft for publication or export. This flow uses one approved definition and needs no Gemini key.
-
-For a national decomposition in the query workspace, the dashboard checks the change in each division's contribution again with full-precision weights derived from the item shares. If a division check fails, the dashboard can show the change calculated directly from headline indices and its source inputs.
-
-The classification identifies possible accounting operations. Economic transmission edges remain curated. Automatic certification across arbitrary datasets remains experimental.
-
-## Source quirks found
-
-- A null category code identifies the general CPI row. Official item codes have a longer suffix than subgroup codes.
-- The linked pre-2025 history contains national headline observations. It cannot supply a detailed CPI basket for those years.
-- Food and beverages and CFPI have separate identifiers. CFPI has no additive weight in the headline basket.
-- Published October headline YoY is 6.09%. The rounded indices give 6.08%. Published food-division YoY is 8.51%, versus 8.50% calculated. Page 1 of the archived release supplies the headline and CFPI rates. API rows supply food-division rates.
-- Sector shares in Annexure 5.3d are contributions to the national total. Reusing them directly as state-basket weights would understate contributions.
-- Rounded weights and indices leave a residual. The rebuild checks national index errors against 0.01 index points and per-month division YoY residuals against 0.02 pp. A comparison of two reconstructed months can accumulate both residuals. The legacy qualitative driver checker applies a separate 0.01 pp materiality threshold. Quantitative answers retain smaller estimates.
-
-## Oil evidence
-
-In **Oil pathways → Draft economic hypotheses from a source**, enter a topic and select **Find evidence**. The local search ranks the saved RBI excerpt and extracted October MoSPI CPI release passages by matching words. Review the selected passage and its section or page, or switch to **Paste a passage** to supply your own evidence. Searching does not require a Gemini key. When you select **Draft hypotheses**, Gemini reads the selected passage and a catalogue of fuel-related CPI and WPI series. The JSON export records the source, locator, retrieval method, and PDF fingerprint where available. Review the proposed mechanism and classify each candidate series as a direct match, proxy, or unmapped. The dashboard computes an association only for an accepted hypothesis with two confirmed direct matches. The initial publication carries over the three curated oil hypotheses. A reviewed hypothesis with two direct series matches can be published as an edge. It appears as a route if it connects crude petroleum to a weighted CPI division. Its source and hypothesis status remain attached.
-
-Under **Oil pathways**, the contemporaneous crude-to-wholesale-fuel correlation is 0.517 over 42 pairs. At a one-month lead it is 0.833 over 41. The grade-B label means a screened descriptive association. The screen uses the same-month coefficient, at least 24 monthly changes and a positive lower confidence limit. Four exploratory lags across six link comparisons use approximate family-adjusted Fisher intervals, with a three-month Bartlett serial-dependence adjustment and an independent-pair standard-error floor. This is a retrospective screen. Statistical coverage is approximate, particularly with short or persistent series.
-
-Both wholesale-to-division links have 21 same-month pairs and remain grade C. The **Wholesale prices** diagnostics also compare wholesale petrol and diesel against their retail CPI items, and wholesale LPG against the broader LPG-and-piped-gas CPI item. These series distinguish retail products from the coal, electricity and mineral oils in wholesale Fuel & Power. Policy, taxes and basket overlap limit interpretation. The longer upstream series cannot supply missing downstream history. The two CPI divisions together added about 0.096 pp. That accounting amount includes other goods and offsetting changes and cannot identify or bound a causal oil effect.
-
-## Evaluation and reproduction
-
-The original October scores (raw 18/30, tools 25/30, graph 30/30) and first historical holdout (3/14, 9/14, 13/14) used unequal access to paths. The four historical gains were two hierarchy and two oil questions. Both structured arms met 7/8 original numeric targets. Labels were developer-reviewed. These are historical results for a different capability set.
-
-The revised tools arm uses SQL traversal with the same edges and weights available to graph traversal. Both arms share a planner output. The question-specific hierarchy override has been removed. Frozen Gemini replay scores **11/13 for each structured arm** on the 14 historical holdout questions. One planner response is unavailable because the previous implementation rejected that scope before calling the model. Current labels include newly supported item attribution. This is a paired regression comparison, with no fresh model calls or independent labels. Raw replay uses its original subset of data. Offline template/regex tests exercise software behavior. They cannot rank LLMs.
-
-Run `make test` for regression tests, including a synthetic November ingestion with WPI still ending in October. Run `.venv/bin/python -m cpigraph.evaluation.replay_history` to reproduce the saved-response comparison. For a fresh comparison on these known questions, run `.venv/bin/python -m cpigraph.evaluation.compare_planners gemini` or `.venv/bin/python -m cpigraph.evaluation.compare_planners claude` with the corresponding provider key. Both use the historical planner task. Each provider gets its own checkpoint. A new independent evaluation needs unseen questions, independent labels and paired scoring. There is no new vendor performance claim.
-
-## Updating an edition
-
-Run `.venv/bin/python -m cpigraph.pipeline.build_history` for an offline rebuild from the archived source bundle. For a later national release run `.venv/bin/python -m cpigraph.pipeline.collect_history --through YYYY-MM --wpi-url OFFICIAL_WORKBOOK_URL`, then `CPI_HISTORY_RAW=history/raw .venv/bin/python -m cpigraph.pipeline.build_history`. Extend the selected state and sector pages with `.venv/bin/python -m cpigraph.pipeline.collect_scopes YYYY-MM` before the build. Include year-ago comparison months as needed. Coverage derives from inputs. CPI and WPI can have different end dates. A change in basket membership triggers classification review. The four October release checks remain pinned to their archived inputs. No November observations are shipped.
-
-Use `make ui` to reopen the dashboard. `make package` builds the reviewer archive with an explicit file list. Development examples are retained for tests. The reviewer's entry point is `src/cpigraph/ui/history_app.py`.
-
-## Review the ontology in the dashboard
-
-See [the implementation roadmap](docs/ONTOLOGY_ROADMAP.md) for progress and acceptance checks.
-
-Run `make ui` and open **Ontology review**. Build from the current CPI history snapshot, inspect the evidence, and certify or reject proposals with a reviewer name and reason. You can also review the hierarchy links that match the existing CPI classification as a batch.
-
-The comparison uses the same series, month, and calculation for both answers. The preview requires a certified path to the headline. Proposals and review history are tied to the snapshot and saved locally in `history/ontology-reviews.db`. You can download the proposal and review log. Join and label decisions are recorded for review, and the CPI preview uses certified hierarchy edges. A complete certified tree can be published to drive **Consumer basket**, the query workspace, and the oil graph’s division-to-headline links. The bundle includes an initial snapshot-bound publication with the 667 certified parent links, the checked YoY rule, and the curated oil hypotheses. Later publications are saved locally in the review database and override the corresponding sections for that snapshot. If a rebuilt snapshot has no publication, the dashboard uses its existing catalogue and rules while it awaits review.
-
-The **CPI definitions and calculation rules** panel extracts supported passages from the bundled October 2026 release. Its catalog records the PDF hash, page and passage for each concept, and identifies the application functions behind YoY, headline reconstruction and contribution. A missing or ambiguous source passage is flagged as unavailable. The join coverage summary reports each profiled candidate's disposition before human review.
-
-**Review definitions across months** covers CFPI and all 12 national Combined divisions. Add another MoSPI release PDF to `data/real/` as `YYYY-MM-release.pdf`. The parser accepts the national division annex with or without the weight column. The dashboard requires a single PDF per reference month and carries approvals through consecutive months only when the definition still matches. Each published value keeps its own source evidence. Save the Expert Group PDF as `data/real/cpi-expert-group-report.pdf` to include its aggregation paragraph, page, and file hash in the catalog export.
-
-**Compare release editions and API values** shows published provisional and final values where available, alongside archived API values and rates reconstructed from archived rounded indices. The original September MoSPI PDF is bundled as `2026-09-release.pdf`. The checked extract is a fallback when the PDF is absent. The comparison derives the previous month from each release. API values retain unspecified vintage even when they equal a final release. A source disagreement enters review independently of the approval for its measure definition.
-
-**Try food measure questions** accepts a reference month and an optional explicit final or provisional vintage for published inflation. Contribution uses the verified national division weight and three archived index inputs. The response shows the evidence locator for each input. October Food and beverages contributed +3.1316 percentage points to October headline YoY. Its contribution increased by +0.4180 percentage points from September to October in the separate decomposition.
-
-Run `.venv/bin/python -m cpigraph.evaluation.evaluate_domain_sources` for the WPI transfer pilot. Add `--gemini` with `GEMINI_API_KEY` set to run source selection on four CPI audit claims. The model sees the published evidence and candidate labels. Its suggestions do not change the source audit.
-
-## Construct an ontology proposal
-
-Open the interactive ontology demo with `.venv/bin/python -m streamlit run src/cpigraph/ui/ontology_app.py --server.address 127.0.0.1 --server.port 8518`. It starts with the bundled blind CPI snapshot. You can also upload a SQLite snapshot, inspect join and hierarchy proposals, view the structural graph, and download the proposal JSON. Gemini options are optional and require `GEMINI_API_KEY`.
-
-Run the offline constructor when onboarding a SQLite snapshot or when its schema or classification changes.
-
-```bash
-cpigraph build-ontology path/to/snapshot.sqlite --version 2026-12 > ontology.json
-```
-
-The constructor opens SQLite read-only and records evidence and a decision for each profiled join. It discovers hierarchies on tables with `code` and `level` columns. To select different columns, pass `--hierarchy TABLE CODE LEVEL`. The JSON includes the dataset version, hierarchy evidence, and a typed graph. Accepted join proposals have passed structural screening and still require certification for trusted reasoning.
-
-Add `--gemini` to resolve ambiguous joins that survive deterministic matching. Add `--semantic-labels` to draft entity labels and descriptions for review. Both options use `GEMINI_API_KEY` and send schema evidence to Gemini. Semantic descriptions require separate source verification. CPI query and calculation entry points continue to use the curated dataset and executable rules.
