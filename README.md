@@ -90,20 +90,45 @@ To verify the result, check that the query selects September 2026, Combined, Gen
 
 ```mermaid
 flowchart TD
-    UI["Streamlit query workspace"] --> R["Replay or local template"]
-    UI --> L["Gemini structured plan"]
-    UI --> D["Gemini SQL generation"]
-    R --> S["Resolve measure, category, period and scope"]
-    L --> S
-    S --> T["Python calculation tools"]
-    S --> G["Hierarchy or economic graph"]
-    T --> A["Original SQLite archive"]
-    D --> V["Validate read-only SQL and limits"]
-    V --> B["Expanded SQLite archive"]
-    A --> E["Answer, evidence and execution trace"]
-    B --> E
-    G --> E
+    CPI["MoSPI CPI · API and releases"] --> A["Layer A · Data infrastructure"]
+    WPI["WPI · Excel"] --> A
+    DOC["Methodology documents"] --> A
+    A --> INGEST["Ingest, normalize and store"]
+
+    subgraph OFF["Layer B · Offline knowledge construction"]
+        PROFILE["Data profiling · Column values, types, keys and patterns"]
+        PROFILE --> STRUCT["Structural discovery · Joins and hierarchy"]
+        PROFILE --> SEM["Semantic discovery · Definitions and hypotheses"]
+        STRUCT --> CHECK["Validation and certification"]
+        SEM --> CHECK
+        CHECK --> REVIEW["Deterministic checks and human review"]
+        REVIEW --> PUB["Publish approved knowledge for this snapshot"]
+    end
+    INGEST --> PROFILE
+
+    subgraph KNOW["Data and knowledge layer"]
+        OBS["SQLite observations"]
+        TREE["Structural hierarchy"]
+        HYP["Economic hypotheses"]
+        KPI["KPI rules"]
+    end
+    PUB --> KNOW
+
+    subgraph ONLINE["Layer B · Online reasoning"]
+        PLAN["Gemini · Natural language to structured plan"]
+        PLAN --> SQL["SQL · Data retrieval"]
+        PLAN --> PY["Python · Calculations"]
+        PLAN --> NX["NetworkX · Graph paths"]
+        SQL --> RESULT["Verified analytical result"]
+        PY --> RESULT
+        NX --> RESULT
+        RESULT --> EVIDENCE["Evidence, provenance and uncertainty"]
+    end
+    KNOW --> PLAN
+    EVIDENCE --> C["Layer C · Presentation"]
+    C --> OUTPUT["Answers, charts and execution traces"]
 ```
+
 
 ### How the semantic layer works
 
