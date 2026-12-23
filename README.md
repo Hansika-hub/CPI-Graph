@@ -11,7 +11,7 @@
 
 ## Inside the workspace
 
-![CPI Graph showing October 2026 headline inflation of 6.09%, the January–October trend and the execution trace](docs/images/query-workspace.png)
+![CPI Graph showing October 2026 headline inflation of 6.09%, the January–October trend and the execution trace](Demo_app.jpg)
 
 
 **What drove the October increase?** The archived All India Combined release puts provisional inflation at 6.09%, up from 5.54% in September. Food and beverages accounted for **77.4% of the reconstructed rise**. The distinction matters when reproducing the calculation.
@@ -150,7 +150,6 @@ The four release checks test specific published figures. The regression suite co
 
 ## Limitations
 
-- **Runtime compatibility.** Use Python 3.13 for the demo. The latest reported Python 3.10 checks failed on all three platforms. The 3.13 checks passed on Linux and Windows. The macOS 3.13 run was cancelled.
 - **Economic interpretation.** A graph path represents a possible transmission mechanism. In the oil example, 21 paired observations fall short of the 24 required for the downstream check.
 - **Definitions.** A request for core inflation needs explicit exclusions and a weighting convention. Different choices can produce different answers.
 - **Historical scope.** The bundled snapshot ends in October 2026. Later releases require ingestion and validation.
