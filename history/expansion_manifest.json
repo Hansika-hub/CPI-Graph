@@ -1,0 +1,2716 @@
+{
+  "scope": "Additive geographic and sectoral expansion, base 2024 Current series through October 2026",
+  "source_sha256": "3f8e0e1a720e27c7b83c57261d64e9a5a3e3835f067497af001d101c1ca00083",
+  "expanded_sha256": "b0a3b2fde29fec8e6b70718bbe3803c3895c6fa7387b7af183a88ab6e0001b07",
+  "discovered_geographies": {
+    "Andaman And Nicobar Islands": 2,
+    "Andhra Pradesh": 3,
+    "Arunachal Pradesh": 4,
+    "Assam": 5,
+    "Bihar": 6,
+    "Chandigarh": 7,
+    "Chhattisgarh": 8,
+    "Goa": 9,
+    "Gujarat": 10,
+    "Haryana": 11,
+    "Himachal Pradesh": 12,
+    "Jammu And Kashmir": 13,
+    "Jharkhand": 14,
+    "Karnataka": 15,
+    "Kerala": 16,
+    "Ladakh": 17,
+    "Lakshadweep": 18,
+    "Madhya Pradesh": 19,
+    "Maharashtra": 20,
+    "Manipur": 21,
+    "Meghalaya": 22,
+    "Mizoram": 23,
+    "Nagaland": 24,
+    "NCT of Delhi": 25,
+    "Odisha": 26,
+    "Puducherry": 27,
+    "Punjab": 28,
+    "Rajasthan": 29,
+    "Sikkim": 30,
+    "Tamil Nadu": 31,
+    "Telangana": 32,
+    "The Dadra And Nagar Haveli And Daman And Diu": 33,
+    "Tripura": 34,
+    "Uttar Pradesh": 35,
+    "Uttarakhand": 36,
+    "West Bengal": 37
+  },
+  "expected_names_from_weight_workbook": [
+    "Andaman And Nicobar Islands",
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chandigarh",
+    "Chhattisgarh",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu And Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Ladakh",
+    "Lakshadweep",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "NCT of Delhi",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "The Dadra And Nagar Haveli And Daman And Diu",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "unmatched_weight_workbook_names": [],
+  "coverage_checks": {
+    "state_headline_september_combined": [
+      "Andaman And Nicobar Islands",
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chandigarh",
+      "Chhattisgarh",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jammu And Kashmir",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Ladakh",
+      "Lakshadweep",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "NCT of Delhi",
+      "Nagaland",
+      "Odisha",
+      "Puducherry",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "The Dadra And Nagar Haveli And Daman And Diu",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "state_food_august_rural": [
+      "Andaman And Nicobar Islands",
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chhattisgarh",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jammu And Kashmir",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Ladakh",
+      "Lakshadweep",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "NCT of Delhi",
+      "Nagaland",
+      "Odisha",
+      "Puducherry",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "The Dadra And Nagar Haveli And Daman And Diu",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "tamil_nadu_combined_headline_2026": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10"
+    ]
+  },
+  "counts": {
+    "new_observations": 20944,
+    "existing_keys_preserved": 700
+  },
+  "coverage": [
+    {
+      "geography": "All India",
+      "sector": "Combined",
+      "months": 166,
+      "first": "2013-01",
+      "last": "2026-10",
+      "distinct_codes": 668,
+      "rows": 14840
+    },
+    {
+      "geography": "All India",
+      "sector": "Rural",
+      "months": 6,
+      "first": "2025-08",
+      "last": "2026-10",
+      "distinct_codes": 100,
+      "rows": 600
+    },
+    {
+      "geography": "All India",
+      "sector": "Urban",
+      "months": 8,
+      "first": "2025-07",
+      "last": "2026-10",
+      "distinct_codes": 668,
+      "rows": 3072
+    },
+    {
+      "geography": "Andaman And Nicobar Islands",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Andaman And Nicobar Islands",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Andhra Pradesh",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Andhra Pradesh",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Arunachal Pradesh",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Arunachal Pradesh",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Assam",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Assam",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Bihar",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Bihar",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Chandigarh",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Chhattisgarh",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Chhattisgarh",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Goa",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Goa",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Gujarat",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Gujarat",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Haryana",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Haryana",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Himachal Pradesh",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Himachal Pradesh",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Jammu And Kashmir",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Jammu And Kashmir",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Jharkhand",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Jharkhand",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Karnataka",
+      "sector": "Combined",
+      "months": 6,
+      "first": "2025-07",
+      "last": "2026-09",
+      "distinct_codes": 657,
+      "rows": 3942
+    },
+    {
+      "geography": "Karnataka",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Kerala",
+      "sector": "Combined",
+      "months": 12,
+      "first": "2025-05",
+      "last": "2026-10",
+      "distinct_codes": 200,
+      "rows": 2400
+    },
+    {
+      "geography": "Kerala",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Ladakh",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Ladakh",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Lakshadweep",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Lakshadweep",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Madhya Pradesh",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Madhya Pradesh",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Maharashtra",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Maharashtra",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Manipur",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Manipur",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Meghalaya",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Meghalaya",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Mizoram",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Mizoram",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "NCT of Delhi",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "NCT of Delhi",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Nagaland",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Nagaland",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Odisha",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Odisha",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Puducherry",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Puducherry",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Punjab",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Punjab",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Rajasthan",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Rajasthan",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Sikkim",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Sikkim",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Tamil Nadu",
+      "sector": "Combined",
+      "months": 20,
+      "first": "2025-01",
+      "last": "2026-10",
+      "distinct_codes": 655,
+      "rows": 5330
+    },
+    {
+      "geography": "Tamil Nadu",
+      "sector": "Rural",
+      "months": 5,
+      "first": "2025-09",
+      "last": "2026-10",
+      "distinct_codes": 100,
+      "rows": 500
+    },
+    {
+      "geography": "Tamil Nadu",
+      "sector": "Urban",
+      "months": 4,
+      "first": "2025-09",
+      "last": "2026-10",
+      "distinct_codes": 100,
+      "rows": 400
+    },
+    {
+      "geography": "Telangana",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Telangana",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "The Dadra And Nagar Haveli And Daman And Diu",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "The Dadra And Nagar Haveli And Daman And Diu",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Tripura",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Tripura",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Uttar Pradesh",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Uttar Pradesh",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Uttarakhand",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "Uttarakhand",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "West Bengal",
+      "sector": "Combined",
+      "months": 1,
+      "first": "2026-09",
+      "last": "2026-09",
+      "distinct_codes": 100,
+      "rows": 100
+    },
+    {
+      "geography": "West Bengal",
+      "sector": "Rural",
+      "months": 1,
+      "first": "2026-08",
+      "last": "2026-08",
+      "distinct_codes": 100,
+      "rows": 100
+    }
+  ],
+  "requests": [
+    {
+      "task": [
+        1,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": null,
+      "status": "error:State code 1 resolved to national aggregate",
+      "rows": 0
+    },
+    {
+      "task": [
+        2,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Andaman And Nicobar Islands",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        3,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Andhra Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        4,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Arunachal Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        5,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Assam",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        6,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Bihar",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        7,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Chandigarh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        8,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Chhattisgarh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        9,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Goa",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        10,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Gujarat",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        11,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Haryana",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        12,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Himachal Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        13,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Jammu And Kashmir",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        14,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Jharkhand",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        15,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Karnataka",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        17,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Ladakh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        18,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Lakshadweep",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        19,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Madhya Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        20,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Maharashtra",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        21,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Manipur",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        22,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Meghalaya",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        23,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Mizoram",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        24,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Nagaland",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        25,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "NCT of Delhi",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        26,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Odisha",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        27,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Puducherry",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        28,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Punjab",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        29,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Rajasthan",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        30,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Sikkim",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        32,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Telangana",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        33,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "The Dadra And Nagar Haveli And Daman And Diu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        34,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tripura",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        35,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Uttar Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        36,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Uttarakhand",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        37,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "West Bengal",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        2,
+        1,
+        "2026-08",
+        "Andaman And Nicobar Islands",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Andaman And Nicobar Islands",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        3,
+        1,
+        "2026-08",
+        "Andhra Pradesh",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Andhra Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        4,
+        1,
+        "2026-08",
+        "Arunachal Pradesh",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Arunachal Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        5,
+        1,
+        "2026-08",
+        "Assam",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Assam",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        6,
+        1,
+        "2026-08",
+        "Bihar",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Bihar",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        7,
+        1,
+        "2026-08",
+        "Chandigarh",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Chandigarh",
+      "status": "no_rows",
+      "rows": 0
+    },
+    {
+      "task": [
+        8,
+        1,
+        "2026-08",
+        "Chhattisgarh",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Chhattisgarh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        9,
+        1,
+        "2026-08",
+        "Goa",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Goa",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        10,
+        1,
+        "2026-08",
+        "Gujarat",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Gujarat",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        11,
+        1,
+        "2026-08",
+        "Haryana",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Haryana",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        12,
+        1,
+        "2026-08",
+        "Himachal Pradesh",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Himachal Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        13,
+        1,
+        "2026-08",
+        "Jammu And Kashmir",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Jammu And Kashmir",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        14,
+        1,
+        "2026-08",
+        "Jharkhand",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Jharkhand",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        15,
+        1,
+        "2026-08",
+        "Karnataka",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Karnataka",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        16,
+        1,
+        "2026-08",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        17,
+        1,
+        "2026-08",
+        "Ladakh",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Ladakh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        18,
+        1,
+        "2026-08",
+        "Lakshadweep",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Lakshadweep",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        19,
+        1,
+        "2026-08",
+        "Madhya Pradesh",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Madhya Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        20,
+        1,
+        "2026-08",
+        "Maharashtra",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Maharashtra",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        21,
+        1,
+        "2026-08",
+        "Manipur",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Manipur",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        22,
+        1,
+        "2026-08",
+        "Meghalaya",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Meghalaya",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        23,
+        1,
+        "2026-08",
+        "Mizoram",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Mizoram",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        25,
+        1,
+        "2026-08",
+        "NCT of Delhi",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "NCT of Delhi",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        24,
+        1,
+        "2026-08",
+        "Nagaland",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Nagaland",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        26,
+        1,
+        "2026-08",
+        "Odisha",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Odisha",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        27,
+        1,
+        "2026-08",
+        "Puducherry",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Puducherry",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        28,
+        1,
+        "2026-08",
+        "Punjab",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Punjab",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        29,
+        1,
+        "2026-08",
+        "Rajasthan",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Rajasthan",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        30,
+        1,
+        "2026-08",
+        "Sikkim",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Sikkim",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        1,
+        "2026-08",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        32,
+        1,
+        "2026-08",
+        "Telangana",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Telangana",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        33,
+        1,
+        "2026-08",
+        "The Dadra And Nagar Haveli And Daman And Diu",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "The Dadra And Nagar Haveli And Daman And Diu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        34,
+        1,
+        "2026-08",
+        "Tripura",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Tripura",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        35,
+        1,
+        "2026-08",
+        "Uttar Pradesh",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Uttar Pradesh",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        36,
+        1,
+        "2026-08",
+        "Uttarakhand",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "Uttarakhand",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        37,
+        1,
+        "2026-08",
+        "West Bengal",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "West Bengal",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        null,
+        1,
+        "2025-08",
+        "All India",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "All India",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        null,
+        1,
+        "2026-08",
+        "All India",
+        false,
+        [
+          "GENERAL",
+          "01"
+        ]
+      ],
+      "geography": "All India",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        null,
+        2,
+        "2025-07",
+        "All India",
+        true,
+        []
+      ],
+      "geography": "All India",
+      "status": "ok",
+      "rows": 668
+    },
+    {
+      "task": [
+        null,
+        2,
+        "2025-08",
+        "All India",
+        true,
+        []
+      ],
+      "geography": "All India",
+      "status": "ok",
+      "rows": 668
+    },
+    {
+      "task": [
+        null,
+        2,
+        "2026-07",
+        "All India",
+        true,
+        []
+      ],
+      "geography": "All India",
+      "status": "ok",
+      "rows": 668
+    },
+    {
+      "task": [
+        null,
+        2,
+        "2026-08",
+        "All India",
+        true,
+        []
+      ],
+      "geography": "All India",
+      "status": "ok",
+      "rows": 668
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-01",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-02",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-03",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-04",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-05",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-06",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-07",
+        "Tamil Nadu",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 655
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-08",
+        "Tamil Nadu",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 655
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-09",
+        "Tamil Nadu",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 655
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2025-10",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-01",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-02",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-03",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-04",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-05",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-06",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-07",
+        "Tamil Nadu",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 655
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-08",
+        "Tamil Nadu",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 655
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-09",
+        "Tamil Nadu",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 655
+    },
+    {
+      "task": [
+        31,
+        3,
+        "2026-10",
+        "Tamil Nadu",
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Tamil Nadu",
+      "status": "ok",
+      "rows": 100
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2025-05",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2025-06",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2025-07",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2025-08",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2025-09",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2025-10",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2026-05",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2026-06",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2026-07",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2026-08",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2026-09",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        16,
+        3,
+        "2026-10",
+        "Kerala",
+        false,
+        [
+          "GENERAL",
+          "04.5",
+          "07.2.2"
+        ]
+      ],
+      "geography": "Kerala",
+      "status": "ok",
+      "rows": 200
+    },
+    {
+      "task": [
+        15,
+        3,
+        "2025-07",
+        "Karnataka",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Karnataka",
+      "status": "ok",
+      "rows": 657
+    },
+    {
+      "task": [
+        15,
+        3,
+        "2025-08",
+        "Karnataka",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Karnataka",
+      "status": "ok",
+      "rows": 657
+    },
+    {
+      "task": [
+        15,
+        3,
+        "2025-09",
+        "Karnataka",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Karnataka",
+      "status": "ok",
+      "rows": 657
+    },
+    {
+      "task": [
+        15,
+        3,
+        "2026-07",
+        "Karnataka",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Karnataka",
+      "status": "ok",
+      "rows": 657
+    },
+    {
+      "task": [
+        15,
+        3,
+        "2026-08",
+        "Karnataka",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Karnataka",
+      "status": "ok",
+      "rows": 657
+    },
+    {
+      "task": [
+        15,
+        3,
+        "2026-09",
+        "Karnataka",
+        true,
+        [
+          "GENERAL"
+        ]
+      ],
+      "geography": "Karnataka",
+      "status": "ok",
+      "rows": 657
+    }
+  ],
+  "fetch_errors": [
+    {
+      "task": [
+        1,
+        3,
+        "2026-09",
+        null,
+        false,
+        [
+          "GENERAL"
+        ]
+      ],
+      "reason": "error:State code 1 resolved to national aggregate"
+    }
+  ],
+  "preserved_original_conflicts": [
+    {
+      "key": [
+        "Tamil Nadu",
+        "Combined",
+        "04.1",
+        "2026-10"
+      ],
+      "original": [
+        "104.67",
+        "2.96"
+      ],
+      "download": [
+        "104.67",
+        "2.97"
+      ],
+      "source": "expanded-31-3-2026-10-p001.json"
+    },
+    {
+      "key": [
+        "Tamil Nadu",
+        "Combined",
+        "04.1.1",
+        "2026-10"
+      ],
+      "original": [
+        "104.67",
+        "2.96"
+      ],
+      "download": [
+        "104.67",
+        "2.97"
+      ],
+      "source": "expanded-31-3-2026-10-p001.json"
+    }
+  ],
+  "unknown_codes_not_ingested": [],
+  "note": "New data fetched after original snapshot; publication vintage unspecified. The original values and ontology are unchanged. Coverage is targeted and must be checked for gaps."
+}

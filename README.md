@@ -47,6 +47,24 @@ Click the trace steps to inspect planning, mapping, route selection and synthesi
 
 **Live run** sends the question and catalogue to the configured Gemini model for structured planning. Approved Python tools bind SQL parameters, perform arithmetic and format the answer. Known questions can fall back to local plans on missing keys, a timeout or an invalid model response. Unrecognized requests without a valid plan return an explanation. The row-limit scenario is a local policy check in both modes. The query viewer distinguishes executed SQLite reads from illustrative Cypher and SPARQL translations.
 
+**Dynamic SQL (NL2SQL)** asks Gemini to generate a read-only SQLite query against the actual catalogued schema and geographic coverage. The server validates and executes the SQL and returns database rows with a query trace. Results require semantic review; successful execution alone does not establish correctness. Select **Dynamic SQL** and configure a Gemini key. It defaults to the expanded archive below. Deterministic replay and Live run retain the original archive and typed tools.
+
+### Expanded CPI coverage (Dynamic SQL)
+
+The additive archive `history/expanded-history.sqlite` contains 37,784 CPI observations (16,840 original plus 20,944 new), including September 2026 Combined headline inflation for all 36 states/UTs, August 2026 Rural food coverage for 35 states/UTs, and Tamil Nadu Combined headline indices from January through October 2026. Additional selected national Urban and southern-state months are included. Coverage varies by category, sector and month; this is not a complete historical state-level cube.
+
+The original `history/history.sqlite`, classification, weights, and semantic publication remain unchanged. The expanded data use the official MoSPI API, base 2024 Current series. Chandigarh Rural returned no rows; state code 1 is the national aggregate, which is not counted as a state. Two conflicting downloaded values retain the original snapshot values. The publication vintage of new rows is unspecified.
+
+- `history/expansion_manifest.json` records coverage, requests, conflicts and database hashes.
+- `history/expanded-sources.zip` contains the cached API JSON pages and request URLs, including no-data/discovery pages. The expanded database source table records hashes for ingested responses; original source files remain in `history/sources.zip`.
+- `scripts/expand_geography.py` collects and validates the data in a separate archive. Rebuild from the bundled cache without fetching new values by extracting the ZIP into a separate writable directory and running:
+
+```sh
+python scripts/expand_geography.py --repo . --output-dir /path/to/fresh-output --raw-dir /path/to/extracted-cache
+```
+
+Omit `--raw-dir` to collect fresh API pages (network required). A rebuild may have a different binary hash; the published manifest identifies the bundled snapshot. Set `CPIGRAPH_NL2SQL_DB` to an alternate SQLite archive to override the dynamic SQL default. Explicit database arguments to the Python entry point take precedence.
+
 The workspace allows up to 100 output rows, 5,000 fetched database rows including metadata and a 2-second local execution budget. The planner has a separate 12-second wait limit. A timed-out provider call may still incur charges. Token counts come from provider metadata. To show an estimated USD cost, set both `CPIGRAPH_INPUT_USD_PER_MILLION` and `CPIGRAPH_OUTPUT_USD_PER_MILLION` to your rates. The estimate uses prompt tokens and all remaining tokens as output. With no prices configured, live cost is marked unpriced.
 
 For an optional head-to-head comparison, enter a second model ID under **Gemini settings** or set `CPIGRAPH_COMPARISON_MODEL`. After a live question, select **Compare** and **Run second model** to send that question and catalogue once more using the same key. The two runs show model IDs, planning latency, token use, fallback status and whether the validated plans match. A matching plan is not proof of accuracy. Optional second-model rate variables use the `CPIGRAPH_COMPARE_` prefix. No second-model call happens during replay.

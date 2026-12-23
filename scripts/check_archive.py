@@ -7,7 +7,9 @@ BLOCKED = {".venv", ".venv313", "__pycache__", ".pytest_cache", ".DS_Store",
            ".env", ".git", "Extras", "ontology-reviews.db"}
 REQUIRED = {"review.py", "pyproject.toml", ".github/workflows/ci.yml",
             "src/cpigraph/ui/history_app.py", "src/cpigraph/ui/workspace.css",
-            "src/cpigraph/ui/workspace.js", "src/cpigraph/workspace.py", "history/history.sqlite"}
+            "src/cpigraph/ui/workspace.js", "src/cpigraph/workspace.py", "history/history.sqlite",
+            "src/cpigraph/nl2sql.py", "history/expanded-history.sqlite",
+            "history/expanded-sources.zip", "history/expansion_manifest.json", "scripts/expand_geography.py"}
 
 
 def check(path):

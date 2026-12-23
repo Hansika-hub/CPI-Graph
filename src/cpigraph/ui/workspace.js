@@ -43,9 +43,9 @@ const ms=n=>n>=1000?fmt(n/1000,2)+' s':n<1?'<1 ms':Math.round(n)+' ms';
 const badge=(tone,text,mark)=>`<span class="badge ${tone}">${mark?icon(mark,14):''}${esc(text)}</span>`;
 const btn=(id,label,ic='',cls='',attr='')=>`<button type="button" class="${cls}" data-act="${id}" ${attr}>${ic?icon(ic,16):''}${label}</button>`;
 const choice=(id,label,selected,ic='',cls='')=>btn(id,label,ic,cls+(selected?' active':''),`aria-pressed="${selected}"`);
-const toneFor=r=>r.status!=='ok'?'amber':r.route==='sql'?'blue':'violet';
-const routeName=r=>r.route==='none'?'No route':r.route==='sql'?'SQL':r.route==='basket'?'SQL + hierarchy':'Knowledge graph';
-const routeIcon=r=>r.route==='sql'?'db':'graph';
+const toneFor=r=>r.status!=='ok'?'amber':['sql','dynamic_sql'].includes(r.route)?'blue':'violet';
+const routeName=r=>r.route==='none'?'No route':r.route==='sql'?'SQL':r.route==='dynamic_sql'?'Dynamic SQL':r.route==='basket'?'SQL + hierarchy':'Knowledge graph';
+const routeIcon=r=>['sql','dynamic_sql'].includes(r.route)?'db':'graph';
 const routeBadge=r=>r.status==='ok'?badge(toneFor(r),routeName(r),routeIcon(r)):badge('amber',r.status==='blocked'?'Blocked':'Check input','limit');
 const opNames={yoy:'Year-on-year inflation',index:'Index lookup',oil_path:'Oil transmission',decomposition:'Change in contributions',history:'Index history',mom:'Monthly change',change:'Percentage change',weight:'Basket weight',contribution:'Headline contribution'};
 
@@ -55,9 +55,9 @@ function mast(data){
   ${btn('explore','Data explorer','db','secondary')}${btn('settings','','settings','secondary square','aria-label="Gemini settings" title="Gemini settings"')}</nav></header>`;
 }
 function command(data,s){
-  const live=s.mode==='live';
+  const live=s.mode!=='replay';
   return `<div class="row title"><h1>Query workspace</h1>
-  <div class="switch">${choice('replay','Deterministic replay',!live,'replay')}${choice('live','Live run',live,'live')}</div></div>
+  <div class="switch">${choice('replay','Deterministic replay',s.mode==='replay','replay')}${choice('live','Live run',s.mode==='live','live')}${choice('nl2sql','Dynamic SQL',s.mode==='nl2sql','db')}</div></div>
   <form>${icon('spark',23)}<textarea aria-label="Statistical question" rows="1" maxlength="600" required placeholder="Ask a question about CPI or WPI…" autocomplete="off">${esc(s.question)}</textarea>
   <button class="primary" type="submit">Run query ${icon('arrow',18)}</button></form>
   ${live?`<div class="privacy">${icon('info',15)} ${data.configured?'Gemini receives the question and catalogue. Local limits apply.':'Add a Gemini key for live planning. Known questions can fall back to replay.'}${btn('settings',data.configured?'Settings':'Add key','','link')}</div>`:''}
@@ -69,6 +69,7 @@ function table(head,rows){
   return `<div class="scroll"><table><thead><tr>${head.map(t=>`<th>${esc(t)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map(t=>`<td>${esc(t??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 function records(r){
+  if(r.query_columns)return [r.query_columns,r.query_rows];
   if(r.divisions) return [['Division','Change (pp)','Momentum','Base effect'],r.divisions.map(x=>[x.name,signed(x.delta,4),x.momentum==null?'—':signed(x.momentum,4),x.base==null?'—':signed(x.base,4)])];
   if(r.links) return [['Link','Lag (mo)','Pairs','Correlation'],r.links.map(l=>[l.link,l.lag_months,l.n_obs,l.correlation==null?'Withheld':fmt(l.correlation,3)])];
   if(r.series.length) return [['Month','Index','Published YoY','Archive file'],r.series.slice().reverse().map(x=>[x[0],x[1],x[2]===null?'—':fmt(x[2])+'%',x[3]])];
@@ -78,7 +79,7 @@ function csv(r){
   const [cols,rows]=records(r);
   const file=[cols,...rows].map(row=>row.map(t=>'"'+String(t).replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([file],{type:'text/csv;charset=utf-8'}));
-  a.download='cpi-graph-'+r.plan.end+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  a.download='cpi-graph-'+(r.plan.end||'dynamic-sql')+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 }
 
 // Use real monthly coordinates. The accessible data table retains all observations.
@@ -148,6 +149,7 @@ function mainAnswer(r,s){
     <div class="bound"><i></i></div><div class="row small"><span>0 rows read</span><b>Limit ${r.limits.rows}</b><span>${r.requested} requested</span></div>
     ${btn('safe','Retry with 12 months','replay','primary')}</div>`;
   if(r.status!=='ok')return `<div class="limit">${icon('info',32)}<h2>${r.status==='blocked'?'Execution stopped':'Question needs review'}</h2><p>${esc(r.answer)}</p>${btn('reset','Replay headline CPI','replay','primary')}</div>`;
+  if(r.query_columns)return `<div class="eyebrow">Dynamic SQL · archive results</div><h2>${r.rows} result rows</h2><p>${r.completeness==='partial'?'Partial database evidence. External evidence was not retrieved.':'Read-only query executed. Review the query and semantic correctness before relying on the results.'}</p>${table(...records(r))}`;
   if(r.links)return oil(r,s);
   if(r.divisions&&r.divisions.length>=5)return breakdown(r);
   const p=r.plan, end=month(p.end), hist=p.operation==='history';
@@ -203,20 +205,20 @@ function queryText(r,lang){
     `ASK { <urn:cpigraph:${code}> ${isGraph?'(cpi:hypothesis|cpi:inBasket)':'cpi:inBasket'}+\n      <urn:cpigraph:GENERAL> }`:
     `SELECT ?month ?index WHERE {\n  <urn:cpigraph:${code}> cpi:observation ?o .\n  ?o cpi:month ?month ; cpi:index ?index .\n  FILTER (?month <= "${p.end}")\n} ORDER BY DESC(?month) LIMIT ${p.count||12}`);
   if(lang==='SQL')return ['Executed SQLite statements · distinct reads, data first',sql];
-  if(lang==='Plan')return ['Validated operation · Python tools bind SQL parameters',JSON.stringify(p,null,2)];
+  if(lang==='Plan')return [r.route==='dynamic_sql'?'Generated SQL plan · read-only execution policy applied':'Validated operation · Python tools bind SQL parameters',JSON.stringify(p,null,2)];
   if(lang==='Graph')return ['Traversal used by the Python engine',isGraph?
     `graph = nx.DiGraph(edges)\nnx.all_simple_paths(graph, "${code}", "GENERAL")\n\n${r.paths.join('\n\n')}`:
     `Follow parent links from ${code}\n\n${r.paths.join(' → ')}`];
   return ['Illustrative translation only · '+(isGraph||basket?'relationship lookup':'series lookup')+' · never executed',lang==='Cypher'?cypher:sparql];
 }
 function queryView(r,s){
-  const langs=['SQL',...(r.status==='ok'?['Plan',...(['graph','basket'].includes(r.route)?['Graph']:[]),'Cypher','SPARQL']:[])];
+  const langs=r.mode==='nl2sql'?['SQL',...(r.status==='ok'?['Plan']:[])]:['SQL',...(r.status==='ok'?['Plan',...(['graph','basket'].includes(r.route)?['Graph']:[]),'Cypher','SPARQL']:[])];
   const [label,body]=queryText(r,s.lang);
   return `<div class="smallSwitch languages">${langs.map(x=>choice('lang-'+x,x,s.lang===x)).join('')}</div><p class="small">${label}</p><pre>${esc(body)}</pre>`;
 }
 function canvas(r,s,data){
   const content=s.tab==='answer'?mainAnswer(r,s):s.tab==='data'?table(...records(r)):s.tab==='query'?queryView(r,s):s.tab==='checks'?`<h3>October release · official checks</h3><p>MoSPI CPI, base 2024 = 100. The verification tolerance for rounded rates is 0.01 percentage point.</p>${table(Object.keys(data.checks[0]),data.checks.map(Object.values))}${btn('explore','Open official release','book','secondary')}`:evidence(r,data);
-  const source=r.links?'WPI · MoSPI CPI · RBI':r.table==='wpi'?'WPI · Base 2022–23':'MoSPI CPI · Base 2024';
+  const source=r.route==='dynamic_sql'?'Selected SQLite archive':r.links?'WPI · MoSPI CPI · RBI':r.table==='wpi'?'WPI · Base 2022–23':'MoSPI CPI · Base 2024';
   return `<section class="card canvas"><div class="barhead"><div class="tabs">
   ${choice('answer','Answer',s.tab==='answer','answer')}${r.status==='ok'?choice('data','Data',s.tab==='data','data'):''}${choice('query','Query',s.tab==='query','code')}
   </div>${r.status==='ok'?btn('csv','<span>CSV</span>','download','csv','title="Download CSV" aria-label="Download CSV"'):''}</div>
@@ -231,6 +233,7 @@ function usage(r){
 }
 function reason(r){
   if(r.status!=='ok')return r.requested?'The request exceeds the output limit.':'No verified answer was produced.';
+  if(r.route==='dynamic_sql')return 'Execute a generated SELECT against the approved CPI catalogue.';
   if(r.route==='graph')return 'Follow transmission links across WPI and CPI.';
   if(r.route==='basket')return 'Fetch the value, then follow its parent links.';
   if(r.divisions)return 'Combine weighted division changes in SQL and Python.';
@@ -240,7 +243,7 @@ function reason(r){
 }
 function modelCard(v){
   const status=v.fallback?'Fallback used':v.status==='ok'?'Accepted':'No answer';
-  return `<div><b>${esc(v.model)}</b>${ms(v.planMs)} · ${status}<br>${esc(usage(v))}${v.plan&&!v.fallback?`<br>${esc(v.plan.operation)} · ${esc(v.plan.code)}<br>${esc(v.plan.start?v.plan.start+' → ':'')}${esc(v.plan.end)}`:''}</div>`;
+  return `<div><b>${esc(v.model)}</b>${ms(v.planMs)} · ${status}<br>${esc(usage(v))}${v.plan?.sql?`<br>Generated SQL`:v.plan&&!v.fallback?`<br>${esc(v.plan.operation)} · ${esc(v.plan.code)}<br>${esc(v.plan.start?v.plan.start+' → ':'')}${esc(v.plan.end)}`:''}</div>`;
 }
 function models(r,data){
   const other=data.alternative;
@@ -254,6 +257,7 @@ function models(r,data){
     `<p class="small">Python executes the plan and formats the answer. Set a second model in ${btn('settings','Gemini settings','','link')} to compare after a live run.</p>`}`;
 }
 function compare(r,data){
+  if(r.mode==='nl2sql')return `<div class="comparison">${models(r,data)}<p class="small">Historical held-out scores apply to the original typed query tools.</p></div>`;
   const {tools,graph,raw}=data.scores, score=obj=>obj.correct+'/'+obj.available;
   const isGraph=r.route==='graph'||r.route==='basket';
   return `<div class="comparison">
@@ -278,15 +282,15 @@ function inspector(r,s,data){
     `${r.called?`Planner · ${esc(r.model)}<br>Input ${r.usage.promptTokenCount??'—'} · output ${r.usage.candidatesTokenCount??'—'} · thinking ${r.usage.thoughtsTokenCount??'—'}<br>Planning deadline ${r.limits.model} s. ${r.usage.estimate!=null?'Estimate uses configured rates.':'No price estimate available.'}`:
     r.requested?'The row policy runs before any model call.':r.planner==='Recorded Gemini plan'?'Reuses a stored Gemini response. The calculation runs again on the archive.':'No network call. A local plan supplies the operation and series.'} ${r.fallback?'Fallback used.':'No fallback.'}`);
   const mapping=step('map','semantic','teal','Semantic resolution',ok||r.requested?'Layer B':'Stopped',
-    p.code?`${esc(opNames[p.operation])} <span class="sep">→</span> <code>${esc(p.code)}</code>`:'No approved plan',
-    p.code?`${esc(r.name)} · ${esc(r.geography)} · ${esc(r.sector)}<br>${graph?'WPI source → CPI basket':r.table==='cpi'?'MoSPI CPI · 2024 = 100':'WPI · 2022–23 = 100'} ${p.end?'· '+month(p.end):''}${r.parents?'<br>'+r.parents+' certified parent links':''}${r.paths.length&&!graph?'<br>'+r.paths.map(esc).join(' → '):''}`:'Check the measure, geography and date.');
+    r.route==='dynamic_sql'?'Official category and scope catalogue':p.code?`${esc(opNames[p.operation])} <span class="sep">→</span> <code>${esc(p.code)}</code>`:'No approved plan',
+    r.route==='dynamic_sql'?esc(r.query_tables.join(', ')):p.code?`${esc(r.name)} · ${esc(r.geography)} · ${esc(r.sector)}<br>${graph?'WPI source → CPI basket':r.table==='cpi'?'MoSPI CPI · 2024 = 100':'WPI · 2022–23 = 100'} ${p.end?'· '+month(p.end):''}${r.parents?'<br>'+r.parents+' certified parent links':''}${r.paths.length&&!graph?'<br>'+r.paths.map(esc).join(' → '):''}`:'Check the measure, geography and date.');
   const route=step('route',ok?routeIcon(r):'limit',toneFor(r),ok?'Execution route':'Execution gate',ok?routeBadge(r):'Stopped',reason(r),
-   `${ok?(graph?'NetworkX walks the published links. SQLite supplies the monthly inputs.':r.route==='basket'?'SQLite lookup with Python parent traversal.':'Python selects parameterized SQLite statements. The model never writes SQL.'):'The workspace withholds unverified output.'}
+   `${ok?(graph?'NetworkX walks the published links. SQLite supplies the monthly inputs.':r.route==='basket'?'SQLite lookup with Python parent traversal.':r.route==='dynamic_sql'?'The model generates SQL; SQLite authorizes only approved reads and functions.':'Python selects parameterized SQLite statements. The model never writes SQL.'):'The workspace withholds unverified output.'}
     ${r.sql.length?btn('query','Inspect query →','','link'):''}`);
   const synthesis=step('synthesis',ok?'synthesis':'verify',ok?'teal':'slate','Answer synthesis',ok?'Python':'Skipped',
-    ok?(graph?'Evidence check · causal effect withheld':r.published!=null?'Published rate + index cross-check':r.divisions?'Reconcile division weights and rounding.':r.requested?'Bounded time series':r.recovered?'Division check failed · headline fallback':'Deterministic calculation'):'No values returned.',
-    `${ok?'Python formats the verified inputs and attaches sources. No generative model writes the figures.':'Validation ended before a result was released.'} ${ok?btn('evidence','See inputs →','','link'):''}`);
-  const validation=stop?'Limit enforced':ok?r.recovered?'Partial result':'Checks passed':'Review needed';
+    ok?(r.route==='dynamic_sql'?'Rows rendered directly from SQLite; semantic correctness not independently graded':graph?'Evidence check · causal effect withheld':r.published!=null?'Published rate + index cross-check':r.divisions?'Reconcile division weights and rounding.':r.requested?'Bounded time series':r.recovered?'Division check failed · headline fallback':'Deterministic calculation'):'No values returned.',
+    `${ok?r.route==='dynamic_sql'?'Python renders database rows without generative numerical synthesis. Review semantic accuracy independently.':'Python formats the verified inputs and attaches sources. No generative model writes the figures.':'Validation ended before a result was released.'} ${ok?btn('evidence','See inputs →','','link'):''}`);
+  const validation=stop?'Limit enforced':ok?r.route==='dynamic_sql'?'Read policy passed':r.recovered?'Partial result':'Checks passed':'Review needed';
   return `<section class="card inspector"><div class="barhead"><div class="traceTitle">${icon('trace',19)}<h2>Execution trace</h2></div>
   ${choice('compare',s.compare?'Trace':'Compare',s.compare,s.compare?'trace':'compare','secondary')}</div>
   ${s.compare?compare(r,data):`<div class="flow">
@@ -294,7 +298,7 @@ function inspector(r,s,data){
   ${planning}${mapping}${route}${synthesis}</div>
   <div class="guardbox ${stop&&s.guide?'refusal':''}"><button type="button" class="row" data-act="guard" aria-expanded="${s.guard}"><span>${icon('verify',17)}Bounded execution</span><span class="${ok?'pass':'caution'}">${validation} ${icon(s.guard?'down':'right',13)}</span></button>
   <div class="row statline"><span>${r.rows} / ${r.limits.rows} rows</span><span>${ms(r.localMs||0)} / ${r.limits.sql} s</span><span>Read-only</span></div>
-  ${s.guard?`<div class="detail">${r.reads.toLocaleString('en-US')} of ${r.limits.reads.toLocaleString('en-US')} reads, including metadata. Local time excludes planning.<br>${ok?(r.requested?'Output limit validated.':'Schema, series, date and result limits checked.') :esc(r.answer)}<br>Gemini planning deadline · ${r.limits.model} s.</div>`:''}</div>`}
+  ${s.guard?`<div class="detail">${r.reads.toLocaleString('en-US')} of ${r.limits.reads.toLocaleString('en-US')} reads, including metadata. Local time excludes planning.<br>${ok?(r.requested?'Output limit validated.':r.route==='dynamic_sql'?'Read-only policy and result limits checked. Semantic accuracy needs review.':'Schema, series, date and result limits checked.') :esc(r.answer)}<br>Gemini planning deadline · ${r.limits.model} s.</div>`:''}</div>`}
   </section>`;
 }
 
@@ -313,7 +317,7 @@ export default function(component){
     root.innerHTML=mast(data)+`<main>${command(data,s)}
     <div class="edited" ${s.question===r.question||s.busy?'hidden':''}>Showing the previous result. Run your edited question to update it.</div>
     ${r.fallback?`<div class="notice">${icon('info')} ${esc(r.fallback)} Using the known local plan.</div>`:''}
-    ${s.busy?`<div role="status" class="running"><i></i><div><h3>${s.mode==='live'&&data.configured?'Requesting a plan from '+esc(r.model):'Checking the plan against the archive'}</h3><p>${s.mode==='live'&&data.configured?`Planning deadline · ${r.limits.model} s. `:''}Retrieval and synthesis follow validation.</p></div></div>`:
+    ${s.busy?`<div role="status" class="running"><i></i><div><h3>${s.mode!=='replay'&&data.configured?'Requesting a plan from '+esc(r.model):'Checking the plan against the archive'}</h3><p>${s.mode!=='replay'&&data.configured?`Planning deadline · ${r.limits.model} s. `:''}Retrieval and synthesis follow validation.</p></div></div>`:
     `<div class="compact"><span>${routeBadge(r)} ${ms(r.totalMs)} · ${r.called?'Gemini':'Local'}</span>${btn('jump','Execution trace ↓','trace','link')}</div>
     <div class="panels">${canvas(r,s,data)}${inspector(r,s,data)}</div>`}</main>`;
     const input=root.querySelector('textarea');
@@ -369,7 +373,7 @@ export default function(component){
     if(a.startsWith('run-'))return submit(data.scenarios.find(x=>x[0]===a.slice(4))[2]);
     if(a==='reset'){s.mode='replay';return submit(data.scenarios[0][2])}
     if(a==='safe'||a==='tomato')return submit(data[a]);
-    if(a==='replay'||a==='live')s.mode=a;
+    if(['replay','live','nl2sql'].includes(a))s.mode=a;
     if(a==='guide'||a==='compare'||a==='guard')s[a]=!s[a];
     if(a==='guard')s.compare=false;
     if(a==='6'||a==='12')s.range=Number(a);
